@@ -1,0 +1,20 @@
+--- Página 1 ---
+Pag: 8/19
+Certificado Nº
+123456799851
+Verifique validez en
+http://www.fojas.cl
+
+--- Página 2 ---
+Pag: 9/19
+Certificado
+123456799851
+Verifique validez
+http://www.fojas.
+
+--- Página 3 ---
+Pag: 10/19
+Certificado Nº
+123456799851
+Verifique validez en
+http://www.fojas.cl
