@@ -1,0 +1,2216 @@
+--- Página 1 ---
+y 90 m, y desacoples entre bancos de entre 35 y 40 m. La altura máxima será de 160 la
+m m m en
+parte sur del botadero, llegando cota final de 2.820 msnm. En el sector norte del botadero, la
+a una
+altura máxima será de 150 alcanzando la cota 2.870
+m msnm.
+12.3.1.3 Extensión Botadero Lastre Oeste
+Del modo, el Proyecto Continuidad Operacional contempla la extensión del botadero Lastre
+mismo
+Oeste para recibir la porción del material estéril generaría producto de la ejecución del
+que se
+Proyecto que no pueda acopiado el botadero de Lastre Sur por capacidad y/o distancia
+ser en
+respecto de las fases explotadas. Este botadero fue aprobado por Resolución Exenta de
+SERNAGEOMIN N° 1.252/06.
+La extensión del botadero Lastre Oeste materializaría principalmente el sector Sur del botadero
+se en
+existente, abarcando área total de 26 ha y crecimiento final de 240 teniendo cota final
+un un m una
+de 2.560 msnm. El botacero Lastre Oeste tendrá un volumen final de 395,4 Mton, densidad
+con una
+de 1,85 ton/m”. La Figura DP-10 del EIA muestra la extensión superficial que contempla el Proyecto
+Continuidad Operacional Asimismo, Figura
+para el botadero de Lastre Oeste. dicha muestra
+en se
+el polígono aproximado en el que queda circunscrita el área final del botadero Lastre Oeste
+considerando la extensión antes señalada, Las coordenadas UTM de dicho polígono aproximado
+se
+presentan la siguiente Tabla:
+en
+Coordenada UTM Datum WGS84
+Vértice
+Norte (m) Este (m)
+vi 7.782933 467.916
+v2 7.782.128 468.015
+|
+v3 7.781.723 468.465
+va 7181810 469.269
+v6 7.782.352 469.613
+v7 7182933 469.514
+v8 7.783.481 469.304
+|
+|
+vo 7183464 468.669
+El Titular aclara que la altura máxima indicada para el botadero de Lastre Oeste de 240 m, será
+no
+uniforme para todo el botadero, sólo lo será para el último banco que lo conforma.
+En efecto, este botadero está configurado por 4 bancos plataformas que varían entre los 40m y
+o
+$0m de altura y que encuentran desacoplados por 50 entre ellos, configurando estructura
+se m una
+escalonada tal como se describe en el Capítulo 1: “Descripción de Proyecto” del EIA. El último de
+ellos, es una plataforma uniforme que la cota 2.520 msnm y llega la cota de 2.560
+se inicia en a
+msnm (40 m) la cual presenta variaciones de altura, superficie uniforme toda
+no es una en su
+y
+extensión. Si considera la distancia entre la parte más baja del botadero esta última plataforma,
+se
+se logra altura de 240
+una m.
+Las diferencias de alturas presentan la base del primer banco, debido la topografía irregular
+se en a
+del terreno donde emplaza, debiendo adaptarse ella. En la Figura AD-1 de la Adenda N*I de
+se a
+fecha 06.05.2014, presentan los distintos bancos que considera el Botadero de Lastre Oeste.
+se
+El diseño geotécnico del crecimiento del botadero Lastre Oeste presenta estabilidad estática y
+una
+sísmica adecuada para las condiciones del sitio y consistente con las condiciones geométricas del
+botadero actual. El nuevo diseño considera una configuración de 4 bancos, alturas entre 40 y
+con m
+$0 m, y desacoples entre bancos de 50 m.
+
+--- Página 2 ---
+12.3.1.4 Modificación del Tendido Eléctrico CMCC-Mamiña
+A de la botadero
+consecuencia extensión del Lastre Sur sería modificar parte del trazado
+necesario
+del tendido eléctrico alimenta de energía la localidad de Mamiña deriva línea
+que a y que se de una
+localizada al interior del área industrial de CMCC.
+Esta modificación del trazado del tendido eléctrico efectuaría de 4,75 km, bordeando
+se en un tramo
+el contorno final del botadero de Lastre Sur manteniendo distancia promedio de 30 la
+y una ma pata
+del botadero, según muestra la Figura DP-11 del ETA.
+se en
+La modificación del trazado requerirá de aproximadamente 15 km de conductor aéreo, 52 de
+postes
+diferentes alturas (entre 5 18 m), 300 aisladores de disco 160 aisladores tipo No
+y y espiga. se
+contempla modificar la subestación eléctrica, manteniéndose la tensión de alimentación 11 kV.
+en
+En la siguiente Tabla presentan las coordenadas UTM del trazado del tendido eléctrico:
+se
+Coordenada UTM Datum WGS84
+Vértice
+Norte (m) Este (m)
+474.674
+vi 7.782.865
+v2 7.782.902 474.786
+v3 |
+7.782976 474.881
+va 7.783.089 474.869
+V6 7.783.214 474.681
+v7 7.783.285 474.634
+vs 7.782.386 474711
+[
+vo 7.784.016 474.525
+|
+vio isan 474.554
+|
+vil 7.784.268 474.856
+VI 7.784.261 475.468
+VvI3
+7.784.125 475.652
+vi4 7.783.584 475.616
+7.782.717
+vis 475.476
+12.3.1.5 Modificación del Trazado del Acueducto Lagunillas-CMCC
+Al igual que el tendido eléctrico, dado el Proyecto Continuidad Operacional
+que contempla la
+extensión del botadero de lastre sería modificar del trazado acueducto
+sur, necesario parte del
+Lagunillas-CMCC encuentra dentro de las instalaciones industriales CMCC,
+que se de
+El trazado del acueducto actual modificaría 1,29 km. El trazado bordeará
+se en nuevo el costado
+Norte del contorno final del botadero Lastre Sur manteniendo distancia promedio
+una de 30
+m
+respecto de la pata del botadero, tal lo la Figura DP-12 del
+como muestra ELA.
+En la siguiente Tabla presentan las coordenadas UTM del
+se nuevo trazado del acueducto el
+en
+tramo señalado:
+UTM |
+--Coordenada Datum WGS84
+Vrtice
+|
+|
+Norte (m) Este (m)
+vi 7.783.518 474.745
+|
+va 7783.719 ame
+7.784.021
+v3 474.529
+28
+
+--- Página 3 ---
+va 7.784.112 474.561
+vs 7784288 | 474368
+|
+v6 7284286 475153
+Para la modificación del acueducto utilizaría cañería de acero carbono de 8” de diámetro,
+se una
+similar la existente. Para soterramiento, requerirá 2.818 m* de material
+a su se excavar y se
+utilizarían 3.141 m? de material para el relleno de la quedará emplazada la tubería.
+zanja en que
+A continuación presentan los antecedentes del actual Programa de mantención del acueducto
+se
+extenderá durante los 7 años adicionales de operación de éste. Se hace presente
+cuya aplicación se
+que cumpliendo con las medidas de mantención preventiva y dado el diseño y materialidad del
+acueducto, se permite su operación por el tiempo indicado.
+Las medidas de mantención preventiva del acueducto, consisten
+en:
+—
+Y Protección de corriente La protección está estructurada base procedimientos
+impresa. en a
+fisicoquímicos que cumplen mantener la diferencia de potencial en toda la línea forma
+con en
+continua, incorporándose así barreras que dificultan la corrosión de la línea
+—
+Y Venteo del acueducto, este procedimiento tiene finalidad permitir flujo constante de
+por un
+agua evitando sobrepresiones o estrangulamientos en la línea que a lo largo podrían ocasionar
+fallas en la tubería.
+—
+Y Inspección visual en forma mensual y post lluvias con el fin de identificar posibles fallas para
+planificar las actividades correctivas necesarias.
+En de que detecte fuga el acueducto, generan las siguientes actividades:
+caso se una en se
+Y Se genera aviso por sistema
+un
+Y Se informa al jefe del área mantenimiento de
+de turno.
+Se informa al operador de las instalaciones de Lagunillas detengz el bombeo de hacia
+que agua
+CMCC, hasta que la fuga haya sido reparada.
+Y — Mantenimiento inmediatamente la fuga.
+repara
+Y Reparada la fuga, hacen las pruebas de bombeo para asegurar correcto funcionamiento.
+se su
+—
+Y Sereinicia la operación.
+En forma conjunta lo mencionado anteriormente, CMCC cuenta Plan de Contingencias
+con con un
+Ambientales (PRG-068), el que se incluye el Anexo 1.15: “Planes de Gestion de Contingencias
+en
+Ambientales” de la Adenda N°1 de fecha 06.05.2014. Este procedimiento actualiza
+se
+periódicamente.
+12.32 Descripción Act ividades Obras del Proyecto Area Planta
+y
+12.3.2.1 Extensión Botadero Ripios Planta 2
+Una procesado el mineral las pilas de lixiviación, el material agotado (comúnmente llamado
+vez en
+ripio) retirado desde la pila dispuesto finalmente los botaderos de ripios. El Proyecto
+es y en
+Continuidad Operacional contempla la extensión del botadero de ripios Planta 2, objeto de poder
+a
+acopiar el mineral agotado que generaría hasta el 2023. El botadero extenderá hacia el Suroeste
+se se
+respecto del acopio, en una superficie de 39,7 ha, tal como lo presenta la Figura DP-13 del EIA,
+donde muestra el polígono el cual quedará contenida el área final del botadero de ripios Planta
+se en
+2, cuyas coordenadas UTM presentan la siguiente Tabla:
+se en
+Coordenadas UTM Datum WGS84
+Vértice
+Norte (m) Este (m)
+vi 7779552 “ass
+779070 |
+v2 47.019
+vi 7.719386 — 471.602
+29
+
+--- Página 4 ---
+Vértice
+Coordenadas UTM Datum WGS84
+Norte (m) Este (m)
+va 7.779.678 472.125
+vs 7.780.011 472.390
+V6 7.780.358 472947
+7.780.619
+vi 472.401
+vs 7.780.973 472.054
+vo 7.780.560 471.602
+|
+vio 7730267 471119
+|
+“anions
+vir ame
+|
+viz 7781 470.795
+La extensión del boradero de Planta 2 ha diseñado conforme los parámetros geométricos
+ripios se a
+del actual acopio aprobado mediante Resolución Exenta N°1504/08 del SERNAGEOMIN.
+La depositación de ripios cfectuaria capas de 60 desacoples de 40 conservándose el
+se en m y m,
+rango de alturas del botadero de ripios actual de 40 160 El volumen final
+que es m a m. que se
+depositaría el botadero de ripio Planta 2 sería de 166,8 Mton densidad de 1,85 ton/m”.
+en con una
+12. 2 Reubicación de Infraestructura de Servicios
+A de la extensión del rajo el del Proyecto Continuidad Operacional,
+consecuencia en marco
+se
+debería reubicar parte de la infraestructura de servicios existente, la cual emplazará
+a las se en una
+superfície total de 7,8 ha. La infraestructura cuestión corresponde instalaciones
+en siguientes
+ss Relleno sanitario,
+Patio de almacenamiento de neumáticos usados,
+Bodega de almacenamiento de radiactivos desuso,
+equipos en
+Piscina de lodos.
+Para la definición del área, evaluaron distintas altemativas, considerando criterios de operatividad
+se
+de las instalaciones reubicar, base información topográfica hidrológica del Sector Mina.
+a y con en e
+En la Figura DP-14 del EIA muestra el área propuesta la reubicación de la infraestructura
+se para
+de
+servicio.
+En la siguiente Tabla proporcionan las coordenadas UTM del área señalada.
+se
+Vértice
+Coordenada UTM Datum WGS84
+Norte (m) Este (m)
+vi 7.779757 469.832
+v2 7.779.790 469.880
+v3 1.779.835 469.983
+va 7.779.858 470.014
+vs 7.779.885 470.069
+v6 7.779.923 470.100
+7.780015
+v1 470.147
+7.780.042
+v8 470.178.
+v9 7.780.097 470.182
+7.780.109
+vio 470.164
+vil | 7780109 470.129
+
+--- Página 5 ---
+bes
+Coordenada UTM Datum WGS84
+Norte (m) Este (m)
+vi 7.780.069 470.095
+viz 7.780.040 470.040
+Vid 7.780.025 469.926
+_
+vis 7.780.000 469.851
+vI16
+7.779.951 469.779
+viz 7.119.925 469.750
+vis 7.779.822 469731
+Para efectos de definir el área donde pretende construir la citada infiaestructura, consideraron
+se se
+se
+factores hidrológicos, topográficos y de accesibilidad. Asimismo, utilizó criterio de sitio la
+como
+elección de área capaz de albergar toda la infraestructura solo lugar, Los aspectos
+un en un
+principales considerados fueron la cuenca aportante y los caudales máximos asociados dicha
+a
+cuenca. Con base lo anterior, se eligió un sitio donde procedió diseñar plataforma
+en se a una que
+considera canal de contorno y que cuenta con camino de que conecta el sitio escogido
+un un acceso
+con el camino de CMCC.
+acceso a
+A continuación detallan las obras físicas que comprende la relocalización de la infraestructura de
+se
+servicio señalada.
+a) Canal de Contorno
+Este canal tendrá como finalidad evacuar la escorrentía superficial In podría expuesta la
+a que verse
+infraestructura que relocalizaría esta área. Considerando la topografia del lugar, construirian
+se en se
+dos canales de evacuación de aguas superficiales, los protegerán la plataforma completa
+que a y por
+consecuencia a la infraestructura reubicar.
+a
+Este canal tendrá longitud total de 322 de los cuales 112 corresponde al canal de
+una m m contorno
+Sur y 210 m, al canal de contorno norte. La sección del canal es trapezoidal ancho de 1,5
+con un m
+su base y una profundidad de 0,8 y localización será el sector Noreste de la plataforma,
+en m, su en
+evacuando hacia dos quebradas que localizan hacia el Norte Sur de la plataforma de reubicación
+se y
+de infraestructura respectivamente. El canal de contorno tanto tramo Sur tramo
+en su como en su
+Norte ha sido dimensionado crecida máxima equivalente precipitación
+pera una a una con un
+periodo de retomo de 1.000 años, lo que la práctica equivale conducir caudal de 1 m3/seg.
+en a un
+En la Figura DP-15 del EIA muestra el canal de contomo relación al sitio elegido la
+se en para
+reubicación de la infraestructura de servicio. Asimismo, las coordenadas UTM del canal de contomo
+de evacuación de aguas lluvia se presentan la Tabla DP-27 del ELA.
+en
+b) — Camino de Plataforma de Infraestructura
+Acceso a
+El camino de existente, que utilizaría acceder la plataforma donde reubicaría
+acceso y se para a se
+la infraestructura, será mejorado para facilitar la circulación de vehículos livianos
+y camiones que
+deberán acceder las instalaciones proyectadas dicho sitio. El mejoramiento considera
+a en
+ensanchamiento de la calzada 8 m, 2 pistas de 3 m de ancho, bermas de 1 de ancho
+a con m y curvas
+y contra curvas diseñadas considerando peraltes y distancias de visibilidad. En la Figura DP-16 del
+EIA se muestra el trazado del camino cuya longitud de 1.914
+es m.
+Las coordenadas UTM que fijan el trazado del camino de acceso al área donde reubicará la
+se
+infraestructura y que conecta con el de las instalaciones de CMCC presentan
+camino acceso 2 se en
+la Tabla DP-28 del ELA.
+3
+
+--- Página 6 ---
+€) Nuevo Relleno Sanitario
+A propósito de la extensión del rajo contemplada el Proyecto Continuidad Operacional, haría
+en se
+construir relleno sanitario, para cubrir las necesidades del periodo de
+necesario un nuevo
+continuidad operacional.
+Al igual que la actualidad, el relleno sanitario acogería, el del Proyecto
+en nuevo en marco
+Continuidad Operacional, los residuos asimilables domésticos que generarían en las
+a se
+instalaciones de CMCC, principalmente campamento, casino comedores. No prevé la
+y se
+generación de residuos domésticos, distintos los que generan la actualidad, ni la
+nuevos a se en
+producción de lixiviados que requieran manejados y tratados.
+ser
+El relleno localizaría cota promedio de 2.385 ha sido diseñado para
+nuevo se a una msnm y un
+periodo de operación de 7 años, abarcando superficie de 1,6 ha. Tendría capacidad para recibir
+una
+cantidad de residuos equivalentes los generados por una población de 2.000 personas una
+una a a
+tasa de 3.260 nv/año de residuos domésticos asimilables domésticos (RSD RIS-AD) 46
+y a y y
+m/año de lodos sanitarios acondicionados, y contaría control de ingreso al recinto por medio
+con
+de único.
+un acceso
+En el relleno sanitario considera la construcción de dos niveles, cada 3,5 años de vida
+se uno con
+útil, alcanzando une altura final de 2,52 m, incluida la cobertura final del relleno de dichos niveles
+al cabo de los 7 años de operación.
+El primer nivel de residuos sólidos desarrollará durante los 3,5 años de operación. Este
+se primeros
+considera el espacio para la construcción de 1.272 celdas unitarias, agrupadas 60
+necesario en
+polígonos. La construeción del segundo nivel considera la implementación de de acceso.
+una rampa
+Considerando que las celdas del relleno tendrán altura promedio de 1.2 por lo cual
+nuevo una m, no
+se contempla un sistema de manejo de biogás, conforme a lo indicado el 3° del artículo N°
+en inciso
+16 del DS. 189/05 Reglamento Sobre Condiciones Sanitarias de Seguridad Básicas en los
+y
+Rellenos Sanitarios, donde establece que aquellos rellenos sanitarios tengan altura total
+se que una
+inferior 6 están obligados a contemplar sistema de manejo de biogás.
+a m no un
+En la Figura DP-17 del EIA muestra la ubicación del relleno sanitario. Las coordenadas
+se nuevo
+UTM del polígono que contiene al relleno sanitario presentan la Tabla DP-29 del EIA.
+nuevo se en
+d) Nuevo Patio de Almacenamiento de Neumáticos Usados
+Este patio corresponde área destinada almacenar los neumáticos desuso de los
+a una nueva a en
+de extracción y equipos auxiliares que operarían el Área Mina, considerando la
+camiones en que
+extensión del rajo acotará el área del patio actual.
+El patio relocalizado cumplirá con las mismas exigencias del patio actual diseño realizó
+y su se
+considerando las características de éste. El nuevo patio ocupará superficie de 4 ha tendrá
+una y una
+vida útil de 7 años; ha diseñado base 2 sub plataformas 1% de pendiente cada
+se en a con un una.
+Considera control de ingreso al recinto por medio de único que tendrá conexión
+un un acceso una
+con el camino de principal a la plataforma de infraestructura y espera que albergue
+acceso se un
+total de 227 neumáticos por año.
+En la Figura DP-18 del EIA muestra la ubicación del patio de almacenamiento de
+se nuevo
+neumáticos usados. Las coordenadas UTM del polígono que contiene al patio de almacenamiento
+de neumáticos usados se presentan la Tabla DP-30 del EIA.
+en
+€) Nueva Bodega de Almacenamiento de Equipos Radiactivos Desuso
+en
+Dado que el Proyecto Continuidad Operacional contempla la extensión del rajo, sería necesario
+relocalizar la actual bodega de almacenamiento de equipos radiactivos desuso hacia
+en un nuevo
+sector, manteniendo las características constructivas de seguridad de la actual instalación.
+y
+
+--- Página 7 ---
+El recinto proyectado corresponde bodega cerrada y aislada, destinada guardar
+nuevo a una a
+equipos que necesitan almacenamiento temporal especial, lo los equipos que contienen
+un como son
+una fuente radiactiva en su interior. Dicho espacio, cumpliría las especificaciones técnicas de
+con y
+seguridad definidas para el almacenamiento de equipos radiactivos de tercera categoría que
+corresponden los equipos que CMCC emplea operación. La bodega de
+a en su nueva
+almacenamiento de radiactivos considera superficie de 34 m?, contará
+equipos ocupar una con cierre
+perimetral y único el cual empalmará, el resto de la infraestructura, el camino de
+acceso como con
+principal la plataforma.
+acceso a
+La edificación consistiría estructura de piso, la cual materializará albañilería
+en una un se en
+confinada de hormigón armado y losa de techo, la cual será protegida por
+en marcos una una
+estructura liviana tipo Metalcom y planchas de zinc aluminio techumbre.
+como
+En la Figura DP-19 del EIA se muestra la ubicación de la bodega de almacenamiento de
+nueva
+equipos radiactivos en desuso. Las coordenadas UTM del polígono contiene la bodega
+que a se
+indican la Tabla DP-31 del EIA.
+en
+1) Nueva Piscina de Lodos
+La piscina de lodos tiene por objeto recibir y disponer el material residual proveniente de la
+nueva
+losa de lavados de generarían forma de lodo. Actualmente el manejo de
+equipos mineros, que se en
+estos lodos remanentes es realizado en un área de similares características, la producto de la
+que
+extensión del rajo, deberá ser relocalizada.
+Respecto las características del lodo, éstas serán las mismas respecto del aquel que dispone
+a se
+actualmente, humedad de 75%, tasa de generación de 2,5 m3/día. Este lodo ha sido
+con una con una
+a
+clasificado como residuo industrial no peligroso, de acuerdo lo señalado en el Oficio Ordinario
+N° 2226/06 del Ministerio de Salud que valida los informes de análisis que desclasifican este lodo
+residuo peligroso
+como
+La piscina de lodos ocupará superfície de 3.095 m2, y ha sido diseñada para recibir volumen
+una un
+total de 7.300 m*; contará geomembrana de HDPE para la cobertura de su base; tendrá
+con una un
+perimetral y través del relleno sanitario el cual estará conectado al
+cierre acceso a a su vez camino
+de acceso principal a la plataforma.
+La piscina de lodos se localizará costado del relleno sanitario, tal como lo muestra la Figura
+a un
+DP-20 del EIA. Las coordenadas UTM del polígono que contiene la piscina de lodos presentan
+a se
+la Tabla DP-32 del ELA.
+en
+12.33 Fase de Construcción
+La fase de construcción del Proyecto Continuidad Operacional está relacionada básicamente la
+con
+reubicación de la infraestructura de servicio anteriormente descrita y la modificación de los trazados
+del tendido clécirico CMCC-Mamiña el acueducto Lagunillas-CMCC. Dichas obras
+y e
+instalaciones verían afectadas, por el del rajo la extensión del botadero Lastre Sur.
+se avance y
+En la fase de construcción desarrollarán modificaciones ampliaciones de ningún tipo
+no se ni
+respecto de instalaciones relacionadas con el proceso productivo actual, y las actividades de la fase
+de construcción del Proyecto de Continuidad se ejecutarán en forma paralela a las actividades de
+operación contempladas en este Proyecto.
+La ejecución de la construcción tanto de la modificación de acueducto, de la modificación del
+tendido eléctrico de la infraestructura de servicios, considera la habilitación de sector
+como un en
+2
+las frentes de trabajo para ser usado como instalación de faena objeto de dar soporte a las distintas
+actividades de esta fase. Dicha instalación sería de tipo portátil (en base contenedores) y
+a
+consideraría oficina, bodega para materiales, sector para el estacionamiento de
+una una un
+maquinarias vehículos livianos baños químicos para el personal. El personal utilizaría la
+y y
+infraestructura existente CMCC para alimentación y cambio de ropa de trabajo y cada frente
+en en
+activo dispondría de agua apta para el humano contenida bidones comerciales.
+se consumo en
+
+--- Página 8 ---
+Las Tablas DP-33 DP-34 del ELA muestran el de la fase de construcción relación
+y cronograma en
+a las obras ejecutar,
+a
+En las obras lineales (modificación de acueducto tendido eléctrico) las actividades ejecutarán
+y se
+por tramos y forma paralela (acueducto y tendido eléctrico) dos cuadrillas obra.
+en con una a
+por
+En lo corresponde las obras relacionadas la relocalización infraestructura,
+que a con de la
+se
+trabajará primero los movimientos de tierra las plataformas correspondientes donde
+en para generar
+luego se irá construyendo la infraestructura proyectada.
+A continuación, describen las actividades cada de las obras fase.
+se por una a construir esta
+en
+12.3.3.1 Construcción de Obras del Proyecto Área Mina
+—
+a) Construcción del Tendido Eléctrico CMCC-Mamiña
+El replanteo terreno la primera actividad realizar el de la construcción del tendido
+en es a en marco
+eléctrico y tiene por objeto definir la ubicación de cada mediante señalen el
+estructura estacas que
+centro de la misma y también el eje del tendido eléctrico.
+Además, el lugar de emplazamiento de las estructuras realizaría despeje superficial
+en se un del
+terreno, removiendo y montículos de tierra cada punto donde localizará cada
+rocas en se poste.
+Se realizarán luego movimientos de tierra localizados establecer las fundaciones
+para de los postes
+de sección 1 1 my 2 de profundidad. Las la construcción de las
+x m excavaciones a ejecutar para
+fundaciones requerirán la remoción del orden de 2 m3 promecio cada contemplando
+en por poste,
+un movimiento de tierra total de aproximadamente 104 m3 retroexcavadora la instalación
+con para
+de los 52 postes la modificación del tendido eléctrico. Todo material excavación
+que componen de
+sería dispuesto forma compacta uniforme aledañas las obras, utilizando también
+en y en zonas a
+para ello retroexcavadora, radio de entre 2 5 asimilándolo la topografía del
+una en un a m, entorno.
+a
+a
+Luego de excavada la fundación procede crigir el poste mediante grúa pluma, el cual quedará
+se
+embebido hormigón. El hormigón la confección de las fundaciones
+en necesario para
+será
+transportado hasta el frente de trabajo mediante camiones mezcladores.
+Una vez terminado el montaje de los postes, iniciaría la instalación de conductores, cable de
+se
+guardia y aisladores. La instalación del cable conductor realiza mediante cabestrante
+se y, una vez
+que el conductor haya sido extendido entre dos postes, procederá estirarlo tensión
+se a hasta la y
+altura de diseño.
+Una vez finalizadas todas las obras, procederá realizar las pruebas
+se a necesarias para verificar el
+buen funcionamiento de la línea.
+Para la puesta marcha del trazado del tendido eléctrico, requerirá efectuar
+en nuevo se
+una
+interrupción del suministro eléctrico de 12 horas. Esta desconexión será coordinada
+por espacio con
+la localidad de Mamiña, fín de tomar las medidas minimicen los efectos de
+a que la interrupción del
+suministro. Una efectuadas las pruebas procede restablecer energía
+vez se a reconectar la
+y a
+eléctrica suministrada través de tendido.
+a este
+—
+b) Modificación del Trazado del Acueducto Lagunillas-CMCC
+Considerando las obras de modificación del realizarán forma
+que acueducto se paralela las
+en a
+obras del tendido eléctrico, el replanteo de trazado efectuará conjunto
+su se en con el replanteo cel
+tendido, colocando estacas cada 30 las cuales señalarán el
+m, centro de la zanja que deberá
+se
+excavar para el emplazamiento de la tubería.
+En tomo al eje se excavaría zanja de 1.470 de largo
+una m con retroexcavadora, altura de
+con una
+aproximadamente a
+un metro sobre la clave de la tubería de 8”. Posterior la excavación procederí:
+se
+2 la colocación de corresponderá
+una primera capa, que a arena otro material de similar
+u
+granulometría distribuido uniformemente sobre el fondo, cumplirá la función
+y que de elemento de
+apoyo de la tubería.
+34
+
+--- Página 9 ---
+Sobre este fondo, la tubería sería montada tramos previamente soldados, El traslado montaje
+por y
+se realizaría en el mismo sitio la ayuda de grúa pluma. Posterior al montaje la tubería
+con una es
+sometida pruebas hidrostática las cuales consisten llenar el trazado agua fresca presión,
+a en con a
+hasta alcanzar presión superior la de trabajo normal. Esta condición de prueba mantendrá
+una a se
+por 24 horas, el fin de probar la resistencia de la tubería detectar cualquier posible
+con y
+irregularidad las uniones soldadas.
+en
+Finalmente, la zanja sería rellenada tres capas material, la primera capa será de limpia de
+con arena
+0,3 m de espesor (la que procederá como insumo externo desde proveedores autorizados), la
+segunda de material seleccionado y compactado de forma manual pisón, de 0,3 de
+capa con m
+espesor, y la tercera capa de material de excavación, sin seleccionar, compactado con máquina
+vibratoria, de espesor alrededor de 0,4 de espesor aproximadamente, la que formará montículo
+m un
+a lo largo del trazado en dónde acumular todo el material excavado, por lo que habría material
+se no
+a disponer en el botadero de escombros.
+1233.2 Construcción de Obras del Proyecto Área Planta
+En el Anexo DP-5 del EIA se adjuntan los planos con el detalle de cada de las obras indicadas.
+una
+A continuación describen las actividades contempladas la fase de construcción de las citadas
+se en
+obras físicas del Proyecto Continuidad Operacional
+Todas las actividades de construcción requerirán previamente del replanteo topográfico de las
+plantas según diseño y de las cotas terreno definidas para cada de las obras.
+en una
+La fase de construcción del Proyecto el Area Planta, contempla las actividades:
+en siguientes
+a) Movimientos de Tierra Masivos
+Para [a reubicación de la infraestructura de servicios escogió sitio ubicado al Oeste del
+se un
+botadero de ripios Planta 2, el cual debe intervenido adecuarlo los requerimientos de las
+ser para a
+instalaciones que reubicarán, El sitio ocupa extensión de 7,8 ha por lo que diseñaron tres
+se una se
+plataformas de de, por parte, optimizar el de éste, y por otra, disminuir el costo
+manera una uso
+asociado a los movimientos de tierra necesarios para su adaptación
+Utilizando retroexcavadoras, bulldozer y camiones procederá generar tres plataformas, dos de
+se a
+ellas para albergar el patio de neumáticos y la tercera para albergar el relleno sanitario, la piscina de
+lodos y la bodega de almacenamiento de equipos radiactivos en desuso
+Para las primeras dos plataformas será necesario del orden de los 47.936 m3 de material,
+excavar
+parte del cual utilizará para relleno, el que asciende aproximadamente 29.778 m3. La
+se a primera
+plataforma se perfilará hasta quedar una cota de 2.396 msnm con una pendiente en sentido Sureste
+a
+de 1%. La segunda plataforma se perfilará para quedar a una altura de 4 m sobre la primera
+un
+plataforma, decir cota de 2.400 msnm, pendiente de un 1% en la misma dirección
+es a una con una
+que la plataforma 1. Sobre la segunda plataforma construirá pretil de seguridad con talud
+se un su
+respectivo,
+La tercera plataforma requerirá de excavación de 52.849 m3 relleno de 21.745 m3. Esta
+una y un
+plataforma se perfilará para quedar a una cota de 2.385 msnm, con una pendiente de 1%
+un en
+sentido Suroeste.
+Todos los materiales excedentes de los movimientos de tierra, que se produzca durante la
+construcción de las obras de infraestructura, destinarian botadero de escombros interno que
+se a un
+posee CMCC que localiza continuación del botadero Lastre Sur y que cuenta autorización
+se a con
+sanitaria mediante R.E. N“384/09.
+3s
+
+--- Página 10 ---
+b) Construcción Canal de Contorno
+El canal de contorno corresponde zanja de sección trapezoidal, ancho de 1,50
+a una con un m, un
+largo de 322 de largo, 0,80 de alto la parte más baja, taludes (EV) 1:1 2:3, tal lo
+m m en y y como
+muestra la Figura DP-23 del EIA.
+Los volúmenes de material remover y el excedente los presentan la Tabla
+a o excavar, son que se en
+continuación.
+a
+Excavación m” Material Botadero m
+Relleno m? a
+592 567 25
+Esta canaleta de contorno podrá caudal de 1 m3/s, caudal esperado periodo de
+evacuar un para un
+retorno de 1.000 años, de acuerdo a la información de precipitaciones máximas disponibles el
+para
+área donde localizará la infraestmctura de
+se servicio.
+La construcción de este canal desarrollaría utilizando retroexcavadora avanzaría la
+se una que con
+excavación del canal dispondría el material removido inmedintamente el borde del canal. Con
+y en
+de
+este material generará pretil contención altura será de 0,8 de alto la parte contigua
+se un cuya m en
+al de ancho en el (ver Figura
+canal y 1 coronamiento DP-23 del EIA).
+m
+€) Construccién del Nuevo Camino de Acceso Plataforma de Infraestructura
+a
+El de existente será utilizado para acceder la plataforma donde reubicará la
+camino acceso que a se
+infinestructura será mejorado para facilitar la circulación de vehículos livianos Para el
+y camiones.
+mejoramiento de este camino han considerado los estándares de diseño establecidos el
+se en
+Capítulo 3.200 del Volumen 3 del Manual de Carreteras 2013.
+La construcción de este camino realizaría mediante la remoción del material superficial del
+se
+camino existente, excavación para nivelación y ensanche de la calzada, preparación de subrasante
+y rasante en una extensión de 1.914 m. Los volúmenes de corte y terraplén asociados las obras del
+&
+camino presentan la Tabla DP-37 del ELA.
+se en
+La carpeta de rodado del camino está conformada base de material estabilizado de 0,15
+por una m
+de espesor para la cual sería alrededor de 0,2 8 de ancho, configurar
+necesario excavar m x m para
+la subrasante la cual quedará debidamente nivelada compactada. Sobre la subrasante construirá
+y se
+la rasante que corresponderá una base estabilizada compuesta material seleccionado del
+a por tipo
+consistente suelo tipo grava homogenizado, libre de grumos terrones de arcilla
+en arenosa o 0
+materiales de cualquier otro tipo, el cual obtendrá de situados al de CMCC.
+se sectores interior
+Para la construcción del camino, requerirá el de 2 motoniveladoras 2 retroexcavadoras
+se uso y con
+el objetivo de realizar el perfilado del Además requerirá de 3
+camino. se camiones que transporten
+el material utilizará rellenar la base estabilizada transportar el material será
+que se para y que
+removido y dispuesto el botadero de escombros de CMCC.
+en
+d) Construcción del Nuevo Relleno Sanitario
+El relleno sanitario emplazará sobre plataforma definida la 2.385 sobre la cual
+se una en cota msnm,
+se depositarán, acomodarán compactarán los residuos sobre la superficie del previamente
+y terreno,
+acondicionada tal efecto.
+para
+Las actividades de construcción del relleno sanitario corresponden principalmente la construcción
+a
+de la plataforma, la colocación de de material compactado, la construcción del pretil
+una capa de
+contomo que servirá de soporte lateral de las celdas unitarias, el al recinto la instalación
+acceso y
+de señalética.
+Para la construcción del terraplén consideran taludes (H:V) 3:2 el empleo de materiales
+se y
+seleccionados de las excavaciones material común. La conformación de los taludes
+en exteriores se
+ejecutará medida que vaya levantando el terraplén al final de la ejecución del mismo. Los
+a se o
+36
+
+--- Página 11 ---
+taludes, el terraplén, quedarán compactados al 95% de la densidad máxima del Proctor
+así como
+Standard.
+Para el de las excavaciones, los cortes requeridos serán ejecutados taludes (H:V) 2:3. La
+caso con
+plataforma excavada perfilará y compactard hasta lograr superficie homogénea, limpia
+se una y
+pareja, con una pendiente del 1%.
+En el fondo del relleno sanitario se dispondrá capa de suelo compaetado de 0,15
+una m con una
+conductividad hidráulica equivalente máxima de k-10-5 cs.
+El pretil de apoyo perimetral, 2 de alto taludes (H:V) 3:2, contendrá la plataforma del
+de m y a
+relleno todo perímetro para dar apoyo y proteger del viento las celdas
+nuevo en su a unitarias y
+medida de seguridad frente a posibles caídas de vehículos y/o Será construido
+como personas. con
+relleno común compactado, podrá seleccionado de la excavación de la plataforma
+un que ser misma
+que la sustenta, Se estima que el material necesario para construir el pretil de contorno será de 2.952
+m3. El material excedente se dispondrá el botadero de escombros de CMCC.
+en
+El relleno sanitario considerará un cerco perimetral, portón, puerta lateral y garita, para mantener
+controlado al recinto. El cerco perimetral estará compuesto de pilares de
+un acceso acero
+galvanizados de 60 60 1 mm, espaciados 2,5 m entre sí, y malla de acero tipo ACMAFOR 200
+x x
+50 mm de 1,8 de altura. El portón será de doble hoja de 2,5 cada hoja, perfil galvanizado de
+x m m
+50 50 1,5 al costado tendrá puerta de 1 de ancho pilares de 100 100 2
+x x mm y una m con x x mm
+y malla tipo ACMAFOR.
+La garita será una caseta prefabricada de 8,5 m2 y dispondrá de personal de CMCC que cumpla
+se
+el rol de controlador para el control del ingreso/salida ce vehículos y registro de los residuos,
+su
+volumen y peso,
+En la de ingreso instalará letrero informativo que consigne la siguiente información:
+zona se un
+Na Advertencia de sólo ingreso de personal autorizado
+Nombre de la instalación
+Persona responsable y número telefónico
+Horarios y días de la semana que acepta el ingreso de residuos
+en se
+pueden recibir
+Tipos de residuos que
+se
+Para la construcción del relleno sanitario, se requerirá el trabajo de 1 motoniveladora, 2
+retroexcavadoras, 2 rodillos compactadores y 1 un cargador frontal, los cuales trabajarán
+para
+construir la plataforma del relleno, compactación del área de disposición de residuos la
+y
+construcción de los pretiles de contorno. Para la instalación del perimetral y la instalación del
+cerco
+portón acceso se requerirá de maquinaría para soldar las mallas y unirlas los perfiles de soporte.
+de a
+e) Construcción del Nuevo Patio de Almacenamiento de Neumáticos Usados
+La construcción del nuevo patio de almacenamiento de neumáticos usados considera la construcción
+de la plataforma y de pretil de contorno.
+un
+La plataforma que sustentará el patio de neumáticos se construirá realizando movimientos de tierra
+para lograr dos niveles, los que estarán situados en las cotas 2.396 msnm y 2.400 msnm, Para ello
+realizarán excavaciones masivas, rellenos y pretiles perimetrales través de maquinaria pesada.
+se a
+Para la construcción de los terraplenes considera talud de 3:2 (H:V). Estos serán construidos
+se un
+con materiales seleccionados de las excavaciones de material común. La conformación de los
+taludes exteriores podrá ejecutarse medida que vaya levantando el terraplén bien al final de
+a se o
+la ejecución del mismo.
+Todas las plataformas excavadas material común deberán perfilarse compactarse hasta lograr
+en y
+superficie homogénea, limpia pareja, pendiente del 1%, de tal de facilitar el
+una y con una manera
+escurrimiento de agua hacia las quebradas naturales.
+
+--- Página 12 ---
+El patio de almacenamiento de neumáticos contempla todo el contorno la construcción de
+en un
+pretil de seguridad, como medida de seguridad frente posibles caidas de vehículos y/o
+a personas.
+Este pretil será de 2 de altura, taludes proporción 3:2 (H:V) ancho de
+m con en y con un
+coronamiento de 1 El pretil será construido relleno común compactado, será
+m. con un que
+seleccionado de la misma excavación de la plataforma que lo albergará. Se estima volumen de
+un
+materiales para la construcción del pretil de 6.640 m3.
+Para la construcción del patio de acopio de neumáticos usados, requerirá el trabajo de 2
+se
+motoniveladoras, 4 retroexcavadoras, 4 rodillos compactadores cargador frontal, los cuales
+y un
+trabajarán para construir la plataforma del relleno, compactación del área de disposición de residuos
+y la construcción de los pretiles de contomo.
+En el ingreso instalará señalética de similares caracteristi contenido aquella
+se una y que que se
+instalará el relleno sanitario.
+en
+f) Construcción de la Nueva Bodega de Almacenamiento de Equipos Radiactivos Desuso
+en
+Respecto de la relocalización de la actual bodega de almacenamiento de equipos radiactivos
+en
+desuso, la edificación consistiría estructura de piso de 4,8 5,8 2,3 de alto
+en una un m x m y m con
+ventanas, la cual se materializará albañilería confinada de hormigón armado
+en en marcos y una
+losa de techo de hormigón, la cual será protegida estructura liviana de Metalcom planchas
+por una y
+de Zincalum techumbre, Estará dotada de ventanas fijas la parte superior. La será
+como en puerta
+especial, confeccionada láminas de plomo.
+con
+La construcción de la bodega contempla actividades relacionadas excavaciones,
+nueva con
+fundaciones, hormigonado albañilería, la instalación de perimetral el control de
+y y un cerco para
+acceso a la bodega.
+Las excavaciones requeridas el radier de fundación serán realizadas forma manual
+para en y
+corresponde a base de 4,8 5,8 0,5 de profundidad toda la base.
+una m x m y m en
+El radier de fundación de la bodega se confeccionará hormigón H25, el cual depositará sobre
+en se
+un emplantillado revestido polietileno. Sobre la fundación confeccionará sobrecimiento
+con se un
+de 0,2 de altura sostener la albañilería que montará sobre los perimetrales de la
+m para se muros
+bodega.
+Los moldajes utilizar, serán metálicos tanto los la losa de techo. Previo al
+a para muros, como para
+moldaje de losa de techo, hará nivelación óptima de las alzaprimas la nivelación
+se una para asegurar
+de dicha losa,
+El hormigón requerido la confección de las fundaciones losa será transportado hasta el frente
+para y
+de trabajo mezcladores.
+en camiones
+Para la cubierta se colocará protección de losa de techo, la cual estará compuesta de 4 cerchas
+una
+de madera apoyadas la losa, cubierta de Zincalum ondulado.
+en y una
+Para el control de hacia la bodega, montará reja perimetral de las mismas
+acceso se una compuesta
+características que la que Eabilitará el relleno sanitario.
+se en
+En la de ingreso instalará letrero informativo consigne la información:
+zona se un que siguiente
+LLL Advertencia de sólo de personal autorizado
+ingreso
+Nombre de la instalación
+Persona responsable número telefónico
+y
+Señalética de peligro radiactivos
+equipos
+38
+
+--- Página 13 ---
+8) Construcción de la Nueva Piscina de Lodos
+Las actividades a desarrollar para la construeción de la piscina de lodos reemplazará la
+nueva que a
+actual piscina en el del Proyecto Continuidad Operacional, corresponden de
+marco a movimientos
+tierra, construcción de pretiles, instalación de geomembrana montaje de perimetral.
+y cerco
+En primer término harán excavaciones de tierra necesaria para obtener la cubeta
+se en que se
+emplazará la piscina, para lo extraerá volumen total de 7.300 m3. El área donde está
+que se un
+localizada la piscina de lodos, encuentra la cota 2.385 Para ello utilizará | cargador
+se en msnm. se
+frontal, | retroexcavadora | rodillo compactador.
+y
+Como medida de seguridad frente posibles caídas de vehículos y/o personas todo el contorno
+a en
+de (H:V),
+de la piscina, construirá un pretil de seguridad de 1,5 altura, taludes 3:2 ancho
+se m con un
+de coronamiento de 1,5 Para el pretil utilizará material de relleno común compactado
+m. se
+proveniente de la excavación de la piscina. La conformación de los taludes irá ejecutando
+se a
+a
+medida que se vaya levantando el pretil. Se estima, de acuerdo las cubicaciones, volumen de
+un
+material el pretil de 1.395 m3.
+en
+La piscina de lodos será revestida con una geomembrana de 1,5 de espesor, resistente la
+mm 2
+radiación solar, la cual tendrá por objetivo contener la humedad proveniente de los lodos hasta que
+ésta evapore.
+se
+Para la instalación de la geomembrana, la superficie a recubrir dejará lisa, libre de objetos
+se
+cortopunzantes, piedras angulosas y/o cualquier otro elemento pueda rasgarla, Luego
+que se
+extenderán las láminas conforme al esquema correspondiente respectivos traslapes. Los
+con sus
+paños de geomembrana asegurarán utilizando bolsas de y/o cualquier otro material de la
+se arena
+zona que evite el levantamiento por acción del viento. Las entre láminas serán luego
+uniones
+soldadas por fusión y luego serán sometidas ensayos no destructivos que existan
+a para asegurar no
+defectos,
+El anclaje de las membranas de impermeabilización la parte superior se realizará mediante la
+en
+construcción de zanjas perimetrales sobre la berma de coronamiento, las cuales permitirán aftanzarla
+mecánicamente, mediante un relleno compactado, absorbiendo de esta forma las dilataciones y
+contracciones de la geomembrana y evitando desplazamiento hacia la piscina.
+su
+La piscina de lodos considera las medidas para asegurar la impermeabilización de
+nueva necesarias
+sistemas. Adicionalmente, el Proyecto incorporará para esta obra la instalación de sistema de
+sus un
+detección de filtraciones, según se indica continuación.
+a
+—
+Y Impermeabilización de piscina de lodos.
+La piscina de lodos cuenta con sistema de impermeabilización constituido por doble membrana
+un
+de HDPE de 1,52 entre las cuales está dispuesta una malla Geonet de 5 la cual tiene
+mm, mm, como
+objetivo principal facilitar el escurrimiento de los líquidos que pudieran superar la primera barrera
+impermeable de HDPE. Sobre este sistema dispone base estabilizada de 20 de
+se una cm espesor
+para permitir la operación de un equipo menor que pueda manipular y disponer los lodos al interior.
+Según lo que se indicó en Adenda 1 de fecha 06.05.2014, Sección Descripción de Proyecto,
+respuesta observación 17, el sistema descrito anteriormente garantiza la completa
+a con se
+impermeabilización de la piscina de lodos.
+—
+Y Sistema de detección de filtracionss.
+Se incorpora para esta obra la instalación de sistema de detección de filtracionos entre la
+un
+detectar
+gcomembrana primaria y la geomembrana secundaria, para cualquier líquido sobrepase
+que
+la primera. Este sistema estará constítuido por cañería de HDPE ranurada, de 100 de
+una mm
+diámetro, que se localizará de los bordes de la piscina y se conectará a una cámara de
+en uno
+inspección localizada fuera de ésta, la que será revisada con periodicidad mensual operador
+por un
+de CMCC, de de detectar posibles filtraciones. Esta cañería estará dispuesta zanja de
+manera en una
+0,5 de ancho 0,5 de alto que construirá el punto bajo, lo largo de de los costados
+m x m se en a uno
+de la piscina. Esta zanja estará rellena con material filtrante compuesto por grava fina de canto
+rodado tamaño máximo de 14” y 14”, depositado sobre de de espesor 10 em.
+con una cama arena
+39
+
+--- Página 14 ---
+para que cualquier filtración fluya hacía el sistema de detección, el fondo de la piscina tendrá
+una
+pendiente de 1% hacia el costado donde se encontrará instalado el filtro.
+Para evitar el ingreso al área de la piscina de lodos, considera la construcción de
+se una reja
+perimetral de similares características aquella que montará el perímetro del relleno
+que se en
+sanitario.
+12.3.3.3 Insumos Logística Para la Fase de Construcción
+y
+a) Agua Potable Industrial
+e
+Considerando dotación máxima esperada de 50 30 la construcción de la
+una y personas para
+infraestructura de servicios y tendido eléctrico CMCC-Mamiña acueducto Lagunillas-CMCC
+y
+respectivamente, la fase de construcción, el promedio de potable será de 5 3
+en consumo agua y
+m’/dia correspondientemente, basado dotación de 100 I/persona/dia. El potable
+en una agua para
+higiene y aseo personal sería proporcionada las instalaciones de la de cambio de CMCC. El
+en casa
+agua para consumo humano será proporcionada en bidones comerciales dispensadores, los
+con
+cuales estarán habilitados en los frentes de trabajo.
+Para el de la humectación de caminos y frentes de trabajo utilizarán aljibe los
+caso se camiones
+cuales abastecerán de desde el reservorio desde las instalaciones ad hoc la planta de
+se agua o en
+tratamiento de aguas servidas.
+b) Combustibles
+El consumo de combustible (petróleo diesel gasolina) será suministrado desde las actuales
+y
+instalaciones de CMCC, estimándose aproximado de 50 m?/día.
+un consumo
+© Energía Eléctrica
+Para la fase de construcción, la energía eléctrica los frentes de trabajo será
+necesaria en
+proporcionada por medio de generadores diesel.
+-
+d) Instalaciones Sanitarias
+En los frentes de trabajo instalarán baños químicos portátiles los cuales serán suministrados
+se y
+mantenidos por empresas autorizadas para ello. El número de baños químicos instalar cada
+a en
+frente de trabajo determinará conforme lo establecido el D.S. N° 594/00 Ministerio de Salud.
+se a en
+€) Logística
+Dado que existirá campamento el área de trabajo durante la fase de construcción, el
+no un en
+personal viajaría diariamente desde la localidad de Pozo Almonte hasta las dependencias de CMCC.
+El traslado realizará buses de transporte de pasajeros (tipo minivan)
+se en y camionetas
+En las dependencias de CMCC, el personal labore las obras de construcción del Proyecto
+que en
+utilizará el casino y de cambio alimentación, cambio de personal
+casa para ropa y aseo
+respectivamente.
+Los serán transportados desde los puntos de abastecimiento cualquier
+insumos como otro
+insumo
+necesario para la operación de CMCC, camiones apropiados la transportar.
+en para carga a
+En lo que refiere al transporte de personal estima promedio requerirá de 2 buses
+se se que en se
+diarios y máximo de 3 buses durante los 10 al 12.
+un meses
+1234 Fase de Operación
+La fase de operación del Proyecto Continuidad Operacional las actividades
+considera que se
+desarrollarán la extensión profundización del la extensión de los Lastre Sur,
+para y rajo, botaderos
+Lastre Oeste y el botadero de ripios Planta 2, además de la operación los servicios
+de la
+40
+
+--- Página 15 ---
+infraestructura que se contempla reubicar. Todas las demás actividades propias de la actual
+operación de CMCC mantendrían sin modificación.
+se
+1234.1 Área Mina
+y
+a) Extension Profundización del Rajo
+En el marco del Proyecto Continuidad Operacional la explotación del rajo realizaría conforme al
+se
+método convencional de explotación cielo abierto, hasta ahora, y los equipos que
+a como con
+actualmente CMCC utiliza la extracción transporte de mineral estéril. Durante la fase de
+para y y
+operación del Proyecto Continuidad Operacional prevé desde el rajo promedio de
+se remover un
+217.030 ton/año de material (mineral y estéril).
+La extracción y movimiento de material tendría año de máximo movimiento mina el año
+como
+2016, tasa promedio de 261.222 ton/día. El movimiento de material comenzaría descender
+con una a
+nivel de actividad partir del año 2021, para llegar mínimo el año 2023 una tasa
+en a a un con
+promedio de movimiento de 55.556 ton/dia. Los movimientos de materiales promedios diarios hasta
+el año 2023, presentan la Tabla DP-40 del ELA.
+se en
+La extensión del rajo considera su desarrollo sobre superficie adicional de 113,46 ha en tanto
+una
+que la profundización de éste considera el desarrollo de un total de 24 36 bancos de 10 y 15 de
+a m
+alto, decir, descender desde la cota 2.280 actual hasta la cota de 2.210 el año
+es msnm msnm en
+2023, llegando profundidad final de 360 respecto de la cota de salida al chancado,
+a una m
+Tal como en la operación actual, las operaciones unitarias para el desarrollo del rajo durante la fase
+de operación del Proyecto Continuidad Operacional consideran perforación, tronadura, carguío y
+transporte. Dichas actividades serían desarrolladas de la misma forma que en la actualidad.
+Respecto los de extracción, transporte del Área Mina, la flota actual
+a equipos y servicios sería
+mantenida, contemplándose sólo los respectivos reemplazos por fin de vida útil de los equipos,
+si
+corresponde.
+Previo al inicio de la explotación de aquellas fases que interceptan la napa freática, sería necesario
+efectuar tareas de drenaje. Para ello, el Proyecto contemplaria la implementación de un sistema de
+drenaje de aguas que se alumbrarán producto de la profundización del rajo, cuyo objetivo sería
+evacuar las aguas que acumulen el fondo rajo. El alumbramiento produciría dado que el
+se en se
+nivel de fondo de la estará cota inferior al nivel de subterránea, el que encuentra
+mina a una agua se
+en tomo a la cota 2.290 msnm. Este sistema estaría conformado por tres pozos, cuyas profundidades
+varían entre los 250 y los 120 m, todos de 4” de diámetro efectivo. Esto permitiria la instalación
+m
+de bombas sumergibles que extraerán agua de acuerdo los requerimientos establecidos la
+a en
+estimación hidrogeológica cuyo valor máximo se estima 7,1 Us para el periodo 2013 2023.
+en
+-
+Los pozos del sistema de drenaje serían construidos de manera secuencial, dependiendo de los
+niveles y sectores donde se irá profundizando el rajo y que operacionalmente lo permita, una
+vez
+establecido el nivel de fondo de esa árca y la actividad de extracción de mineral.
+cese
+La localización de los pozos está relacionada el desarrollo de la mina, la que constituye
+con se como
+sumidero natural del agua subterránea circundante al rajo, deformando la piezometría del sector
+un
+y dirigiendo el flujo hacia interior. Esto produce que el drenaje manifieste forma de lagunas
+su se en
+interiores que surgen el fondo del rajo. Por otra parte, la presencia de fallas geológicas mayores,
+en
+configuran como vías preferenciales de flujo del agua subterránea, lo que acrecentaría este
+se
+direccionamiento hacia las fases más profundas y permiten establecer el criterio de localización de
+los pozos del sistema de drenaje.
+Adicionalmente los pozos, instalarían estanques de abastecimiento que surtirán el agua
+a se
+recolectada a través de cachimbas habilitadas para el llenado de los camiones aljibes de la operación
+de esta forma utilizar el agua drenada el regadío de los interiores de CMCC
+y en caminos
+principalmente.
+En
+
+--- Página 16 ---
+Y Desaguado del
+rajo
+La actividad de desaguado del rajo obedece principalmente criterios de seguridad
+a minera, ya que
+las aguas alumbradas pueden riesgo la estabilidad de taludes.
+poner en
+A continuación presenta el detalle de cómo implementará el sistema de desaguado del
+se se rajo.
+Descripción General
+El sistema consiste la habilitación de de desaguado del ubicación diseño
+en pozos rajo, cuya y
+tentativos han propuesto de acuerdo al modelo hidrogeológico numérico presentado el EIA
+se en
+(Anexo ET-1 Capítulo 4: “Evaluación de Impactos”).
+Para la implementación del sistema de de bombeo, de acuerdo los resultados de la
+pozos a
+simulación mediante el modelo numérico hidrogeológico, ha determinado la de
+se existencia tres
+potenciales de afloramiento de agua subterránea, las cuales
+Zonas son:
+«Fondo del rajo el pit poniente.
+en
+Fondo del rajo el pit oriente.
+en
+«Fondo del rajo en el sector nororiente
+De acuerdo lo simulado mediante el modelo numérico hidrogeológico, mantendrá el nivel del
+a se
+«gua subterránea 20 bajo el nivel de la superficie topográfica del fondo del rajo
+unos m para asegurar
+la condición operacional adecuada. Para ello deberán extraer los caudales señalados la Tabla
+se en
+AD3 de la Adenda N*1 de fecha 06 de de 2014.
+mayo
+Los caudales indicados la Tabla AD-3 corresponden al caudal extraer, medio de los
+en a por pozos,
+para que el nivel del agua subterránea alcance el nivel objetivo, equivalente 20 bajo la
+a m cota
+topográfica del fondo del rajo. Esta información complementada la Tabla 1.4-2: Caudal
+es con
+medio anual equivalente de entrada de subterránea al del rajo equivalencia
+agua interior con entre
+los años de vida del Proyecto Continuidad Operacional los años de la Adenda N°2 de
+y en curso,
+fecha 18 de diciembre de 2015.
+De acuerdo los resultados de las pruebas de bombeo realizadas durante el año 2013 los
+2 en pozos
+HG-04 HG-05, construidos el fondo del rajo, obtuvo caudales de bombeo continuos de
+y en se unos
+0,8 U's, manteniendo el nivel dinámico constante, Estos piezómetros fueron construidos el
+con
+propósito de realizar pruebas hidráulicas caracterizar los parámetros hidráulicos de las diferentes
+y
+unidades hidrogcológicas.
+Para el sistema de almacenamiento, han diseñado depósitos el extraída, dichos
+se para agua en
+depósitos se realizarán mediciones mensuales determinar calidad. El vaciado de los
+para su
+depósitos será realizado por camiones aljibes, los cuales utilizarán el la preparación de
+y agua para
+bischofita humectación de frentes indistintamente.
+Características del Sistema
+Las principales características de este sistema de desaguado los
+son siguientes:
+Sector poniente del fondo del
+* rajo
+En el sector poniente las tasas de bombeo variarán entre 0 0,7 Us del año 1 del
+y a partir
+comienzo del desaguado. Estas tasas de extracción consideran bombeos simultáneos desde
+varios pozos, cada propio depósito de 20 m”. La ubicación de de los
+uno con su unos uno
+estanques y la distribución de las tuberías presentan la Tabla AD-3.
+se en
+«Sector oriente del fondo del rajo
+partir
+Enel sector oriente las tasas de bombeo varían 1,6 3,1 Vs del año 1 del
+entre y a comienzo
+del desaguado. Originalmente han considerado volúmenes cada depósito de 20 m”. En
+se para
+la Figura AD-3 presenta la ubicación de de depósitos.
+se uno estos
+
+--- Página 17 ---
+«Sector nororiente del fondo del rajo
+En el sector nororiente las tasas de bombeo varían entre 0 0,9 Us, partir del año 1 del
+y a
+comienzo del desaguado, las que serán extraídas desde varios cada
+pozos, uno con su
+respectivo depósito, de dimensiones similares los considerados los anteriores
+a en casos
+En la Figura AD-3 de la Adenda N'1 de fecha 06.05.2014 detalla la ubicación de los
+se
+depósitos señalados anteriormente.
+La operación de cada dependerá del momento la necesidad del
+pozo en que comience
+desaguado en las tres zonas potenciales indicadas anteriormente.
+Una de las medidas de diseño propuesta el control de material particulado el Área
+para en
+Mina y particular, los caminos que utilizarían durante esta fase, sería la aplicación de
+en en se
+Tratamiento Supresor de Polvo (TSP), mediante el de bischofita el regadío de los
+un uso en
+caminos principales de la mina. Actualmente CMCC cuenta 32,5 km de de los
+con caminos
+cuales 13,4 se encuentran tratados bischofita. El Proyecto contempla cubrir la totalidad de
+con
+los caminos principales utilizados por la operación minera, proyectando control de
+un
+emisiones de un 80% en promedio, de acuerdo a los ensayos realizados al método actualmente
+utilizado.
+b) Operación de Extensiones de Botaderos Lastre Sur y Lastre Oeste
+En esta fase contempla la extensión tanto del botadero Lastre Sur y Lastre Oeste, en los cuales
+se se
+y
+acopiarán 394,8 Mion 395,4 Mton respectivamente, Ambos botaderos avanzarían desarrollo
+en su
+rellenando los sectores destinados la ampliación de los botaderos originales mediante el volteo del
+a
+material desde los las plataformas de vaciado. A estas plataformas accede
+camiones mineros en se
+por rampas internas y externas objeto de la capacidad de cada de los sectores y
+a maximizar uno
+contarán con pretiles e iluminación los cuales otorgarán las condiciones de seguridad requeridas
+para la operación de los equipos. La mantención de los pisos y rampas se efectuaría con maquinaria
+auxiliar tales bulldozer y motoniveladoras.
+como
+El botadero Lastre Sur contempla entre 1 4 bancos, alturas entre 30 90 m, desacoples
+a con m y y
+entre bancos de entre 35 y 40 La altura máxima será de 160 la parte del botadero,
+m m. m en sur
+llegando una cota final de 2.820 En el sector norte del botadero, la altura máxima será de
+a msnm.
+150 m alcanzando la cota 2.870 En tanto, el botadero Lastre Oeste, considera
+msnm. una
+configuración de 4 bancos, alturas entre 40 y 80 y desacoples entre bancos de 50 m, dónde
+con m m,
+Ia altura máxima será de 240 logrando cota final de 2.560
+m una msnm.
+e) Operación Tendido Eléctrico CMCC-Mamiña
+No sufriría modificaciones respecto de su operación actual, de acuerdo lo descrito el base
+a en caso
+del Proyecto. Esta infraestructura continuará transmitiendo la energía hacia la localidad de Mamiña,
+en la tensión de 11 Kv y las principales actividades durante la operación, remiten inspecciones
+se a
+visuales. Este tipo de tendido eléctrico no requieren de actividades permanentes de mantención y
+sólo realizarán trabajos por cortes de tendido inesperados.
+se
+d) Operación Acueducto Lagunillas-CMCC
+No sufriría modificaciones respecto de operación actual, de acuerdo lo descrito en el caso base
+su a
+del Proyecto. Durante la operación continuarfan las mismas actividades de inspección y
+mantenimiento preventivo que actualmente desarrolla CMCC el acueducto. Esto corresponde
+en a
+actividades de inspección de tubería, válvulas y cámaras de alivio por todo el trazado del acueducto.
+12.3.4.2 Operación del Proyecto Area Planta
+a) Operación Botadero Ripios Planta 2
+En la fase de operación, los ripios provenientes de la Planta 2 seguirían depositándose como hasta
+ahora.
+43
+
+--- Página 18 ---
+Desde la pila, el material agotado sería colocado sobre de 177 ton mediante cargador
+camiones
+frontal. Este ripio, desde el punto de vista geotécnico, corresponde material granular de
+a un grano
+medio, constituido fragmentos de de variada granulometría proveniente de las pilas de
+por rocas
+lixiviación.
+En el frente activo del botadero de la depositación sería vertido libre de
+ripios por y, con apoyo
+maquinaria tipo tractor, la cual encargará de acomodar el material el frente libre, dejándolo
+se en
+acopiado con ángulo de natural de 37°. La depositación de efectuará
+un reposo ripios se con
+desacoples que de los 40 60 conservándose el de alturas del botadero de
+van m a m, rango ripios
+actual que del rango de 40 160
+son ma m.
+Enel sector de extensión del botadero de ripios Planta 2 durante la fase de operación del Proyecto,
+y
+se implementarían medidas objetivos serían el disminuir el potencial de infiltraciones
+cuyos riesgo
+de solución, desde éste botadero.
+Estas medidas serán descritas el punto 2.3.6.4 Medidas Botadero de Ripios Planta 2 Capítulo
+en y
+Medidas de Mitigación, Reparación Compensación, ambos del informe,
+y presente y
+complementado por los antecedentes presentados respuesta 2, capítulo Descripción de Proyecto,
+en
+de la Adenda N°2
+Y Reubicación Pozo de Monitoreo Aguas subterráneas
+Producto de la extension del Botadero de Planta 2 requerirá reubicar 1 de monitoreo
+ripios se pozo
+de aguas subterráneas. A continuación, presentan los antecedentes de modificación.
+se esta
+Antecedentes del Pozo reubicar
+* a
+Dado que el pozo PL-15 quedará próximo al de la extensión proyectada del botadero de
+pie
+Ripios Planta 2 considera reubicarlo, tal la Figura AD-19 de la
+se como se muestra en Adenda
+NL. El nuevo pozo denomina PL-15
+se
+Se considera reubicar dicho año de anticipación la inutilizacion del actual
+pozo con un a pozo
+PL-15, de tal de contar con datos contemporáneos ambos compararlos.
+manera en pozos para
+Los demás pozos de la red de monitoreo sufrirán cambios. Estos la
+no pozos se presentan en
+Figura AD-20 del archico digital Adenda N°1 de fecha 06.05.2014.
+Caracteristicas del pozo reubicado medidas PL-15.
+*
+y para cegar
+A contimación presentan las características constructivas del reubicado
+se pozo y las
+actividades que adoptarán para cegar adecuadamente el inutilizará.
+se pozo que se
+Las coordenadas geográficas profundidad del reubicado indican la Tabla
+y pozo se en AD-6 de
+la Adenda N*1 de fecha 06.05.2014. La ubicación de la Figura
+este pozo se muestra en AD-19
+de la Adenda N*1 de fecha 06.05.2014.
+En la Tabla AD-7 de la Adenda N°1 de fecha 06.05.2014, características
+se resumen las
+principales del PL-15-2. Se realizará perforación de correspondiente
+pozo una 10 a 15 m al
+antepozo, el cual será habilitado tubería de de aproximadamente 6” de diámetro.
+con acero
+—
+Sellado pozo que se inhabilitará (PL-15)
+*
+A continuación listan las actividades el sellado del PL-15,
+se para pozo
+EEES, Extracción total parcial de la tubería
+o de revestimiento
+Instalación del material sellante la parte inferior del
+en pozo
+Rellenado mediante agregados
+Instalación de Sello puente
+Sellado superficial de la perforación
+a
+
+--- Página 19 ---
+Un mayor detalle sobre la ejecución de estas actividades, presenta el Anexo 1.18:
+se en
+“Procedimiento pozo de monitoreo” de la Adenda NI de fecha 06.05.2014.
+cierre
+b) Operación del Nuevo Relleno Sanitario
+El Proyecto contaría relleno sanitario cuyas actividades durante la operación serían
+con un nuevo
+similares a la operación actual, toda que el recinto tiene características de diseño similares
+vez nuevo
+al actual, la tasa de generación de residuos domésticos y asimilables domésticos se mantiene,
+a no
+varía la composición de éstos y la recolección y traslado mantendrá de acuerdo al procedimiento
+se
+actual
+La operación del nuevo relleno sanitario se encuentra detalle descrita el Anexo DP-6 del EIA.
+en en
+El diseño del relleno sanitario proyectó para cubrir los requerimientos de la operación de CMCC
+se
+durante 7 años, considerando tasa de generación de residuos sólidos equivalentes una dotación
+una a
+media de 2.000 personas. Además, contempla la disposición final de lodos sanitarios,
+acondicionados y tratados, provenientes de la planta de tratamiento de aguas servidas. De acuerdo
+a la tasa de generación actual, y dado que contempla mayor generación el del
+no se una en marco
+Proyecto Continuidad Operacional, se estima que anualmente se dispondrían 3,260 m3/año de
+residuos sólidos domésticos y asimilables (RSD y RIS-AD) consistentes en papeles y cartones no
+reciclables, bolsas, material plástico y contaminados y restos de material orgánico e
+envases no
+inorgánico proveniente del casino, oficinas, y actividades administrativas, entre otros. En tanto, la
+tasa de generación de lodos sanitarios actualmente de 46 m3/año mantendría de orden
+es y se ese
+hasta el año 2023
+Cabe señalar que los residuos asociados a despuntes de madera, fierros, mallas u otros de similar
+característica, serán tratados como residuos industriales no peligrosos y serán almacenados y
+dispuestos tal, de acuerdo al Plan de Manejo de Residuos de CMCC. Por lo tanto, estos
+como
+residuos no serán dispuestos como residuos domésticos.
+El relleno sanitario sería operado base a celdas unitarias. Una celda unidad de manejo de
+en es una
+residuo caracteriza tener un frente de trabajo activo inactivo, altura determinada un
+y se por o una y
+activa. La
+avance diario, que está El frente de trabajo tendrá 3 de ancho máximo. altura
+si es m como
+de la celda, quedará determinada la descarga directa del residuo desde el camión su valor se
+por y
+estima en 1,2 m con un talud de 38°. Para la operación del relleno se contempla un avance diario de
+2,54 estimado a partir de una tasa de generación de residuos de 9,1 m3 /día en CMCC.
+m
+Una vez dispuestos los residuos, se procede a su cobertura colocando una capa de 0,15 m, lo cual
+permite evitar el contacto de éstos el medio ambiente, impidiendo que arrastrados por el
+con sean
+viento y controlando la proliferación de vectores sanitarios el relleno, riesgos de incendio y el
+en
+eventual contacto de aguas lluvia con el material residual, Para la disposición de la cobertura se
+utilizará diariamente cargador frontal provisto de balde de 2 m3 de capacidad. El material
+un un
+requerido para el recubrimiento diario será obtenido desde área externa al relleno sanitario,
+un
+acopiándose volumen suficiente para resguardar las necesidades de al 15 días de
+un menos
+operación. El volumen diario para cubrir los residuos sólidos domésticos será de
+necesario
+aproximadamente 1,5 m3/día, por lo que para periodo de 15 días, será necesario disponer de
+un un
+volumen de 22,5 m3 de material de cobertura mínimo.
+como
+El material contemplado para la cobertura final de los dos niveles del relleno sería de 4.500 m3, el
+cual sería obtenido del material sobrante proveniente de la confección de la plataforma que se
+conformará para albergar al relleno sanitario.
+Para lograr correcta operación del relleno sanitario, de acuerdo lo dispuesto la legislación
+una a en
+vigente los estándares de CMCC, todo momento se respetarán los siguientes estándares de
+y en
+operación:
+-
+Y Elrelleno sanitario deberá permanecer cerrado candado después de la jornada de operación.
+con
+Y Enel relleno sanitario dispondrán únicamente residuos peligrosos de origen doméstico,
+se no
+debidamente autorizado por la autoridad sanitaria, Se excluirá el ingreso de Residuos
+Peligrosos Industriales.
+e
+45
+
+--- Página 20 ---
+44% Los residuos dispuestos el relleno deberán
+en sanitario no ser extraídos.
+En las instalaciones del relleno sanitario mantendrán animales
+no se o aves.
+En el relleno sanitario realizarán de residuos, hierbas En
+no se quemas u otras materias. caso
+cualquier combustión
+de presentarse deberán de inmediato las medidas
+tomarse necesarias para
+sofocar las llamas.
+Y Se debe mantener acopio de material de cobertura garantice la operación
+un que normal del
+relleno sanitario al 15 días.
+por menos
+Y Los caminos de interiores, aledañas, deberán
+acceso e y sus zonas permanecer limpios y libres
+de residuos todo momento.
+en
+Y Se mantendrá libro de registro de la operación del relleno el cual
+un sanitario, en se anotarán
+las condiciones de operación, los datos de las las anomalías demás
+personas que ingresan, y
+hechos relevantes ocurridos durante el día
+Y El de personal la del relleno sanitario debe
+acceso ajeno a operación autorizado por el
+ser
+personal controlador cargo.
+a
+Y El personal ingrese labore el relleno sanitario deberá
+que y/o en contar los implementos de
+con
+seguridad de commicación correspondientes.
+y
+Con el objetivo de garantizar control eficaz de los residuos ingresan al relleno sanitario,
+un que se
+realizaría control de ingreso.
+un
+Estimación de la Generación de Biogás Relleno Sanitario
+en
+Para que genere biogás fundamental la presencia de los residuos sólidos doméstico:
+se es agua en
+Las condiciones pluviométricas hidrológicas de la de emplazamiento del relleno sanitario,
+e zona
+junto con las condiciones de cobertura diaria de los residuos, señalar
+permiten que el agua que
+se
+podría infiltrar los residuos sólidos sería despreciable. En el disponible
+a consecuencia, agua
+para
+la de formación de gas (metano, dióxido de carbono amoniaco) de lixiviados
+reacciones y
+y es
+mínima, corresponde la disponible los residuos depositados.
+y a en
+La estimación de la generación de biogás realizó base la composición química promedio
+se con en
+de kilogramo de residuos húmedos. Dicha composición la Tabla DP-41del
+un se muestra en EIA.
+Los valores de composición fueron obtenidos de Tchobanoglous al, “Gestión Integral de
+et
+Residuos Sólidos”. A partir de estos valores determinó el contenido de C, H, O,
+se neto y N para 1
+mol de ácido sulfhídrico, tal muestra la Tabla DP-42 del ELA.
+como se en
+En la siguiente Tabla los cálculos de Generación de Gases el Relleno Sanitario
+se resumen en
+por
+Kilogramo de Residuo Dispuesto:
+Cor |
+Gas Ha NH: Total
+(cg) |
+Masa generada 365 [9,256 0.157 13,069
+Másica |
+Fracción 0280 [0,708 0.012 1,000
+(kg/m*)(I | |
+Densidad atm-25%C) 0,668 1,842 0717 1.219
+|
+Volumen generado (w’) 049% 0457 0020 10975
+De acuerdo la tasa histórica de generación de residuos CMCC, estima
+a en cada año
+se que se
+generarían 3.260 m/año, lo equivale tasa diaria de 8,9 m?. Si densidad
+que a una se considera una
+de residuos compaciados de 330 kg/m’, la diaria de residuos 2.768,77 kg.
+tasa será de Dado la
+que
+producción de biogás sería de 0,975 m3 kilogramo de residuo, la producción de biogás
+por por celda
+sería de 2.699,5 m3 3.290,8 kg de biogás celda (con densidad del biogás de
+0 por una 1,219 kg/m)
+Sí supone los residuos que dispondrán las celdas degradarían máximo
+se que se en se 5
+como en
+años a una tasa constante en el tiempo, tiene tasa de emisión de 1,8 kg/día de biogás
+se una por celda
+(1,47 m/día de biogás), suponiendo además toda la orgánica los residuos
+que materia presente en
+se degradará.
+Con todo, conforme lo indicado el inciso 3° del artículo N" del DS. 189/05
+a en 16 Reglamento
+Sobre Condiciones Sanitarias y de Seguridad Básicas los Sanitarios sería necesario
+en Rellenos
+no
+implementar sistema de manejo de biogás, toda la altura promedio
+un vez que de cada celda será de
+12m.
+46
+
+--- Página 21 ---
+Estimación de la Generación de Lixiviados
+Respecto de la generación de lixiviados el relleno sanitario considerando la
+en y que
+evapotranspiración mayor que la precipitación (19,6 mm precipitación promedio anual
+es versus
+una evapotranspiración promedio anual de 2692,73 mm), la infiltración sería nula. No obstante, en
+conservador ha contemplado que 25% de la precipitación media anual podría
+un escenario se un
+infiltrar. En ese escenario, la precipitación que infiltraría de 4,9
+es mm.
+De acuerdo la Tabla DP-46 del EIA, concluye los residuos ingresan al relleno tienen
+a se que que
+humedad intrínseca igual al 40%.
+una
+Si la masa de agua presente en los residuos en el área considerada es 165,28 kg y la masa de agua
+retenida por residuos de 132,3 kg, entonces la de lixiviados de 33,08 kg por 1 m2
+secos es masa es
+de superficie. Luego, si considera los 33,08 kg de lixiviados generados 1,2 m3 de
+se que son en
+celda (1 m2 de superficie por 1,2 de altura de celda), lo cual equivale a 396 kg de residuos (con
+m
+densidad de residuos de 330 kg/m3), tiene que por cada kilogramo de residuos dispuestos,
+una se se
+producen 0,08 kg de lixiviados. De acuerdo a esto, se concluye que la producción de líquidos
+lixiviados baja, ya que la práctica generarán gases que consumirán y arrastrarán parte del
+es en se
+agua, por lo que la cantidad de lixiviados sería 0,08 kg. (Detalle de cálculos se encuentra
+menor a
+en el Capítulo Descripción de Proyecto del EIA)
+Disposición de Residuos del Relleno Sanitario Actual
+El relleno sanitario que actualmente en CMCC, se encuentra localizado dentro del área que
+opera
+comprendería la futura extensión del rajo. Considerando lo anterior, el Proyecto contempla los
+que
+residuos domésticos que encuentran ya dispuestos en el relleno sanitario actual y que ascenderán
+se
+finalmente alrededor de 23.000 m3, trasladados hacia un nuevo sitio ubicado dentro de la
+a sean
+área de infraestructura, conformando un relleno sanitario de similares características las que
+mueva a
+el
+los contiene la actualidad. En Anexo 1 .3a: “Actualización área de infraestructura” de la Adenda
+en
+N"1 de fecha 06.05.2014, detallan las características de dicho relleno sanitario. Además, el
+se en
+“Traslado de residuos” de Adenda de 06.05.2014, explica la forma en
+Anexo 1.3b: la N°1 fecha se
+que realizará el traslado de estos residuos
+se
+Respecto de las características de los residuos trasladar, llevó a cabo muestreo representativo
+a se un
+de estos residuos, para posteriormente analizados por empresa externa. Los resultados de
+ser una
+dichos análisis indican los residuos corrosivos, inflamables, reactivos, ni presentan
+que no son
+toxicidad extrínseca. Lo anterior se presenta en el Anexo 1.3c: “Informe de resultados muestreo de
+residuos” de la Adenda N*1 de fecha 06.05.2014.
+La emisión de material particulado producto de este traslado se detalla el Anexo 1.3d:
+en
+“Actualización inventario de y modelación de calidad de aire” de la Adenda N°1 de fecha
+emisiones
+06.05.2014. Los residuos generarán el desmantelamiento del actual relleno sanitario,
+que se por
+corresponde a la reja perimetral, la que será reutilizada en el cierre del nuevo relleno sanitario. No
+contempla la generación de efluentes domésticos, ya esta actividad llevará cabo
+se que se a con
+personal que actualmente desempeña en CMCC.
+se
+€) Operación del Nuevo Patio de Almacenamiento de Neumáticos
+Este patio correspondería área destinada a almacenar los neumáticos en desuso de los
+a una nueva
+de extracción auxiliares el Área Mina operación basaría
+camiones y equipos que operan en y su se
+los procedimientos que emplean la actualidad el almacenamiento de neumáticos
+en se en para en
+desuso. Se espera tasa de generación de 227 neumáticos por año vida útil de alrededor
+una con una
+de 7 años.
+Asimismo, esta área quedarán dispuestos definitivamente tanto los neumáticos existentes como
+en
+los que generarán el Proyecto.
+se con
+La operación del patio de neumáticos contempla los siguientes estándares para funcionamiento:
+su
+Enel patio de neumáticos solo podrán acopiarse neumáticos desuso.
+en
+47
+
+--- Página 22 ---
+Y El patio de neumáticos usados deberá después
+permanecer con su a ceso cerrado de cada
+jornada laboral diurna.
+Y Los neumáticos dispuestos el patio podrán retirados acopiados alli.
+en no ser una vez
+Y Enel patio realizarán ni de
+no se mantenciones retiros materialidad desde los neumáticos
+dispuestos.
+Y Los caminos de interiores, aledañas, deberán limpias
+acceso e y sus zonas permanecer y libres
+de residuos obstáculos todo
+y en momento.
+¥ Semantendrá libro de registro de la operación del de
+un patio neumáticos, el cual se anotarán
+en
+las condiciones de operación, los datos del personal las anomalías demás hechos
+que ingresa, y
+relevantes ocurridos durante la jomada.
+Y El de personal la operación del de neumáticos queda restringido
+acceso a patio al personal
+autorizado,
+Y El personal ingrese y/o labore el de neumáticos debe
+que en patio contar con los implementos
+de seguridad de comunicación del acceder la de operación del patio de
+y caso para a zona
+neumáticos:
+El patio de neumáticos contaría equipos de operación Para el
+no con permanentes en su interior.
+traslado y disposición de los neumáticos usados utilizarían los existentes la operación
+se equipos en
+de CMCC, particular los el taller de mantención de Para el
+y en que operan en equipos mineros.
+traslado se utilizaría un equipo denominado desmontador de neumáticos
+que cuenta con un
+dispositivo auxiliar el de neumáticos de grandes dimensiones.
+para manejo
+En el patio los neumáticos serían acopiados de acuerdo orden establecido de apilamiento
+a un y
+distribución sobre la plataforma de éste. El almacenamiento de los
+neumáticos de mayor
+envergadura realizaría columnas de 4 nenmáticos filas de 20 neumáticos máximo.
+se en y en
+como
+Los neumáticos de tamaño ajustarian las alturas áreas descritas el apilamiento
+menor se a y por
+anterior.
+Para mantener un control registro de los neumáticos dispondrán el patio,
+y que se en se contaría con
+un supervisor por turno. Este supervisor tendrá la autoridad permitir el ingreso de neumáticos
+para
+en desuso y verificar cumplan las disposiciones anteriormente descritas,
+que se para un correcto
+funcionamiento del patio.
+9) Operación Nueva Bodega de Almacenamiento de Equipos Radiactivos Desuso
+en
+La bodega de equipos radiactivos desuso sería utilizada almacenar forma temporal
+en para en
+equipos, particular flujómetros másicos, utilizados la operación de CMCC los cuales
+en en
+son
+considerados equipos radiactivos de categor
+tercera
+Principalmente la operación de la bodega considerará el almacenamiento de los
+equipos radiactivos
+dados de baja fin de vida útil también el almacenamiento temporal de los
+por su y equipos de
+reemplazo de éstos, antes de instalación los sitios específicos requeridos la operación
+su en por de
+CMCC. Los equipos radiactivos dados de baja serían enviados disposición
+a final, conforme lo
+indicado por la Comisión Chilena de Energía Nuclear (CCHEN). equipos
+Los que se almacenarin
+temporalmente corresponderán equipos sellados dados de baja, emisores de
+a que son radiaciones
+ionizantes, que interior pastilla de cesio-137.
+ya en su contienen una Estos equipos radiactivos
+a se
+almacenarán debidamente rotulados, anclados las
+en estantes al piso y paredes para evitar caída
+su
+frente algún evento sísmico. El número máximo de desuso almacenarán
+a equipos la
+en que se en
+bodega sería de 3 unidades al año.
+La operación de la nueva bodega considera los siguientes estándares:
+¥ La bodega sitio de almacenamiento
+es un temporal, por lo que constituye sitio de
+no se como
+disposición final.
+Y Los caminos de el interior de
+acceso y la bodega, deberán limpias libres de
+permanecer y
+obstáculos todo momento.
+en
+¥ La bodega deberá
+permanecer siempre con su acceso perimetral y puerta de acceso ésta
+a
+cerrada.
+48
+
+--- Página 23 ---
+Y Sélo podrán la bodega personal autorizado dicho fin, cuente la
+acceder a para que con
+capacitación y calificación de operador de radiactivos. El ingreso de terceros la
+equipos a
+bodega estará estrictamente prohibido.
+Y Se mantendrá un libro de registro de la operación de la bodega, el cual anotarán los
+en se
+movimientos de ingreso y salida de equipos, los datos personas que ingresan los resultados
+y
+de las inspecciones visuales de las condiciones de la bodega.
+Y En la bodega contará las Hojas de Datos de Seguridad relacionadas los equipos
+se con con
+almacenados y su categorización de peligrosidad.
+Y El personal ingrese la bodega, debe contar los dispositivos de seguridad de
+que a con y
+comunicación propios, en especial, deberán contar los dispositivos de medición
+con
+dosimétrica.
+Para el traslado de los equipos utilizaran vehículos livianos, debidamente identificados
+se y
+autorizados. No requerirá de maquinaria equipos especiales, dado los dispositivos
+se ni que a
+transportar para su almacenamiento son de tamaño reducido. Los equipos radiactivos que
+se
+encuentren almacenados en la actual bodega, serían trasladados siguiendo el mismo procedimiento
+el cuál realiza el traslado de aquellos equipos en desuso que son retirados desde la operación,
+con se
+transportados y almacenados la bodega. Este traslado realizaría viaje y dará aviso
+en se en un se
+previo de ello a la autoridad sanitaria y a la Comisión Chilena de Energía Nuelear.
+Una trasladados los equipos hacía la bodega, procedería desmantelar la instalación
+vez nueva se a
+existente, retirando la reja perimetral para ser enviada al patio de reciclaje de CMCC. Asimismo se
+procedería la demolición de la bodega, retirando y disponiendo los escombros el botadero
+con en
+de escombros de CMCC autorizado tal efecto, localiza contiguo al botadero de estériles
+para que se
+Lastre Sur. Una retirado los escombros, el área queda disponible para que continúe el
+vez avance
+del rajo.
+€) Operación de la Nueva Piscina de Lodos
+La piscina de lodos tiene por objeto recibir y disponer el material residual proveniente de la
+nueva
+losa de lavados de equipos mineros, que generarían forma de lodo. Actualmente el manejo de
+se en
+estos lodos remanentes realizado área de similares características la que producto de la
+es en un
+extensión del rajo, debería relocalizada.
+ser
+En ese contexto, la operación de la piscina diferirá de la actual operación y considera
+nueva no se
+los lodos generados la losa de lavados de el Área Mina
+que en equipos y camiones mineros en sean
+llevados la la cual tendría capacidad de 7.300 m”. En esta piscina se depositarían
+a nueva piscina, una
+los lodos un porcentaje de humedad de alrededor del 75% su secado. Los lodos están
+con para
+compuestos por mezcla de material térreo, aceites y partículas de minerales y han sido
+una
+clasificados residuos peligrosos con base el análisis químico SQC-14204 emitido por
+como no en
+CESMEC y reconocido por la autoridad el Oficio Ordinario N° 2226/06 del Ministerio de Salud.
+en
+En la losa de lavado los lodos serían acumulados en una fosa de decantación desde la cual serían
+extraídos utilizando minicargador y puesto sobre camión estanco para traslado la piscina de
+un su a
+lodos, como hasta ahora. El camión deposita los lodos en el sector activo de la piscina por simple
+volteo.
+La nueva piscina de lodos considera los siguientes estándares:
+Y Sólo podrá transportar depositar lodos desde la planta de lavados de camiones provenientes
+se y
+del taller de mantención de equipos mineros.
+Y El traslado de los lodos realizará mediante camiones acondicionados tal efecto
+se para y que
+pertenezcan empresa autorizada para dicho efecto.
+a una
+Y El sector de la piscina deberá siempre cerrado sólo tendrán
+permanecer con su acceso y acceso
+al recinto los operadores autorizados.
+Y Se mantendrá libro de registro de la operación de la piscina, el cual anotarán los
+un en se
+volúmenes estimados de disposición de lodos, los datos de las personas que ingresan al recinto
+y
+los resultados de las inspecciones visuales de las condiciones de la piscina.
+Y El personal ingrese y/o labore el patio de neumáticos deberá contar los implementos
+que en con
+de seguridad de comunicación correspondientes.
+y
+49
+
+--- Página 24 ---
+Respecto de la actual piscina, los lodos remanentes ella dejarán periodo de 6
+en se reposar por un
+meses para asegurar la evaporación de la humedad residual luego procedería traslado
+y se a su y
+disposición final el nuevo relleno sanitario, La carpeta de cobertura será también retirada
+en y
+dispuesta residuo industrial peligroso sitio autorizado de acuerdo al Plan de Manejo
+como no en un
+de Residuos de CMCC.
+12.3.4.3 Operación del Proyecto Sector Lagunillas
+en
+Campos de Pozos de Aguas Subterráneas
+El Proyecto Continuidad Operacional Cerro Colorado considera continuar abasteciéndose de
+agua
+para operación desde los del de Pozos Lagunillas. El caudal máximo será
+su pozos campo a extraer
+de 108 Is.
+El campo de pozos continuaría operando hasta ahora, controlando los flujos de niveles
+como
+estáticos y dinámicos cada de los de producción monitoreando los niveles freáticos
+en uno pozos y
+en los pozos de observación.
+Asimismo, contempla mantener las actividades asociadas al Plan de Trabajo el Manejo de
+se para
+las Funciones Ecosistémicas del Sistema Lacustre de Lagunillas, consideran el riego artificial
+que
+del bofedal de Lagunillas actividades de monitoreo seguimiento del bofedal.
+y y
+12.3.5 Fase de Cierre
+La fase de cierre del Proyecto Continuidad Operacional considera el de toda la operación de
+cierre
+CMCC, incluyendo el cierre de la infraestructura construirá específicamente
+que se para este
+Proyecto. Todas las actividades de tendrían por objetivo y/o controlar los
+cierre prevenir, minimizar
+riesgos y efectos negativos puedan generar de los desarrollos obras de
+que se como consecuencia y
+y
+la operación actual de CMCC de la proyectada continuidad operacional.
+Enel de lo establecido D.S. 72/85 Reglamento de Seguridad Minera modificaciones,
+marco en y sus
+Compañía Minera Cerro Colorado presentó Plan de Cierre el cual fue aprobado Resolución
+su por
+Exenta N°301/09 de SERNAGEOMIN, actividades han sido presentadas el de
+cuyas en marco sus
+evaluaciones ambientales anteriores la de este Proyecto, sustentan el desarrollo de las
+a y que
+actividades del Plan de Cierre que actualmente CMCC tiene aprobado. Sin de lo
+perjuicio anterior,
+y de acuerdo lo dispuesto el articulo 2 de la Ley N° 20.551, regula el de faenas
+con en que cierre e
+instalaciones mineras, CMCC deberá garantizar solo la estabilidad fisica también química
+no sino
+a la hora de realizar el cierre de faena.
+A objeto de resumir los ambientales los ha tratado la materia, la Tabla DP-47
+procesos en que se en
+que figura el Capítulo 1 Descripción del proyecto del EIA, denominada “Criterios Actividades
+en y
+de Cierre Consideradas Evaluaciones Ambientales Anteriores del ELA”,
+en se presenta un resumen
+de aquellos proyectos CMCC evaluó ambientalmente las actividades
+que y que se contemplaron
+para la fase de del proyecto de CMCC.
+cierre minero
+12.351 Acciones Contempladas el Plan de Cierre del Proyecto
+para
+Las acciones implementar la fase de del Proyecto Continuidad Operacional Cerro
+a para cierre
+Colorado, orientan al cierre de toda la operación de CMCC, incluyendo el cierre de la
+se
+infraestructura que construiría específicamente Proyecto. continuación señalan las
+se para este A
+se
+principales actividades contempladas el cierre de los desarrollos, de la
+para obras e infraestructura
+operación de CMCC.
+a) Actividades de Cierre Área Mina
+Las obras del Arca Mina corresponden principalmente al rajo explotación
+de infraestructura
+y su
+asociada. Para el cierre de llas, contemplan las siguientes actividades:
+se
+so
+
+--- Página 25 ---
+Y Rajo
+Para el cierre del rajo construiría una berma en todo su perímetro, incluyendo los de
+se caminos
+acceso, de modo de impedir el ingreso de vehículos. La berma se ubicaría distancia segura del
+a una
+borde del banco superior para permitir la de fallas locales el talud, sin afectar la berma.
+ocurrencia en
+La berma se construirá principalmente con lastre de la mina y tendrá altura de 2 y ángulo
+una m un
+a
+de talud no inferior 33% 0 1,5:1,0 (H:V).
+Respecto de la estabilidad de taludes se dejaría todo talud ángulo global de 35 40° y ángulo
+con un a
+cara-banco de 68°, permitiendo que los taludes inter-banco y globales adquieran naturalmente
+una
+condición de estabilidad de largo plazo, principalmente respuesta que podrían
+en a sismos sucesivos
+provocar el desprendimiento gradual de material y acumulación los bancos y fondo del rajo.
+su en
+puedan
+Los desprendimientos de material que eventualmente quedarán confinados al interior
+ocurrir
+del rajo debido a su configuración tipo “anfiteatro”.
+Se estima que existirá acumulación de agua el fondo del rajo, la que corresponderá agua
+en a
+subterránea proveniente de las fractures de la basal profundidades que fluctúan entre los 40
+roca a
+230 m. Se estima que la fase post-cierre presentarían afloramientos de agua algunos
+y en se en
+sectores del rajo, sin embargo, dado que los medios de baja transmisividad prevé que los
+son se
+flujos por este concepto sean marginales y tenderá escurrir hacia el punto bajo del rajo.
+a
+Asimismo, contempla la construcción de canal de contorno cuyo objetivo es desviar las
+se un
+eventuales aguas superficiales que generen eventos de lluvia, canalizarlas y retornarlas al
+se en
+cauce natural, aguas abajo del área de operación de CMCC. Esta medida presenta detalle
+se en en
+el Anexo 1.9: “Diseño de canal de contorno” de la Adenda N*1 de fecha 06 de mayo de 2014
+Además, contará Plan de Alerta Temprana cuyo objetivo verificar la inexistencia de
+se con un es
+soluciones infiltradas desde los depósitos de ripios 0, en su defecto, detectar tempranamente la
+eventual aparición de soluciones de proceso excedentes de los depósitos de ripios y activar
+acciones
+de respuesta captura manejo, evitando que fluyan hacia la de Quipisca (Ver dicho
+para su y zona
+plan la respuesta la Consulta 3 de la sección 6: Predicción Evaluación de Impactos y
+en a y
+Situaciones de Riesgo de la Adenda N°1 de fecha 06.05.2014).
+A objeto de información de seguridad instalará señalética de advertencia de peligro
+proveer se en
+m
+todo el perímetro del rajo, letreros cada 200 empotrados en concreto.
+con
+Y Botaderos de Estériles
+En los depósitos de estériles mantendrían los taludes finales que resulten de la operación
+se
+permitiendo el desprendimiento gradual de material causa de los sismos que puedan ocurrir. De
+a
+esta forma el material que pueda caer quedará acumulado al pie del talud. Para mantener la seguridad
+de los botaderos, instalarán pretiles el pie de los taludes para contener los eventuales
+se en
+desprendimiento. Estos pretiles construirán principalmente lestre la mina tendrán una altura
+se con y
+de 3 ángulo de talud inferior 33° 6 (H:V) 1,5:1,0.
+m y un no a
+Las plataformas de los botaderos constituyen superficies compactadas de baja permeabilidad
+y
+producto del rodado de y maquinaria pesada. Las lluvias esporádicas de la zona
+camiones mineros
+podrían generar escorrentía de significativas, con flujo pueden alcanzar el talud
+en caso ser que
+(mucho más permeable). Para evitar la ocurrencia de tales escorrentías hacia los taludes,
+se
+considera perfilar la superficie de las plataformas mediante movimientos de tierra, otorgando
+re una
+forma cóncava objeto las aguas que precipiten sobre el depósito, se acumulen la plataforma
+a que en
+y luego evaporen.
+se
+Para la quebrada de Parca contempla inspeccionada después de grandes terremotos y, si es
+se sca
+considera proceder retirar los materiales que hayan desprendido a objeto que el
+necesario, se a se
+mantenga limpio.
+cauce se
+En particular, el Botadero de Lastre Sur ubicado sobre la quebrada Guata Guata, contempla
+para se
+construir obras hidránlicas para los flujos de la quebrada interceptando las aguas antes que
+manejar
+entren contacto el depósito de lastre, desviárdolas hacia un punto aguas abajo y Juego
+en con
+si
+
+--- Página 26 ---
+retornándolas natural, Las obras requerirán mantenimiento post-cierre consistente el
+a su cauce en
+retiro de sedimentos, eventual re-perfilamiento de canales de interceptación
+rocas y los para
+y
+conservar su operatividad, aun cuando la ladera es de pequeña altura la divisoria de ubica
+aguas se
+a pocos metros sobre la cota del canal, lo que hace prover baja potencialidad de desprendimiento
+una
+de materia que puedan obstruir el canal.
+En este sentido, para la fase de ha considerado obra, la cual hará de las
+cierre se una se cargo aguas
+que pudiesen escurrir los y quebradas están hacia el de las instalaciones
+en cauces que oriente que
+corresponden las cuencas Lastre Sur 1 Lastre Sur 2 de acuerdo lo presentado la Figura AD-
+a y a en
+4: Cuencas Aportantes Rajo anterior de la Adenda N°1 de fecha 06.05.2014. Esta obra corresponde
+aun canal de contorno cuyo objetivo desviar las eventuales superficiales
+es aguas que se generen
+en eventos de lluvia hacia los botaderos, canalizarlas retornarlas al natural, abajo del
+y cauce aguas
+área de operación de CMCC. Esta medida presenta el Anexo 1.9: “Diseño de canal de
+se en
+contomo” de la Adenda NI de fecha 06.05.2014.
+A objeto de proveer información de seguridad instalará señalética de advertencia de peligro
+se en
+los sectores próximos los botaderos, mediante letreros empotrados
+a en concreto.
+Y Taller de Mantención Equipos Mineros
+En el taller de mantenimiento, tanto la estructura los equipos, cableados general todos
+como y en
+los elementos instalados al interior de éste serían desmontados. Las fundaciones serán
+de concreto
+rellenadas lastre de la de |
+con mina, en un espesor m.
+Los equipos serían almacenados sector transitorio acondicionado efectos las
+en un para estos en
+dependencias de CMCC, luego transportados comercialización, reutilización
+para ser para su
+o
+disposición final lugar autorizado.
+en un
+Se considera asimismo desmantelar y retirar las estructuras metálicas, de madera materiales
+y otros
+livianos hasta el nivel de terreno. Estas actividades renlizarán siguiendo los
+se mismos
+procedimientos técnicos de seguridad empleados la construcción de
+y en y montaje estmcturas
+industriales, empleando cortadoras de metal, grúas plumas, cargadores frontales bulldozers,
+y entre
+otros equipos y maquinaria.
+Y — Instalaciones
+de Almacenamiento de Insumos Tronaduras
+para
+Se considera retirar los el área del polvorín proceder
+insumos remanentes en y a su retiro por parte
+del proveedor de los servicios de tronadura. A partir de inspección detallada, conjunto
+una en con
+€l proveedor, definirán los sectores requerirán limpieza especial
+se que una para restos de
+remover
+insumos no contenidos y/o recipientes. El retiro de los equipos instalaciones
+en sus envases e de
+superficie realizaría de la forma lo descrito el
+se misma que para taller de equipos
+mineros.
+Y Piscina de Lodos de Lavado de Equipos Móviles
+un
+La piscina de lodos sería cerrada los lodos dejarán periodo de
+y se reposar por 6 meses, objeto
+a
+de asegurar la evaporación de la humedad residual. Luego serian tapados material estéril
+con hasta
+la cota de la piscina. Cabe indicar lodos corresponden residuo industrial
+que estos a un no peligroso.
+Y Relleno Sanitario
+Los residuos acopiados el relleno sanitario de CMCC permanecerían él,
+en en contemplándose
+una
+cobertura final de 0,5 material inerte sobre celdas. Adicionalmente, cerraría el
+m con sus acceso
+se
+con un pretil de tierra impedir el ingreso de terceros al recinto el indebido
+para o uso del sector.
+Y Patio de Almacenamiento de Neumáticos
+Usados
+El patio de almacenamiento de neumáticos usados sería cerrado mediante
+un pretil para evitar el
+acceso a ese recinto. Los neumáticos quedarán acopiados el sitio elaborará final
+en y se un registro
+con la identificación de cada de ellos.
+uno
+52
