@@ -1,0 +1,1724 @@
+--- Página 1 ---
+agua del
+controlar el efecto de las filtraciones desde los botaderos de ripios la calidad del acuífero
+en
+la de Quipisca”, ambos de la Adenda N*2/2014. Asimismo, Anexo 1.1.1 de la Adenda
+cn zona en
+N°3 de fecha 18 de junio de 2015, presenta la versión actualizada del Plan de Alerta
+se Temprana,
+donde se puede revisar el detalle de las medidas preventivas reactivas implementar.
+y a
+En relación lo anterior, y de acuerdo la revisión de los antecedentes, señala Plan de
+a a se que este
+Alerta Temprana adolece de precisión de medidas permitan efectividad, lo
+a y carece que su que es
+manifestado por la DGA través del oficio ordinario N° 212, de fecha 6 de julio de 2015 el
+en punto
+“Plan de Alerta Temprana (PAT) del Sector Mina (Respuesta 1.1 de la Adenda Anexo 1.1.1: “Plan
+y
+de Alerta Temprana Controlar el Efecto de Potenciales Filtraciones de la Faena Cerro Colorado
+para
+la Calidad del Agua Subterránea de la Localidad de Quipisca”V”.
+en
+16.1.3. Medidas para la Contención y Manejo de las Aguas Botaderos de Lastre.
+En la Figura AD-5 de la Adenda N°! de fecha 06.05.2014 muestra que el existen dos
+se en sector
+denominadas “Cuenca Lastre Sur 1” “Cuenca Lastre Sur 2” drenan hacia el Boladero
+cuencas y que
+de Lastre Sur. Fl caudal de escorrentía superficial que puede generar estas fue
+se en cuencas
+estimado el “Modelo hidrogeológico del proyecto continuidad operacional Cerro Colorado”
+en
+(Anexo El-1 del Capítulo 4: Evaluación de Impacto del ELA). Los resultados permiten concluir
+que
+el caudal de recarga, procedente de infiltración de de escorrentía superficial,
+aguas no es
+suficientemente elevado para provocar flujos paralelos al contacto botadero-suelo, quedando
+finalmente retenidos el botadero.
+en
+Respecto a las precipitaciones, los antecedentes levantados modelo permiten descartar
+en
+infiltración debido tres factores importantes:
+a
+-
+Y Labaja humedad remanente de los materiales de estéril acopiados el Botadero de lastre Sur
+en
+(se adoptó valor típico de 3%).
+un
+Y La baja atribuida precipitaciones, efecto, calculó valor máximo
+recarga a en se un para un
+período de retorno de 1.000 años de 63,26 24 horas.
+mm en
+—
+Y Laselevadas tasas de evaporación, promedio anual de 2.270 mm/año,
+con un
+Como resultado de la modelación de la columna vertical representativa de los lastres, observa
+no se
+caudal de infiltración la base de los botaderos; el equilibrio hidrodinámico entre la humedad
+en
+remanente y la capacidad de retención del material impide drenaje gravitacional. Cabe señalar que
+bajo un criterio conservador, consideró el efecto de la evaporación durante el transporte
+no se y
+depósito del material, lo que en la práctica reduce el valor de humedad remanente.
+Los monitoreos de los pozos aguas abajo del Botadero de Lastre Sur, presentados el Capítulo
+en
+N*2: Línea de base del EIA muestran que las concentraciones de Conductividad Eléctrica, pH,
+Cobre y Sulfatos se han mantenido estables durante registro, corroborando los resultados
+su
+previamente descritos.
+No obstante lo anterior, han diseñado medidas de contención para evitar la generación de
+se aguas
+de contacto que implementarán las fases de operación cierre del proyecto, las cuales
+se en y se
+presentan continuación:
+a
+a) Fase de Operación.
+Para la fase de operación, se han diseñado dos pretiles de contención de las generarán
+aguas que se
+por escorrentía superficial. Estos pretiles, ubicarán arriba del Botadero de Lastre Sur
+que se aguas
+tienen por objetivo interceptar las quebradas que, de no implementarse la medida, descargarían
+sobre el botadero. De esta forma, evita que entre contacto el agua de escorrentía superficial,
+se en
+generada eventos de alta precipitación el depósito propiamente tal, quedando retenida el
+en con
+agua, antes que entre contacto cualquier obra de la operación.
+en con
+Estos pretiles se construirán base material esteril de litología grava, que dispondrán formando
+en a se
+dos muros de 4 metros de altura (taludes 2:1 H:V) que será suficiente contener precipitaciones
+para
+intensas de hasta 100 años de periodo de retorno.
+343
+
+--- Página 2 ---
+La tabla AD-4: Volumen de Crecida de la Adenda N°1 de fecha 06.05.2014, muestra el volumen de
+agua que se acumulará en la Subcuenca respectiva, ante crecidas de 24 hrs. de duración, para
+distintos periodos de retorno; ella puede que esperan poco más de 8000 m3 de agua
+en se ver se
+acumulada para periodo de retorno de 100 años (la información base utilizada en este cálculo ha
+un
+sido documentada el Anexo El-1 del Capítulo 4 del EIA).
+en
+La capacidad de retención proyectada la obra descrita logra contener este volumen de 8000 m3
+para
+de 3.7 metros de altura alcanzan embalsar más de 15000 m3, considerando
+agua, ya que con se a
+solo uno de los pretiles propuestos. Esta información forma parte del contenido de la tabla AD-5:
+Volumen embalsado v/s Altura del Talud y figura AD-6: Curva de embalse.
+b) Fase de Cierre.
+Para la fase de cierre realizó estudio para sustentar el desarrollo de canal de contorno, por
+se un un
+todo el sector oriente, aguas arriba de la operación, cuyo objetivo desviar las aguas superficiales,
+es
+canalizarlas retomarlas al natural aguas abajo. Es importante indicar que estas aguas serán
+y cauce
+desviadas antes que entren en contacto con cualquier obra de la operación, evitando cambios la
+en
+calidad de las aguas desviadas
+El objetivo específico de dicho estudio fue diseñar la infraestructura necesaria para el manejo de las
+aguas superficiales de contacto el área de estudio, en base una memoria de cálculo que abarcó
+en a
+el análisis hidrológico y la definición de la generación de escorrentía para eventos meteorológicos
+de alta intensidad. En el Anexo 1.9: “Diseño de canal de contorno” de la Adenda N*I de fecha
+06.05.2014, presenta la información sobre los cálculos, detalles, obras y justificación de las
+se
+medidas que adoptarán para el manejo de dichas aguas.
+se
+En términos generales, esta obra compone de las siguientes partes:
+se
+Canal Norte: Consiste canal trapecial El objetivo de esta obra desviar las aguas de
+en un es
+escorrentía superficial que se generarían las quebradas, de agua intermitentes y fondos
+en cursos
+topográficos que, de existir este canal, intersectarían la norte de la extensión del botadero
+no con cara
+de Lastre Sur y el rajo. Dichas aguas serán conducidas hacia obra que descarga a la quebrada
+una
+de Parca por canal de aproximadamente 2.289 m de longitud.
+un
+Canal Sur: Corresponde canal construido al poniente del botadero de Lastre Sur que abarca
+a un y
+la mayor parte del perímetro aguas arriba del botadero, incluyendo tanto su parte actual como la
+proyectada. El objetivo de dicho canal desviar y conducir la escorrentía superficial generada por
+es
+las lluvias en la de de evitar el contacto de las aguas el material del botadero de
+zona, manera con
+lastre Sur y del botadero de ripios Planta 2. Este canal está conformado los dos tramos
+por que
+describen continuación.
+a
+Canal 2: Consiste canal trapecial de longitud de aproximadamente 3.608 m. Canal 1: Es el
+en un
+canal que recibe y transporta las aguas provenientes del Canal 2. El empalme con la obra de
+transición se produce sección cuadrada de longitud aproximada de 4.368 Existe último
+en una m. un
+tramo del canal que desemboca la unión entre el Canal 1 la obra de transición. Este tramo tiene
+en y
+por objetivo desviar las aguas de las pequeñas cuencas que no alcanzaron a ser interceptadas por el
+canal principal.
+La localización de esta obra respecto del emplazamiento de la operación de CMCC, presenta
+se en
+la Figura AD-7 de la Adenda N*1 de fecha 06 de mayo de 2014.
+16.1.4. Medidas Para Evitar Efectos Sobre Geaglifos Petros
+y
+Una de las medidas que el Proyecto Continuidad Operacional ha desarrollado, corresponde la
+a
+incorporación de criterios ambientales relacionados el diseño final han adoptado los
+con que
+botaderos de Lastre Sur y Lastre Oeste. Dentro de estos criterios, encuentran los intereses
+se
+comunitarios que fueron recogidos durante el proceso de Participación Ciudadana Anticipada,
+cn
+donde algunas localidades del área de influencia del Proyecto, mostraron especial interés los
+por
+elementos patrimoniales asociados geoglifos petroglifos.
+a y
+344
+
+--- Página 3 ---
+En este sentido, se realizó el diseño integrando intereses ambientales,
+comunitarios, criterios
+optimización de áreas de ocupación criterios de seguridad, consolida el diseño final de los
+y se en
+contempla afectar
+Botaderos de Lastre Sur Oeste incorporan el presente Proyecto,
+y que se en que no
+elementos patrimoniales geoglifos petroglifos, además, afectan áreas protegidas de
+y y no zonas 0
+biodiversidad.
+16.1.5. Medidas Para Evitar Afectación de Sitios Pertenccientes al Patrimonio Cultural
+Durante la Fase de Construcción.
+Además de las medidas particulares cada de los sitios arqueológicos, contemplan
+para uno se
+medidas genéricas objetivo reforzar las acciones señaladas. A continuación señalan
+cuyo es se
+dichas medidas:
+Y Inducciones sobre el patrimonio cultural: consiste información mediante
+en entregar charlas
+que expongan la importancia del patrimonio cultural, quienes trabajarán la fase de
+a en
+construcción del Proyecto, mostrando las implicancias legales, las
+y sanciones que existen en
+caso de intervención la autorización de éstos sitios. Junto ello, comunicarán los
+sin con se
+procedimientos a seguir de hallazgo fortuito.
+en caso un
+Estas chralas de inducción se realizará al personal que trabajará la fase de construcción
+que en
+del proyecto (especificamente las obras de infraestructura de modificación del
+en servicio,
+tendido eléctrico modificación del acueducto), realizarán antes del inicio del dicha fase
+y se y
+remitirá la Superintendencia del Medio Ambiente, informe los contenidos de las
+se a un con
+inducciones realizadas la lista de asistentes las mismas.
+y a
+Y Seestableceri procedimiento el del hallazgo fortuito de arqueológicos. Este
+un en caso sitios
+protocolo será comunicado las actividades de inducción todo el personal involucrado
+en a en
+la fase de construcción del Proyecto. Este procedimiento implementado
+se encuentra en
+CMCC, través del documento PRG-009 y ajusta lo establecido la Ley 17.288 de
+a se a por
+Monumentos Nacionales artículo 26 y por el Reglamento de dicha ley artículo 23
+en su en su
+(DS. 484/1990 MINEDUC). Este procedimiento forma parte de la gestión ambiental actual
+y,
+de igual forma, será extendido a la fase de construcción del Proyecto Continuidad Operacional.
+Así, de producirse este tipo de hallazgo, se implementarán las especificadas
+en caso acciones
+en el punto 5.34 y 53.5 contenidas el Plan de Medidas de Compensación Mitigación,
+en y
+contenido en el Capítulo 5 del ELA, consisten las siguientes:
+que en
+Declarar el hallazgo de un Patrimonio Arqueológico la Gerencia HSE.
+* a
+Detención de la actividad que se realiza alrededor del hallazgo fortuito hasta la evaluación
++
+y análisis de la Gerencia HSE.
+Y Finalmente, cabe destacar considerará la supervisión parte de arqueólogo la
+que se por un para
+implementación de las medidas efectividad durante el tiempo extienda la fase de
+y su que se
+construcción. Con el objeto de verificar este último aspecto, realizarán visitas quincenales
+se
+por parte de arqueólogo los frentes de trabajo, quien verificará el estado de conservación
+un a
+de las evidencias patrimoniales de protecciones físicas. Previo al inicio de las actividades
+y sus
+de construcción del Proyecto, se entregará informe al Consejo de Monumentos Nacionales
+un
+dando cuenta de Ja aplicación de las medidas recién expuestas. Asimismo, entregará
+se un
+informe a la misma Autoridad, forma trimestral, dando cuenta de las visitas quincenales,
+en
+durante el tiempo que se extienda esta fase.
+16.1.6. Medidas Para Evitar Afectación de Sitios Pertenccientes al Patrimonio Cultural
+Durante la Fase de Operación.
+Al igual que la medida anterior, el diseño del Proyecto han identificado clementos
+en en se
+patrimoniales las áreas de extensión de los botaderos Lastre Sur, Lastre Oeste ripios
+cercanos a y
+Planta 2.
+
+--- Página 4 ---
+Además de las medidas particulares para cada de los elementos patrimoniales, contemplan
+uno se
+medidas genéricas cuyo objetivo reforzar las acciones señaladas. A continuación indican
+es se
+dichas medidas:
+el
+Y Inducciones sobre patrimonio cultural: Consiste entregar información mediante charlas
+en
+que expongan la importancia del patrimonio cultural, protección legal, y las sanciones que
+su
+existen de intervención sin la autorización necesaria, Junto ello, comunicarán
+en caso con se
+los procedimientos seguir de hallazgo fortuito.
+a en caso un
+Estas chralas de inducción que se realizará al personal que trabajará la fase de construcción
+en
+del proyecto (especificamente las obras de infraestructura de servicio, modificación del
+en
+tendido eléctrico y modificación del acueducto), realizarán antes del inicio del dicha fase y
+se
+remitirá la Superintendencia del Medio Ambiente, informe los contenidos de las
+se a un con
+inducciones realizadas y la lista de asistentes las mismas.
+a
+—
+Y Procedimiento de hallazgo fortuito de sitios arqueológicos, este protocolo será
+en caso
+comunicado en las actividades de inducción todo el personal involucrado la fase de
+a en
+operación del Proyecto Este procedimiento se encuentra descrito en el Procedimiento intemo
+de CMCC: PRG-009 correspondiente la gestión ambiental actual de CMCC y ajusta lo
+a se a
+establecido por la Ley 17.288 de Monumentos Nacionales artículo 26 por el Reglamento
+en su y
+de dicha ley artículo 23 (D.S. 484/1999 MINEDUC).
+en su
+Asi, en caso de producirse este tipo de hallazgo, implementarán las acciones especificadas
+se
+el punto 5.34 y 5.3.5 contenidas el Plan de Medidas de Compensación y Mitigación,
+en en
+contenido el Capítulo 5 del EIA, que consisten las siguientes:
+en en
+Declararel hallazgo de Patrimonio Arqueológico la Gerencia HSE.
++ un a
+Detencion de la actividad que realiza alrededor del hallazgo fortuito hasta la evaluación
+* se
+y análisis de la Gerencia HSE.
+16.2 Plan de Medidas Mitigación, Reparación y/o Compensación.
+16.2.1. Medidas asociadas al Proceso de Consulta Indígena la Asociación Indígena
+con
+agrícola San Isidro de Quipisca.
+En cumplimiento de la sentencia de reemplazo de fecha 13 de de 2021 dictada los autos
+enero en
+Rol N°8.573-2019, de la Excelentisima Corte Suprema, mediante Resolución Exenta N° Digital
+20210110151, de 23 de febrero de 2021, de la Dirección Regional del Servicio de Evaluación
+Ambiental (SEA) Región de Tarapacá, dispuso retrotraer el Proceso de Consulta Pueblos
+se a
+Indígenas iniciado mediante Resolución Exenta N*153, de 19 de diciembre 2013, de la Dirección
+Regional del SEA, respecto de la Asociación Indigena Agrícola San Isidro de Quipisca, la etapa
+a
+de Planificación del Proceso de Consulta, particular, la construcción del Acta del Acuerdo
+en a
+Metodológico fin de acordar la forma específica de su realización. De este Proceso el análisis
+a y
+del Impacto significativo “Alteración de los sistemas de vida costumbres de la Asociación
+y
+Indigena Agrícola San Isidro de Quipisca (Comunidad Originaria Aymara de Quipisca)
+en su
+dimensión antropológica”, producto de la obstrucción de impedimento al ejercicio de
+acceso e
+tradiciones culturales, ceremoniales, patrimoniales de rutas durante la fase de operación del
+y uso
+proyecto, se establecen las siguientes Medidas de compensación, detalladas las tablas del punto
+en
+7.2.2. del presente informe):
+-
+Y Facilitación del libre tránsito rutas de tradicional: Medida busca
+acceso y por uso
+garantizar el libre acceso y tránsito de la Comunidad por rutas de tradicional necesarias
+uso
+para el ejercicio de tradiciones culturales, ceremoniales patrimoniales.
+y
+Y Plan de Agro Etnoturismo: Medida consiste desarrollar de intervenciones
+en un conjunto
+habilitantes que establezcan las bases realizar turismo enfocado la tradición agrícola
+para en e
+indígena de la COAQ/ATASIQ, la cual parte de patrimonio cultural. 4.3
+es su
+Y Estudio Arqueológico antropológico de la COAQ-AIASIQ: Medids orientada
+y a
+caracterizar arqueológica y antropológicamente el área la COAQ-AIASIQ ha
+en que
+desarrollado tradicional históricamente costumbres, valor el paisaje
+¢ sus usos y para poner en
+346
+
+--- Página 5 ---
+cultural mediante el registro incorporación de los saberes ancestrales de la Comunidad, fin
+e a
+de enriquecer la interpretación del área.
+sión Puesta Valor del Patrimonio Cultural: Medida la implementación
+y en consiste en
+de página web permita valor el Patrimonio Cultural asociado
+una que poner en la COAQ-
+a
+ATASIQ, mediante difusión la comunidad general
+su a
+347
+
+--- Página 6 ---
+ugpoos PE
+a po
+2
+$
+| | |
+|
+opie seme vOrTIL
+sd wpa
+Top
+a op moun omasoi
+rary
+NOIIVSNIdIO9 mino Te
+po
+,
+NOIDVANV.LSTH | o rez comparó
+NOIDD(ULSNOD pes (sonpraspu) ours ugnecmurd
+-
+10d
+ap
+| |?
+NODIVOLLIN t9pEuouo oisokerg 2000jgrIso Astuayue va PER mith Sorina
+ml ap
+salpadso mune ugaas
+8 soap
+a os
+ap amos 2153 11901 ot
+pp ey
+3d ap anb ser
+uno sowy wpm EJed sonoraipue : “soppadsa
+op ap so sp
+SYA du erouasaud amb sopruyap pronouIoId sogepare med
+3 uy
+Jo
+SYAIATI SOALLVILINDIS LoD pe
+oped PIPA ||
+A
+STTVINIIINY
+| |
+SOLOVAKI apodu PIPA
+SOLOVAWE | |
+SOARRTUTIS aiquoy PIPA mei en
+SOT
+3a rugranast0
+sonedur NIWOSTA edu
+EAL
+SEPIPAN oped onda 1va0
+| |
+TTYL Ugo muopoy rsa oppumpen cone mm
+e
+299
+vane wpEAgaLA CST
+
+--- Página 7 ---
+TUTTPS mungarg
+89
+0 vrozerst
+sde 7
+epuapy par
+ap
+ap wom omaforg
+sary
+"uoloonusuoo
+opezofau Sapoads se Koseg semua
+=p oued op af
+ung vo
+sepurcarap ruedo
+sod ser ap
+os may 3p rauyr duos
+ap.
+|
+uo oso: sexqo ostra ugrawzUoe) unpoaisp Teva) jouacajas sorfiajar 17 vuepape ap 'spapy anb SSG
+©
+ser 19D 9p ul So]
+19 op on soso erouasaid
+£
+10d omuapme 2p UQIIUIAT uy Sauer ovejd
+ser as op 3p
+op su sapap:
+oaks onb 0
+sepyunarajur aansof vung 9p sarod vontzi uoponaisuos oyuauajention jr nuez 109 ‘soidngas
+as uo
+un
+1
+[o wpipat ao2i sy el op SOT
+ap scarp as seuoz “opañorg ugrororga presóuad
+“ousjusy ap ofegen el 2aDajgejsa SBE
+10
+as wpa) 3p Jof>u
+Rom se] esa saroadsa sosanu
+a 19
+onb sp erouasn way 6ve
+0 15
+sod os
+uy
+|
+va
+uoreBNEN
+one sEngsq
+apo
+uUQIota ugtavorquayr anjonaisoeayur sojorazos
+>»
+IDO
+ape
+
+--- Página 8 ---
+el manga
+99
+|
+9p. POZZIST
+Bd Fd muy
+sa
+a
+NOIIVSNIAWOD PepInnodo IPIEDAPIA
+gn owaforg
+| |
+“NOLIVUNY sopuaypusud pe Soprensar oa Tomiop am aml Samuel ws ovonumños
+199 ap
+Tao ormbod
+LST NO1IVUIdO |
+|
+|
+“NOLIVOLLIW! vam Coops omer
+Te
+2
+o
+uopuuDua ojunf ugranpordar porenesojanK
+sonpraipursorap “UNA wd aia
+op
+runoy eu “op “ugruZIAAIA manmafon
+TA S198
+HSH du
+3a [o nd
+SOALLVILINDIS E
+Á
+SVALALIN po
+|
+| | |
+oped EPIA
+TE
+"
+A
+SIIVINTIIAV SOLIVANI | | PIP SIN
+|
+podr
+| |
+SOLIVANI aaquioy EPI ape prSupmnucag Asunjapuno sudosasg
+majo
+AU
+| | |
+SOT osianpe EIR qumimu epugpuenan #13 moramtado
+fii apsonpisipur op upoñora UQroRAJISIOS
+02
+IA ak 5919345
+NINISTA 0:23 osmoar
+ap
+osty
+|
+omo pedi TINO
+mo
+|
+|
+go savomoy ugisuamal przpugord fea Weis 5
+A
+ap Te a a
+Is
+wo
+amanoduro TeNapquIy Spb
+
+--- Página 9 ---
+ups TUTE
+mai 99
+ode pz #1002181
+dez udpy oa)
+|
+amp oxpreg updos any CAN
+epezieoo; ES
+adn epeigang) oproipur VIP
+E
+‘ms oway
+5p
+NOIIVSNIdIOD puprimiodo
+PIED
+opañord
+EPIA
+|
+“NOLIVUN 10peayguenzy 1001 sor sampciuof op “samejdofa oom 010401
+[©
+omakoig opal
+1P ajuejdsen
+199
+%SL pp
+Y
+LSTA NOIIVAIJO E so
+NODIVOLLIN 201995 un rrfurumorg 'eque “otadso asopupiauad rmouauajord [En psp sotoyasdns uniusigo (seyrquejd EER
+|
+se ap esed sows vagas sapod
+ruge ogro ocumIpata [E 15 25 soap
+3p 9p sidosoag soÁnsto
+[9 ap onb ugiouAI
+ap epipat ORIN miss ugroajasas (emsejdono3) 259 anb ead “auuatura samydmafa
+e
+9 up
+Id gamAd] so) sel as
+runog ‘uppmsuaduios ap UQISBZUaNA ‘wwseidoussd “TeZTIDAJA sonpupur ‘soppera oprasigo unuosard sajusonápe ou)
+ap ap 1 ap anb
+A 2
+ISVA oop sauor sa arme oprusigo
+Nu 95 sur opadsay 224 seguejd
+“ENAL opszp pero 3p
+40
+zug) A
+SVANTAN SOALLYILINDIS e 1as
+399 PIPA
+va
+A
+SITVINANINV SOLVIT
+ap PIPA
+ody,
+a Astnjpuro
+SOLIVANI aaquioy EPID poonbung sidososg
+297
+SOT
+opeduy
+IA
+NINSTA
+op A190 ap op ene
+¡stgo sauopo ugssuane osspeiog nora oprog
+anise z
+sordng
+y
+ayauoduo Tena
+
+--- Página 10 ---
+|
+gps ugpons erTAE
+| |
+onde ome apzeprapy elOTIESI
+$ fee
+E diy
+|
+wing apupeigono
+waieg
+.
+NOIDVSNAAINOD ppramiodo
+epronodo ISP Tp
+INT oekory apakorg
+100
+EPIA EPIA
+| | |
+NOLIVAIVLSAA sopraypueno Jopraynuen) sonpiarpm Soper rIpsuo9 samduafo Sure | | WIE rpenajap &asuq | rmuonuayduroo |
+op ap op
+sod ap
+ooo afeasew opuofuz segediuro medio
+9D ap
+od euney su wou]
+os) sof os)
+[>
+NOIIVAIdO ua
+| 7
+|
+| | | | | | | | | |
+| |
+NOLIVOLLIN wap J “aio sore> aisa prpijmou ua opamp ap satoadso samuasaud soma) sopepuisen sopuugop
+09 nu ms 50 $0] op 3p
+wppEDwWIdWT vjcumo apuodsaoo ans] seyap ap seujqoud sawasoad Gustos “seoor ugrovzipeaojas UN
+[2 “Coja
+un wand ap
+pai doude epeziyeco] “opañolg sounie ojeosar
+ap any [2
+up sauojoos 500
+AA sepeyuejdsea souopoypueo weiss opus RL wpidoosa caapmog unas osIouopy ving ugrorazasu0s mpIpar pepyyaou 9rmjañas
+sel wos
+an ——) op ojo
+ASVA ap ap
+feiniey sopajo epesqonb saradso woo AOR sorinjas sap wane
+.
+oom arb sof
+AU ns ap vary yy
+SOALLVILIINDIS emd sa efg ved
+Á Á
+pp jo sof
+SYAIAW 2 ap loe
+| uo TSE
+11
+| |
+prof UPI eva "VA
+A
+STTVANAIIWY | —— | oesuaduoo
+SOLI EPID
+eL wr
+VANA
+| |
+|
+SOLIVANI nen UPIDIN | juanurofayy smQ
+ap
+uejd
+ap
+o
+SOTA RE 10 “peamen menaespar Sif
+us
+sed oanrogrds opor uononrado
+NIAISTA WL oeimaoa
+=
+|
+|
+oñpod ord 7940
+| |
+Augsuana wezipugoid Con Eo ener
+ap NC ap op
+Ego soy ofes ospnog ang ope
+UE uorstaper ugisuapeg osapmog
+po ane sod T
+ro
+ug
+awauaduoyy Toya cl
+aii
+
+--- Página 11 ---
+u9mas ETTERS
+omydez
+20009 wigan
+amg
+as
+po
+UE opuop
+NOIYSNIdWOD pepyunodo
+TP
+parol
+IBN
+TIA
+“NOIIVAN aopesypuen ano
+25 Lue we
+ous 00:1
+ueñuajop 00:9
+vpED)
+VISTA ser SEL
+NOT
+| |
+19 25 9 vuoxazoo
+£ ono 9 “eNged ab [0
+‘NOIDVOLLIN VAIO woo; mie 25 varp ug:orgímad os “eaueg ap erp
+savororpuos Pr soy y 2) oxcapueIofor un
+ugpuama os vo [riod “Wo 19 wmv
+Si eumty 1d “rpuzipenojos “ameosas SOLTpafe esempoajo “epejonto ayusuLinonid sapupranor esa opezcajpo
+[e
+v3 to
+epypau ap ap
+om op paveurjdar: op “moma
+A oyuapunezo u9roezieDo epeaqano) sauoraypuos vpysuadsng uspond nap PIDAN
+up wu ap ap
+ASV vun 95 3p
+A
+(du soy vuedureo uorouado oponmsap asker
+mi $210198 opuop pipe uerombar seunájo OED)
+ap
+40 miof uy pzas
+SOALLVIMINDIS far eje:
+el uy
+SVAIGAN ja ses
+ESE
+|
+|
+== opp HEN
+A
+SIIV.INTISIAY SOLIVALI vow
+podi EPID
+SOLOVAWI a1quion EPRI oveznmy seppuarayzonur wows)
+pu
+op
+el
+Rupa vs
+$07 5019p ap
+op soupy op
+opoedir sosqumsos ugIsUDp mifojodonuy ugionIgod
+10 ugmEY op
+NANAISTA sumar sods
+vy
+rl
+o3pod onda
+| [Er [soppaasape
+100. suo ugiovoiquy sons; op gma sprog “asa0
+»
+E EE
+ase]
+anravoduro uy one
+oppary
+
+--- Página 12 ---
+ugmoas Tar
+|
+ompdro
+s
+ugorogera ap ros] prema us sq poops OISVIVIOVOD opedano PORNO wma oj030101d
+o onb 7
+ap ©
+arma wianug soar 0201020 uovzod asma 050008 ped
+19
+matic epider
+i“
+opor un
+y won ap
+NOLIVSNIdO2 peprumiodo | TUTE pa Sem | SONAL
+| |
+|
+Zo oP -DVOJ
+12P PION SPEPIAOE 1031, ¡musIquy La
+oor wun ap >
+IN akong sozupd DIsvIv
+A Tn
+esa
+UPIA (vd) ENE nus
+—
+1
+| | |
+|
+|
+|
+NOTIVAN 10pmoypueno) wosidnd) pager un v09 promo wd Ey peñas © un onouncop|*P anb oyen op oq gyro |p omsununfuoo oy gg soplqr "o [ET
+ap ser
+A Boos sajgisod ap so
+opuocas amon muafipur sesows swrofow vas ayo ojosotord oprzogjo “upajosuo ——
+ov
+siding) osn op
+omdsen sagy|P onuap
+VISTA 2S- wed sup.
+NOIDVHEAO as ow |
+w
+|
+| | | |
+| |
+“NODIVILLIN suiofau sauoyeoe ML MA |“ "A MNT © 053398 1 o 19 UEP sep,
+u9nejuaao AN S913] ssuood
+0d
+up
+apenog el PEA ¡ opezipenpiaIpu
+1
+vosda ap mad Sp
+ugrovar ameno den ajos0101d an osm
+30 solnsip
+.
+y
+ye
+ISVA woo. pr on ounfios usuasaId Eo. Fagot eoporiad al
+da mndino 2 sone mao sepurg
+30 ap I ai
+sor
+SVAICIN SOALLVILINDIS P
+UN
+SE
+oñipoj —
+A
+SIIVINTIIY cesuaduro
+Ra
+SO or
+LIVNI
+op
+SOLIVANI Ra TT eamiBod
+|
+SOT uo sop Amp Bade peprunwog) ory rs eardojodonue J—
+el el
+ap 2p o
+ap ap presi) ua ap souorpen
+opos op ugly sauqumisos vosidinoy envio (easing) par ugronnsgo osas oxusunpadur oproafe “opm
+IA ap ips
+NINASTU ugIoraasgo
+s
+ues
+pop
+ap
+oñipo opeduy
+|
+pego suoay
+| |
+swsuoduoy reuejquy owen
+op
+
+--- Página 13 ---
+gprs
+ode
+TDI uparoma 60> a0quir ap aefeq mor op oxauy “way orquivo 1p 10089j02ubar o4orp ugramaIrga neon
+us ns
+A votagonb ns prpHIgnoTy oprupmouap “esomu
+wy ou ap gio
+ry owas) A ngpuauEy opejozua opeogpuapr uopBIqn T apsap
+an ujosu09 TANTA vosidingy opus our uo sisyeue uguod,, preasng
+oued 1 ¡ap ap
+052008 ou “opsap emáig oopuag o ws oiquiey uguod ¡emo eun Ss
+ua
+mina anb EOL sud Ge
+ep uy
+1 e
+e ap
+NOIIVSNIdO9 puprmodo
+NOIIVUNVISTA coprgpanmo vimodar "RÁ ISVIVIOVO osn soxquarur so sauoraypuos ymuodar waa ue ISVIV/OVOD wages 0 “agiouojura ‘epuodsazio Sod DOMO
+El el os ap 4. ou
+E osoaoe
+awamenoo 9 oreo ww popunñas wooadsm pezea: unum optjozu
+augos 4
+VIS vps Ss epaned
+end arb ug
+NOIIVIIdO o SOL E 25 (ap
+Y pe
+| |
+|
+| | | | | | | | | |
+|
+(1 uj ered omo [4 uovod, ea) ens onmfuoo £ uso Td |?P |p vim puprsacau | 3p 983 EsTeS ap
+‘NOIDVOLLIX [os OISVIV/OVOO
+gp oxeuy miei Euqey staneualre ome msn PEpUAO) ma
+— y
+SU xd eun pide wa ou sapos
+DISVIVOYOD el
+ena 00 ofiqri wun
+A ef
+pp moma e pupramo ap amb
+y
+e uno
+e e
+ASVA du — o mipnis> oysodoxd upienjos osm esondio sup ousiau
+Ad wendy open uopisod anta ©) mudo
+SOALLYDIAINIS ap
+SYAIIIN e
+sse
+03199) PIP
+A
+STTVINAIHNY SOLOVANL
+podi PIP
+SOLOVAII auquon PIRI
+ost
+SO
+£
+oneduj saperuounied sen
+TIA
+NANNSIA ap
+oBipod oxped
+Ego. suo
+ausuoduioy Teal
+
+--- Página 14 ---
+gpg
+ode
+ul 019 “pupruncios ap seaprnaye apuodsanios “soyuaypuodsanos
+ap anb ©
+op] pp
+Y
+avs ving uoogjna.t opprasar raof2u saturno
+put y
+xy opor poe)
+un
+NOIDVSNIIWOD puprinodo
+‘NOIDVANVLSAH ope: yremodar oyu ap souopsad ved 19p opeunciouap oBgjoanbre eos upmIodar ISVIVIOVO souopsaf Pp onua ISVIVIOVO
+y 5 ap Wo el a
+e
+PupIqUo peña opuscupene
+e
+soon sopesas seprzijea: ojo angumo upg ugnod, sopra onunfos
+4
+vs ofegen
+ony sur
+NOIDVATAO ag sw us os
+Y
+y
+NOIIVOLLIN moje
+ope anoujenio
+ap
+10 eun “LzsV
+ISVA
+mM
+10 anb
+SOALLVILINDIS TI
+SVAIGTI
+A
+STIVINTIAIY SOLOVAWI
+a WII
+SOLIVAWI auquioy PPI
+SOT
+oneduy
+IA
+NIWOSTA
+opeduy
+2)
+stgo Soy
+awanoduioy Tug
+
+--- Página 15 ---
+mes
+[des
+|
+ost arvIvDvO
+tea > uromapisaz A
+ap
+soos
+NOIDVSNIIIWOD e———
+9
+erp
+sed
+wgrwoo
+y
+NOIIVUN www md seque op Bob © PA 0, sour epezipenprapur paña doo sop ey En
+100
+0K pnonquy ap souopsa3 smo gees suesdeo won
+ooo pasa os wd opuynsas vin amo
+AD as
+VISTA NOIDVHEAO ele
+E -
+|
+|
+[pros [ap same <nenq ousun) ugtIpea I wiRdppRd cum [6
+uf $2 copy ©
+‘NOIDVOLLIW opanfaco 3p [on peso upwonason ams fens
+su] emafipar
+31 un
+_
+weazalquise el DISVIVAOVOD
+3a apypanr Suerte seer are ap wosuniad
+un uo
+FSVA mposesep ope wo
+©
+10 woods jp
+SVAICIN SOALLVILIUNDIS anb wind uo
+vr Ls¢
+(2
+A
+SIIVINTISNV SOLIVAMI cesado
+|
+|
+TER
+wor
+|
+SOLOVAWI TER omy owsumomg
+ap
+um
+|
+SOT
+40
+NANISTA |
+efi
+|
+ey
+| -
+| |
+men
+
+--- Página 16 ---
+Lo]
+odo
+ouapumuenaj sor
+ap
+swing wuiojut ouRLDY orpnisa
+ap us
+[3
+NOIDVSNAIWOD peprumiodo aed ugIomayrou
+|
+as
+vppew Vou
+e
+ea gsrogde ap
+e
+ap
+| | |
+|
+NOTIVUN sopeynuen Augioonasuco wed onuep sep 12D ET pedonua sop 19D wg ap oad Kuoonnsuos “nomad SSIIGEY psa soy
+wv PP up 19P sor UN
+09 op 103 op
+eda doo DISVIY ugroengu O¥00 osegosd eñano vo) OISVIY onan oonspn VNS sopou
+0€ sop: 9p
+'sestm 5019p sane og auLiogur onuap sEGP uD
+os ov
+VISTA NOIIVUIdO OF
++ +
+un Jruoead enuencua amzuajoneo £ voy
+NOIIVOLLIN
+op [o
+(somou oruDureo:
+oo as
+3A
+epypawr © votiojoanbe
+ASVA nog pode
+“xo1de) peruano
+1
+SVALAIN SOALLVILIINDIS vIsg
+ES
+A
+SITVINTISINY SOLIVANI ansuaduory
+ha [TET
+gr
+SOLVIT aaquoy WIP opnisg oafojonbry ardorodosue
+ñ
+SOT
+opeduy
+IA
+NIWISTA
+py opeduy
+stgo ENDE
+asuoduo) uy
+
+--- Página 17 ---
+|
+mes
+|
+amo
+|
+onifigjodonur waojoanom vi DISVIV-OVOD upragono) wsdngwmg estonapsap edumg yen, cue
+A
+arp aod
+atea 50]
+upusey que
+|
+uo
+us sepiuap uj NA
+9p
+ue
+NOIVSNAdIKOD Ee | | | sorsoptuyep | ugromununidu opranepeoap sapepramos oowoaL apuoreognon ugrmuurjdtur
+| | | |
+| |
+204 us uf sozejd
+[op 9p uy -DVOD wiop sopruyap
+upiadosns ojosoton apsozajd remogguiy ADISVIV 209 ups EN
+mini van
+opianon esopy mindy so E
+Á E
+Cava) ano Ou ejap pias
+US
+—
+sel el
+| | | | |
+| |
+| | | | | |
+| |
+NOIIVANVISTU Cepero valfigiodonue |ejapADISVIV|ap sopeynsarsor omo; exuap smpogsolop grano nyse ppons@ar oagediomed opuonunap SOpiUSiUoS
+vl op [2 ap
+wompp ues OVO) won
+upapioos uorovonnd onary amiojur osscord
+“renfip
+us og
+NOIDVHTAO SO]
+«
+|
+| | |v |
+|
+|
+‘NOIDVOLLIN DISVIV-OVOO uoipen A a u9roriardions [os [opm [op ruorsajoad oouigjoanbue (1) ugpsedsoid eagsndns © @ wun (onu 9p “onuedroned ap ww vapuay oii uf [sun |vmnod |p mimo |-OvOD [ns papiunmos
+ua
+sos souod casa oBmo siempre ua
+ap ojjp
+sms [muna osalensooue wy wn anuemp puenjouo> aispsuoo soma awepaw
+ap un op
+sp anb
+wed afested tm ugrovongnd ugrenemajdun ob
+e a |
+e
+£
+A ugronIodion ppm seyp opuaruejuenar Jen
+El
+ISVA opjomsap “saugunjsos (> ‘prpmnuoy e) oarigjodonur oBopdonuy ogpruse op widopenbn sofojgenbio “wpm vpipou qos omou
+op uw e
+away osoo0c e
+Bf aconbuno way y)
+po swmpm sama E ruedo vuvuos oyen os vuspd opens: DISVIV UGH
+30 arb
+sopen un fm muod
+SVAICII SOALLVILIINDIS sb wun esa
+w | fap 6SE
+( (7
+"
+rr
+|
+A
+SITVINTISINY SOLOVAWT arsuaduoo
+Fr
+or
+|
+SOLOVANI ana DES -dvoo dISVIV podi PPIOTA outing Temo
+sua
+|
+SOT
+omar
+4a
+NINNSTA
+|
+|
+ea
+ao
+|
+amu
+
+--- Página 18 ---
+nga msg
+9
+ompdeg pT viOTZTSI
+upropy uo
+129700 90
+ario
+:14
+00
+NOIDVSNIAIOD peprinModo [rr
+pmoiguy
+1031,
+La]
+|
+|
+‘NOIDVHAVLSTH 20pe>ymenz ugreprea
+A
+‘owsip
+susogu
+NOIDVOLLIW NOIDVHHAO posos opañad sopeysas AooBgjonbay msandoud
+sm omar soos ©) uo oun sms ms 19 {9p soy ap
+gema soproysadso vydurajuos ansapad rpnáe
+an epeo 103 ap
+ofnpuy ssavopor semsde3 [EE prezyear sopyanorámos omopuezejdna
+ap [2p
+DISVIV-OVOD mea ap
+3A vunog ©)
+ug sod otigrodonuy os. ruEAS] ooygdodor sop onionumios Sous
+op uo as wa
+ASVA op
+sajuamáis zos “epypatu
+10 pesos dee oonsum SAMOA usipod ESN OT sons
+SO ap
+SVAIGAIW ALLVIMINDIS 09€
+UT
+93099 PIPA 1-0
+A
+SAT
+SOLIVANT PID oesuaduro;y
+ap
+ody], wor
+onsiiay isa
+sons
+e
+oa samopousuad
+ap
+u9roa
+100
+y
+05190 opedur Tduvo
+|
+1op
+a0 sauopoy worsuavg wpm mms
+ase
+amsvoduro Tempo
+TE
+opog
+
+--- Página 19 ---
+u9mas oundoig
+19
+omudes epuapy $I0TTIST
+PT
+rey
+90-00 -09:01-09 220011
+a
+:sonIS
+NOIDVSNAdINOD pPIIMIodo [i
+25 234
+upipatu eprSIgo of
+pun
+1
+150 pions
+ap
+“NOIIVUNV.ISTA aopeoypuen PLL
+op Sof
+ouurojur Seppo as upupuodxs
+pena
+NODYILLIN NOIDVAEAO sofno_—__“sooypitodo; “sorpuas [Sr upiezear sepraisiduo
+|
+|
+sopraalt of oj smog op ul sel us apo sarge onsar sof unos op mp
+TT opmownond 20d onsiñar aseg 9001 “SoBe: TA 94001
+©
+un ap
+9p upios upminijos oo1dojoonbre onreyponr oo 1014N prerioojo onsiñar ontugiammbre Soano un
+op “us
+suo os ue pp
+3A 4
+-£ smsT
+semjonnsa wn enstorpne uoropanoxg
+sopeynsar send soputasud ©
+ASVA prprioire op sou opuezian sapo as. soprynsar 90-00 omojeambo
+eun ejes md uzias
+40 SOALLVILINOIS ues ota
+sof omis
+e
+SVAICIN 19€
+-
+|
+oñpo9 TOPO ZDNV
+A
+SITVINTIANY SOLOVAINI | |
+opodiL SPIN
+|
+|
+SOLIVANI aaquoy EDIPO amos oatfigioanbry
+|
+SOT
+opeduy
+IA
+NANNSHA
+|
+oñpo onedu
+op
+seo sapo omprog ang
+ugisuag suse]
+syuauodutoy wy
+—
+|
+
+--- Página 20 ---
+235
+aug
+NOIDVSNAIWOD peprumaodo
+gree ap
+ajqoary
+|
+“NOII 1opesynueno supaotosdos
+VAN
+VISTA NOTIVHIJO
+|
+os ICH sopinqustp seem sof
+tb Topoisadng
+“NOLIVOLLIN opm] “asape Wop [enoje “osaje sofser SELON SOTHO So So[e
+£ PP
+0704 op ost as HIE
+ap
+[op rap
+Ad eunog [ so] so]
+otter JOURN ugmoslomy sajerogrdas oompuraejd soem ousodad o ousodag © 22-00 ug20]09Y
+OL
+2 A US
+sop 3p P 3p
+a;
+ASVI 99 op
+ool. ansia SISIYUV SST SITE
+10 us %001 ousodag Dons
+SOALLVILANDIS guy 2
+on
+SVAICAN | UN 70€
++ « + + + + + + +
+epipaj
+A 2
+STTVINTIINY SOLIVANT | |
+sods "PIP
+| |
+|
+SOLIVANI asquiy EPIPIR
+SO
+opeduy
+10
+NINISTA
+Po ody
+EMO suo 2p ap mueja
+uorsuayeg orpriog
+sordrar T
+amuoduo [CEI
+
+--- Página 21 ---
+emos ura vag
+m9
+5
+| |
+ap loz
+emir ome:
+7
+wpuapy E TUS
+|
+p wWoooms
+mie nin
+NONI |
+|
+|
+ugroryuantade os zon
+VSNIdIWOD penado eprunpodo epipaur mot AEE pee oats
+v1
+eran
+i
+| |
+| |
+‘NOIDVHVLSH [ergo cope | LK sepypot sepriamiorduos
+op [o
+a
+y
+SUIOJUE va
+SCION apeosay asen pap
+wile)
+su]
+‘NOIDVOLLIA NOIDYHAAO | sojerogradas soperas Err" sepeiadsas
+| |
+|
+2p m2 ap soppa us 3S |e of Ip 2D ap
+gpm sopepiun uy sea: sepeyjoumsop ‘ow 8 pupriejos %001 opezyezadeo
+cast owe ser omo)
+“HE pp mamo syumperogradas
+[3p
+9p 0]
+Td uo wos uw uIEDajo0adl
+ue se; ul saperaquu StaEgloabI
+zooms woo dog
+SV oysodag puss upneAT “pepa enunjep sugisioaud sapencanor oorprodsa acodord sopmausp ese ap sous soping SIS
+—
+dw ows oarojd
+IA
+SYAIAAW SOALLYILINDIS
+sof sep €9¢
+T9
++ + + + -
+|
+|
+Vind
+A
+STTVINFIFIY SOLOVAWNI | pe
+spot EW
+| |
+SOLIVANI samuey e liston
+|
+|
+SOT
+metan
+3a or
+NIWNSTE
+|
+|
+|
+Tio Rr
+|
+owsmodusy e
+
+--- Página 22 ---
+I
+| | lcm
+ugpaas Tiong pued. sepa opezienoy PIHEL wpomponop mot
+pers
+| | | | |
+| |
+|
+ode PERI wpe SAP Op ogozep PNY (up uo |
+TON
+| | |
+| | |
+end 4d enon ope #8504 sozog roma»
+co poo pue E was soqmungey mE wand [Creag
+ap won
+wing a sondoud prpordord sou
+0)
+yd ep
+ap sonpur grooms
+ozod vio ar oda
+38
+(LO mp
+NOLIVSNAJNOD prprmodo
+|
+oy
+07/69.
+ey
+op
+we apsag
+and
+y
+|
+“NOLIVUNVISTA sopragnuend 3 ap sapo og Bin wad asvasue |
+E
+wompou wos
+on
+auoday a jon E pniodas
+vis vo A vou
+i
+py wn
+NOLIVIIdO e 19
+|
+| |
+ve
+“NODVOLLIW pon OO Ted
+op
+;
+aprendi cos voprzuonne oda
+apvunog rspuoedo opeztionne ST]
+A [o
+op
+o rs feprea
+SYA soda vs eps apsop
+5p
+30 fo pen
+(9 vmx soz0d
+[3
+SYAIATN SOALLYOLINDIS uo ey
+TL POE
+|
++
+|
+OPN
+TH 22
+99
+A
+STTVINTIGNY SOLIVANL | ent
+| |
+apodil GIN
+|
+|
+|
+oque) ap ou Papp une mur ENED open ozog ap
+SOLOVARI ssquoy RW ound wisn worooumsow repnes
+pap g-q
+(TH amaed zz0z 0204 | ous
+ow Gua
+ap
+[ap
+| | | |
+T
+| | | |
+|
+vue sof wa
+SOT osmapromar ene pie 12.9590 12 sozod pupreronipora dung sod a
+op apsap e sm ow —
+UA ap
+dem poda cope sepan] osuaosap
+IA op
+so JIM oaquog soy oosand epson
+ap
+IAS odumo
+A
+|
+oñpoo opedur 110
+| | |
+seo muay apuossiona [ra
+| |
+|
+pesa osLapyy ooupizojque
+osamay
+
+--- Página 23 ---
+ws
+|
+ode)
+le
+op wand
+i
+mn s070d) u9porya was
+yd
++
+NOIDVSNIINOD puprannodo
+|
+‘NOIDVANVLSTH 20praypueno PapIoIportad ouapuswunradas opens sozoc lao apsap pau, Asepiundey RI HOP ERWIEAINDO STE
+ef
+Tepes ap usos sap ap
+nsw aarquy od enanos onan ap pondra sojaptap anpoid repo opanamap Orpoiosd| Meats oprerxa vauana sound ropaynunor opus mauro anion
+dp
+(AS) juan) sento Avo onmp | 13306
+a [9 qero
+NOIDVAAO ap [SP
+of el U2
+e q “p
+|
+| | | | | | | | |.
+| | | | | |
+‘NODYOLLIN ap unos 000EL7) outs 950 POLOd) SpA 3puodsatios Oipowoid SOU <opepnro oyunumanoojo
+—
+2D uo
+pas 10 “(EU fo:
+pen ooo so) acid TN upiconpar
+“pere 12 sou pas miooo SOP £7707
+som [o
+ap sapeuoforado san opeztione 3p votan owminp £202 3S op soon cop 005 votan UPA (onisnpoul opsap
+¡E y SO]
+(sy) sozod wi woo
+10 runog Orpauu saut wwolon esed somanumb 786 ajuemp sour)
+uo san onb 2p
+ISVA opunños Á (SOLE 0 Sass ap eruajeamba sopeniesap
+op 1)
+omy re (000 (“TL Zc0T ap aunjos oy sauarpjos
+Á
+A
+epuayao soot ul scapsnou sostgno vagy
+Ad ¡pro mares 3psop s0p odumo ops
+SOALLVILIINOIS sou nor “seno sown sure eun 571 “ccoz
+SVAIAIN cu ap ru 61. soe
+E el
+y 7 Á
+ofpeo
+L
+SW
+A
+STTVINAITNY SOLOVAINT |
+| |
+|
+apodil EPP
+| |
+|
+SOLIVAAI a1quoy SPIRO
+q
+SOTIA opseduy
+NAIWISTA
+owe oppeduy
+| |
+seo suopry
+|
+awoueduod gy
+
+--- Página 24 ---
+ode
+aun
+NOIDVSNAAINOD puprmaodo
+|
+NOLIVUN 1opeayyueno opuanba operojoo pepinquuodad pupIopouad ouspuarapodns ugi0año
+ap wo efe
+pA pI
+op A
+ugiorado sof 7207 awaiquy 0 wrong op
+usumjos aluemp uaumjo Teas LE propodar Jensoos (YES) ee edon ¡eva op onde] (vo)
+VISTA ued 019 sendy
+sown mn [op
+NOIDYHIIO ende “7
+e
+19 opursopisuco 9p
+NODIVILLI [ITE mozapaudas wu ses 9psap openirsap $8150 sepezipear sozod uaunjoa CpETa3p
+ua [9 19
+ap su] ofes
+anesap repro purompar op 0103 apsap
+Sn sojpatosd renssuay 30d
+aprnog ende op ap [o
+ef amb
+AA sozod oy odueo se oarajo je apsap
+ap
+ofi: owen [9 “oaquiog ap aluranoo;o “ofi ‘SIONS savojocues senpundr] opens pios
+ap os
+ASF anb opmsuoa
+oapaja pupranoe) (ou worow> ap sejpuunBe orparioid onTesop opeesp
+[> [2 12 wu
+A UB odurro sapepmeo ug
+SOALLVILINDIS psp apsap apsap ofer
+SYANCTAN 77 ap. ap EZ 99€
+of
+A
+STIVINTIHWY SOLIVANI
+ap TRIP
+ody.
+SOLIVANI auquion CIPI
+SOT
+opedury
+50
+NASA
+ape) oped
+EMO suo
+awauodwory Tew
+
+--- Página 25 ---
+ugpaag
+omydey
+awd
+NOT
+|
+VSNIdIWOS pepniodo
+|
+|
+“NOTIVAN 1p upionsadnoas “omyinor ouwoo (5-v10z0d) aponstfay opumtos apmanso sosaosap 0704)
+ul oN ozog)
+ogy 0704) 9704) 9607 Hy £607 VD) “CO-VT VTA Eg zy] wes (E-VT
+el op
+nueno opuoy onus mouatagar sow T1029 wer ANT
+ap “1
+“ma (EVI OuV 0704) uy sozod 0-Y1 ips w Gv
+0507 107 (50 ooo 020g) 0200) 07'ST
+(op “ZO sy
+E s 6rLT
+NOTIVHIdO “AL E
+“1 q
+VISTA | | wide]
+vSIIOA,, opus? “3p 0319 Buon soorguo rIouajeambs anb fino orsandsyp via bepuapy arquioraou orpatod soy #109 uo
+S01 tun
+A
+NOLIYDLLIW up ap op yop ap BIRPISIO3
+25 ag ap ap Sojuarosop ust ua oauronujas (51
+ap Á
+ustanfoa 52 sonar ose mouspuadapuy vis soy upporzadna: Sod
+“ofi (anbe [£101 ap *eupidiua]. exary
+7d wuaog OLTOS [0301 “SES teu “ej our 57) isa som
+mar [> of ap
+uw exvd
+xa
+ASV [3p apuspua oporIado “.ojoaáoid Pase uatunjos sovoNrur pur 000'S€7°S) map, uoronpar purogjde opraior ap 67 Gzozap Ip sarepriea sopepnes sonnonpord VS opunias
+ap ap
+du 3159 usina pial oxauy) epa depo SA
+|
+ap ap
+40 omo vay ld TE epica
+SVAICAN SOALLVILIINDIS anb “oso [one udejo
+UD un ou vos op “TE sod L9€
+[9 of 3p
+< E
+| |
+osPo2 TPIPIA
+A
+STTVINIIGINY SOLIVAI
+ap EPID
+ody,
+SOLIVANI EN SPIRO
+SO
+opedu
+TAG
+NINNSTA
+051090 avd]
+seo souopoy
+amanoduroo Tsu
+
+--- Página 26 ---
+|
+wing
+NOIDVSNAAINOD pupjunniodo
+|
+NOD sopranuEny
+VAN
+VISTA NOIDYHIAO
+| |
+ap ©) owoa ssapenu HRADIUOD
+‘NOIDVOLLIW ugrarsmen opunños soso sopesaida an sajuprzo sopeaquiog sojuajeambo aaqeprew oe 1eped “sure
+A ©
+ap
+nue ©
+01 soypot 02 ugianpar qe
+ap sopoy. ugAaid rap esap
+AA zod 10d VS
+des £3 uoroanpas
+parm ap as OpJeNa
+ISVA edma "ouopueqe opusipusia sojuou sapensuai sarajea uoranpord anb sour
+sc
+19 op
+sajupues 105
+y U2
+TA pro uagap Juprzo owns
+ua
+9) FTOZ tejo
+SYALATIN SOALLVILINDIS (71 eun
+19 sof sof ap 89¢
+zmbjeno
+oñp9d TOW
+A
+STTVINTIGIY SOLIVAIT | |
+| |
+opody TRON
+| |
+|
+SOLIVAWI a:quoy Epp
+SOT
+pedir
+IA
+NAWASTHE
+oped opudu
+|
+GO sauopay
+amanodao9 uu
