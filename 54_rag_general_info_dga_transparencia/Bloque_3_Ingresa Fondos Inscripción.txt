@@ -1,0 +1,85 @@
+--- Página 1 ---
+RECIBO DE INGRESOS N* 2959
+DE TARAPACA
+— COLORADO
+Recibí de :CIA. MINER 0 LTDA. Rut:94621000-5
+Servicio MOP: DIR GRAL DE AGUAS
+Tipo Documento :Guía de Remision (GDR) Número 30
+Descripción :GDRI30 APORTE MERCEDES DE AGUAS
+Tipo de Transacción :Pago en Caja
+Clase de ingreso ¡Derechos de Aguas
+Serie
+Lineal Modo Banco Valor
+DEPOSITO DIRECTO BANCO DEL ESTADO DE CHILE 1077 128.500
+Total 128.500)
+(Copia Cliente)
+
+--- Página 2 ---
+FUNCIONARIO 401
+DiR
+x
+| |
+Recibo PO
+DOCUMENTO
+DCyF
+|
+NUMERO TRASPASO EGRESO INGRESO
+249
+|
+94.621.005
+AUT.
+BENEFICIARIO.
+GUIA
+Compañía DE REMISION
+VPC-0104-0086 Minera
+NOMBRE (GDR)
+Cerro
+Colorado
+Ltda
+FUNCIONARIO DIRECCION
+128.500 VALOR REGION
+1
+REMITENTED 128.500
+AUTORIZADO
+a01 DIRECC.
+Subtitulo
+ECC] |
+7
+RECON NUMERO
+Trem 30
+| GENE! Presupuestario
+|
+DET
+|
+24-12-2025 FECHA
+Tem
+701-3
+Asia
+
+--- Página 3 ---
+[Region [DIRECCION
+de
+DETALLE: NUMERO RECIBIDE Torapacé GENERAL
+AUT POR LA
+EXPEDIENTE SUMA
+DOCUMENTO: DE: DE
+APORTANTE: AGUAS
+Aporte [Transferencia VPC-0104-0086 Ciento Compañía
+Depositado
+electronica veinte
+en Minera
+DCYE
+y
+AGADO ocho
+Cerro
+mil
+quinientos Colorado
+LTDA
+miércoles,
+24
+de
+pesos. rECISON* diciem
+$
+£
+128.500
+[zw] 2025
