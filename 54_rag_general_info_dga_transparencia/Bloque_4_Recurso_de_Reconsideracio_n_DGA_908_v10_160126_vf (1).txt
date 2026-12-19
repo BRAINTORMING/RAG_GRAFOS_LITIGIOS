@@ -1,0 +1,738 @@
+--- Página 1 ---
+EN LO PRINCIPAL: Recurso de reconsideración administrativa conforme a los artículos 136 y siguientes
+del Código de Aguas. EN EL PRIMER OTROSÍ: Solicita suspensión de efectos; EN EL SEGUNDO
+OTROSÍ: Acredita personería; EN EL TERCER OTROSÍ: Patrocinio y poder
+SEÑOR DIRECTOR REGIONAL DE AGUAS REGIÓN DE TARAPACÁ
+ANTONIO FERNANDO ROJAS ARAYA, chileno abogado, casado Cédula Nacional de Identidad
+N° 11.223.252-4, en representación, según se acreditará de don CARLOS YAMAL FARHAN
+VILLALOBOS, chileno, ingeniero comercial, divorciado, Cédula Nacional de Identidad N° 11.422.243-7
+por si y en representación de los intereses de la comunidad hereditaria de la Estancia Cancosa y de la
+sociedad CFV AGRÍCOLA, GANADERA Y YERBAS MEDICINALES SpA, del giro de su
+denominación, ambos con domicilio para estos efectos en calle Esmeralda N° 318, comuna de Pica, Región
+de Tarapacá, en el procedimiento administrativo sobre solicitud de cambio de punto de captación expediente
+VPC-0104-86 PROCESO N°19751394, a Ud. respetuosamente digo:
+Que, encontrándome dentro del plazo legal establecido en el artículo 136 bis del Código de Aguas,
+y teniendo legitimación activa suficiente en calidad de comunero y propietario afectado, vengo en
+interponer RECURSO DE RECONSIDERACIÓN en contra de la Resolución Exenta DGA N° 908, de
+fecha 17 de diciembre de 2025 (en adelante, "la Resolución Impugnada"), la cual autorizó a Compañía
+Minera Cerro Colorado Ltda. (en adelante, "CMCC" o "la Minera") el cambio de punto de captación de
+derechos de aprovechamiento de aguas subterráneas desde el Pozo P-3 (captación de origen) al Pozo P-R
+(captación de destino) dentro de la Estancia Cancosa.
+Por medio del presente libelo, solicito expresamente que se DEJE SIN EFECTO la resolución
+recurrida en todas sus partes y, dictando la que corresponda en derecho, se RECHACE la solicitud de
+traslado, por adolecer el acto administrativo de vicios de ilegalidad insanables, basarse en antecedentes
+fácticos sustancialmente falsos o desactualizados, y vulnerar flagrantemente la normativa de aguas,
+ambiental y de cambio climático vigente en la República de Chile..
+Fundamento esta presentación en los antecedentes de hecho, técnicos y de derecho que se exponen
+pormenorizadamente a continuación, los cuales demuestran que el acto administrativo impugnado no
+constituye un mero trámite de gestión hídrica, sino la validación administrativa de un daño ambiental
+continuo, una elusión al Sistema de Evaluación de Impacto Ambiental (SEIA) y una infracción directa a
+los principios precautorio, preventivo y de no regresión consagrados en la Ley N° 21.455, Ley Marco de
+Cambio Climático.
+CAPÍTULO I: EL CONTEXTO DE LA ILEGALIDAD Y LA FICCIÓN DE LA "CONTINUIDAD
+OPERACIONAL
+Para comprender la magnitud de la desviación de poder y la ilegalidad cometida mediante la
+dictación de la Resolución N° 908/2025, es imperativo deconstruir el contexto hidrogeológico,
+administrativo y ambiental en el que se inserta esta decisión. La Dirección General de Aguas (DGA) ha
+autorizado un acto administrativo basándose en una ficción de normalidad que no existe en la realidad del
+acuífero Lagunillas, ignorando su propio acervo técnico y las sentencias judiciales previas.
+1.1. La Realidad Hidrogeológica: Un Acuífero en Colapso Terminal y Zona de Prohibición
+El acto administrativo impugnado autoriza la extracción de un caudal de 20,16 l/s, con un volumen
+anual de 635.765,76 m³, desde el Pozo P-R, ubicado en el Sector Hidrogeológico de Aprovechamiento
+1
+
+--- Página 2 ---
+Común (SHAC) Laguna Lagunillas dentro de la Estancia Cancosa. Esta autorización se otorga sobre un
+cuerpo de agua que la propia Dirección General de Aguas ha diagnosticado técnicamente como agotado,
+sobreexplotado y en vías de destrucción irreversible.
+El Informe Técnico DARH N° 85/2022, elaborado por el Departamento de Administración de
+Recursos Hídricos de la DGA, estableció un balance hídrico que motivó la declaración de "Zona de
+Prohibición" mediante la Resolución DGA N° 9/2022. Los datos oficiales, que la Resolución 908 omite
+ponderar en su real gravedad, son lapidarios:
+Tabla 1: Balance Hídrico del SHAC Laguna Lagunillas (Base: Informe DARH 85/2022 y
+presentación ante Primer Tribunal Ambiental de Antofagasta Causa D-10-2021)
+Indicador Hidrogeológico Volumen Anual (m³/año) Caudal Equivalente (l/s) Observación
+Recarga Natural 1.220.310 ~38,7 Límite físico de
+Sustentable renovación del agua.
+Demanda Derechos 9.460.800 ~300,0 Derechos constituidos en
+Otorgados papel.
+Sobregiro / Déficit Anual -8.240.490 -261,3 La extracción supera en
+7,7 veces la recarga.
+Sobreexplotación > 112.000.000 N/A Volumen extraído por
+Histórica1 sobre la recarga
+acumulada.
+La existencia de una sobreexplotación histórica acumulada ("minería del agua") que supera los 112
+millones de metros cúbicos extraídos por sobre la capacidad de recarga desde el inicio de las operaciones
+mineras configura un escenario de desastre ambiental consumado, asunto que se hizo ver en la causa D-10-
+2021 ante el Primer Tribunal Ambiental de Antofagasta.
+En este contexto de colapso físico, la Resolución N° 908 no autoriza una mera "relocalización"
+administrativa de un derecho existente; en la práctica, autoriza la continuidad de la sobreexplotación de un
+acuífero que, bajo cualquier estándar de gestión racional y sustentable (Art. 59 del Código de Aguas) y en
+cumplimiento del artículo 67 del mismo cuerpo legal, debería estar sometido a un régimen de
+recuperación pasiva absoluta, sin extracciones. Autorizar la operación del Pozo P-R en diciembre de
+2025 ignora que el acuífero no tiene agua disponible para soportar ni siquiera las supuestas extracciones de
+"mitigación", transformando a la DGA en coautora del agotamiento final del recurso hídrico y del
+ecosistema asociado.
+1.2. El Mandato Ambiental Incumplido: La RCA N° 13/2022 y la Caducidad del Derecho en Origen
+La operación de CMCC en el sector no es libre; está estrictamente regulada por la Resolución de
+Calificación Ambiental (RCA) N° 13/2022, que aprobó el proyecto "Continuidad Operacional Cerro
+Colorado". Esta licencia ambiental fue el resultado de un largo y complejo litigio ante el Segundo Tribunal
+Ambiental y la Excma. Corte Suprema, instancias que acreditaron el daño ambiental severo causado al
+bofedal Lagunillas por el descenso de la napa freática.
+La RCA N° 13/2022 impuso como condición sine qua non la Medida HI-1, cuyo núcleo normativo
+era el cese absoluto e indefectible de las extracciones desde el Pozo P-3 a partir del 1 de enero de 2024. La
+1 La cantidad de la sobre explotación fue debidamente documentada y acompañada en la causa D 10
+2021 seguido ante el Primer Tribunal Ambiental de Antofagasta.
+2
+
+--- Página 3 ---
+lógica ambiental detrás de esta medida era clara y vinculante: el Pozo P-3 se encuentra en una zona de alta
+sensibilidad hidrogeológica, directamente conectado con el sistema radicular del bofedal, y su operación
+impide físicamente la recuperación de los niveles freáticos. El traslado al Pozo P-R se planteó como una
+medida de mitigación teórica para "alejar" el cono de depresión del núcleo del humedal.
+Sin embargo, al llegar la fecha fatal del 1 de enero de 2024, CMCC no había logrado habilitar
+legalmente el Pozo P-R. En lugar de acatar la orden de cese y detener el bombeo para proteger el bofedal,
+la empresa continuó operando el Pozo P-3 en abierta rebeldía a la autoridad ambiental.
+Jurídicamente, esto implica que el derecho de aprovechamiento en el punto de origen (P-3) estaba
+extinto en su posibilidad de ejercicio desde el 1 de enero de 2024. No se puede autorizar un "cambio de
+punto" desde un origen que ya no tiene aptitud legal para ser explotado. Al hacerlo, la DGA revive un
+derecho caduco de ejercicio.
+1.3. La Operación Ilegal y la "Ceguera Administrativa" de la DGA
+Uno de los vicios más graves y ofensivos al Estado de Derecho que infecta la Resolución N° 908
+es que se dicta sobre un escenario de ilegalidad consumada y verificada. Entre el 1 de enero de 2024 y el
+29 de agosto de 2025, operando sin autorización ambiental y contraviniendo la orden de cierre, CMCC
+extrajo ilegalmente un volumen de 976.874 m³ de agua desde el Pozo P-3.
+Esta extracción se realizó bajo las siguientes condiciones de ilegalidad:
+Sin autorización ambiental: La RCA N° 13/2022 prohibía el uso de P-3 desde el 01/01/2024.
+Sin derechos de agua habilitados: Al estar el acuífero en Zona de Prohibición (Res. DGA 9/2022),
+cualquier extracción por fuera de los términos originales (que debían modificarse al P-R) constituye una
+extracción no autorizada de nuevas aguas o de aguas reservadas para la recuperación.
+Con impacto severo y medible: Esta extracción ilegal provocó un descenso del nivel freático de
+4,83 metros en solo 18 meses (pasando de 11,81 m a 16,64 m de profundidad).
+La DGA tenía pleno conocimiento de estos hechos. Mediante la Resolución Exenta N° 581 de fecha
+9 de septiembre de 2024, la Dirección Regional cerró el expediente de fiscalización FD-0104-48 "sin
+detectar infracciones", una decisión administrativa aberrante que este recurrente ha impugnado por ser
+manifiestamente contraria a derecho y a la realidad constatada por los propios fiscalizadores en terreno,
+quienes vieron el pozo P-3 operando y el P-R sin uso.
+La Resolución 908/2025, al autorizar ahora el cambio al P-R, viene a "blanquear"
+administrativamente esta situación de hecho irregular, premiando al infractor que agotó el acuífero durante
+dos años al margen de la ley. La DGA autoriza el cambio basándose en modelos hidrogeológicos teóricos
+presentados entre 2017 y 2019 , ignorando por completo que el "escenario base" cambió drásticamente en
+el bienio 2024-2025 debido a la extracción ilegal y el descenso de 5 metros en la napa, lo que hace
+técnicamente obsoleta cualquier modelación previa, y agravado por el hecho sustancial que desde el año
+2022 la zona en que se encuentra emplazado el pozo PR es zona de prohibición, según la Resolución 9 del
+año 2022 dictado por la DGA.
+CAPÍTULO II: NULIDAD DE DERECHO PÚBLICO POR VICIOS ESENCIALES EN LA
+AUTORIZACIÓN DEL PREDIO (ESTANCIA CANCOSA)
+3
+
+--- Página 4 ---
+La Resolución N° 908/2025 adolece de un vicio esencial de legalidad que acarrea su nulidad de
+derecho público: se otorgó sin que el solicitante (CMCC) acreditara fehacientemente la titularidad o
+autorización válida y vigente para el uso del terreno donde se emplaza la nueva captación (Pozo P-R), es
+decir, la Estancia Cancosa. cEste vicio vulnera los artículos 20 y siguientes del Código de Aguas, el artículo
+42 del Decreto Supremo N° 203/2013 (Reglamento de Aguas Subterráneas) y afecta directamente el
+derecho de propiedad de mis representados y de los demás comuneros civiles de la referida Estancia.
+2.1. INFRACCIÓN A LAS NORMAS DE COMUNIDAD CIVIL (IUS PROHIBENDI)
+La Estancia Cancosa no es un predio de dominio singular, sino una comunidad hereditaria
+proindiviso, la cual, en parte, estaba compuesta por la denominada sucesión VILCHES NAVARRO y que
+era integrada por los hermanos CARLOS ERNESTO, SYLVIA GLADYS, ENRIQUE OMAR, RAQUEL,
+JORGE ROLANDO, SERGIO PAUL, y VICTORIA EUGENIA (todos, en adelante e indistintamente
+conocidos como la “SUCESION VILCHES”)
+Asi las cosas, en el derecho civil chileno, la administración y disposición de la cosa común se rige
+por reglas estrictas derivadas del ius prohibendi:
+En efecto, los artículos 2081 y 2305 del Código Civil. establecen que para realizar actos de
+disposición, gravamen o alteraciones materiales sustanciales en la cosa común (como la perforación de un
+pozo industrial profundo, la instalación de bombas de alto caudal y el tendido de aducciones), se requiere
+el consentimiento unánime de todos los comuneros. No existe mandato tácito recíproco para actos de
+gravamen o alteración física permanente.
+En el expediente administrativo VPC-0104-86, CMCC acompañó un set de autorizaciones firmadas
+por solo 24 personas naturales. La DGA incurrió en una ilegalidad inexcusable al aceptar estas firmas como
+prueba suficiente de disponibilidad del terreno, sin realizar un estudio de títulos o de tracto sucesivo que
+acreditara que dichos firmantes representaban el 100% de los derechos cuotativos de la comunidad. La
+realidad registral demuestra que existen ramas completas de la sucesión y cesionarios de derechos (como
+mis representados) que no han otorgado su consentimiento y que representa, aproximadamente, los 3/7 o
+42% de la comunidad de la Estancia Cancosa. Al autorizar el cambio de punto sin la unanimidad requerida
+por ley, la DGA valida una ocupación ilegal y se arroga facultades jurisdiccionales para dirimir conflictos
+de propiedad que no le competen, vulnerando el principio de legalidad y exponiendo al Fisco a demandas
+de indemnización de perjuicios.
+En efecto, de la revisión registral se advierte que no han concurrido a la autorización del cambio
+de punto los sucesores en el dominio y la posesión de la Estancia Cancosa, los titulares por sucesión por
+causa de muerte y/o cesión de derechos hereditarios de las hermanas VICTORIA, SILVIA y RAQUEL,
+todas VILCHES NAVARRO.
+En consecuencia, la DGA no solo omitió verificar la existencia y extensión real de los derechos
+cuotativos sobre el inmueble, sino que además convalidó una ocupación material permanente del predio —
+mediante la perforación de un pozo profundo y la instalación de infraestructura hidráulica— sin el
+consentimiento unánime exigido por la ley, infringiendo abiertamente las normas civiles que regulan la
+comunidad hereditaria y excediendo el ámbito de sus competencias administrativas. Con ello, la Resolución
+N° 908/2025 se sustenta en un presupuesto fáctico y jurídico inexistente —la supuesta disponibilidad del
+terreno por parte del solicitante— lo que configura un vicio esencial que acarrea su nulidad de derecho
+público.
+Consecuente con lo anterior, no es efectivo que el 100% de la comunidad civil de la Estancia
+4
+
+--- Página 5 ---
+Cancosa haya otorgado su autorización y haya ratificado la misma ante la DGA, a fin de consentir el
+cambio de punto de captación respecto de dichos derechos y de esta manera de cumplimiento al fallo de la
+Excelentísima Corte Suprema Rol Causa 78.927-2021.
+Al contrario, se estima que tan solo 4/7 de los derechos y acciones en la Estancia Cancosa
+concurrieron con la autorización y ratificación, quedando por autorizar y ratificar el otro 3/7 que
+corresponden a las sucesiones de las hermanas Vilches Navarro, Victoria, Silvia y Raquel.
+2.2. INDEFENSIÓN POR FALTA DE NOTIFICACIÓN A NUEVO PROPIETARIO (CFV SPA)
+El vicio procedimental en que incurre la Resolución Exenta N° 908/2025 se ve profundizado y
+agravado por la situación jurídica de CFV AGRÍCOLA, GANADERA Y YERBAS MEDICINALES SpA
+(en adelante, “CFV SpA”), sociedad que adquirió válidamente derechos y acciones sobre la Estancia
+Cancosa en el mes de junio de 2025, inscribiendo su título en el Registro de Propiedad del Conservador de
+Bienes Raíces competente. La referida sociedad adquirió los derechos del referido inmueble por aporte en
+dominio de derechos efectuado por don CARLOS YAMAL FARHAN VILLALOBOS a la sociedad, según
+consta de las escritura públicas de fecha siete de julio del 2025, otorgadas ante el Notario Público de Iquique
+doña HEIDI PATRICIA CAVIERES ARAYA y, anotadas en su repertorio con el numero 609, mediante la
+cual se aportaron 1,16% y 67% de los derechos y acciones que el cedente tenía respecto de la denominada
+Estancia Cancosa y cuyos títulos de dominio a nombre de la sociedad, rolan, respectivamente, a fojas 1654
+N° 1686 y a fojas 1655 N° 1687 2 , ambas del registro de propiedad del Conservador de Bienes Raíces de
+Pozo de Almonte.
+Los títulos anteriores, a nombre de don CARLOS YAMAL FARHAN VILLALOBOS, se
+encontraban inscritos a fojas 1714 N° 1761, correspondientes al Registro de Propiedad del Conservador de
+Bienes Raíces de Pozo de Almonte del año 2022 (1,16% de los derechos y acciones) y a fojas 3244 N°
+3218, correspondiente al Registro de Propiedad del Conservador de Bienes Raíces de Pozo de Almonte del
+año 2023.
+Desde dicha fecha, CFV SpA ostenta la calidad de comunera legítima, con derechos cuotativos
+plenamente vigentes y, por ende, la condición de interesada necesaria en cualquier procedimiento
+administrativo que autorice, permita o consolide intervenciones materiales sobre el predio común. De esto
+estaba informado la DGA, a raíz de las acciones de protección Rol Causa 1465- 2025 y 1559 – 2025
+interpuestas ante la Corte de Apelaciones de Iquique por la referida recurrente.
+En efecto, ni CFV SpA ni el dueño anterior de dichos derechos, ni CARLOS YAMAL FARHAN
+VILLALOBOS, autorizaron en momento alguno el cambio de punto de captación respecto del título
+proveniente de la sucesión de la Sra. Raquel Vilches Navarro en la comunidad de la Estancia
+Cancosa .
+Conforme a lo dispuesto en el artículo 131 del Código de Aguas, así como a los principios de
+contradictoriedad, participación, publicidad e impugnabilidad consagrados en la Ley N° 19.880, la
+Administración se encuentra obligada a identificar, emplazar y notificar a todos aquellos titulares de
+derechos que puedan verse afectados por el acto administrativo que se pretende dictar. Este deber resulta
+especialmente exigible en procedimientos que, como el de autos, descansan en la supuesta disponibilidad
+jurídica del terreno y generan efectos directos sobre el derecho de propiedad de los comuneros.
+2 Que fue adquirido con fecha 12 de octubre del 2022 por el Señor Carlos Farhan y que corresponde a los derechos
+hereditarios que provienen de sucesión hereditaria de la Sra. Raquel Vilches Navarro y que fueron adquiridos por
+derechos representación por el Sr. Sergio Vilches Villanueva
+5
+
+--- Página 6 ---
+No obstante lo anterior, la Dirección General de Aguas omitió notificar a CFV SpA tanto de la
+reactivación como de la tramitación del procedimiento de cambio de punto de captación, privándola
+absolutamente de la posibilidad de formular observaciones, oponerse fundadamente, acompañar
+antecedentes, o ejercer los recursos administrativos y judiciales pertinentes. Tal omisión configura una
+situación evidente de indefensión, incompatible con las garantías mínimas del debido proceso
+administrativo.
+Esta infracción reviste carácter esencial, toda vez que la intervención autorizada —perforación de
+un pozo profundo y obras asociadas— supone una afectación material permanente de la cosa común,
+respecto de la cual CFV SpA tenía un interés jurídico directo, actual y plenamente cognoscible por la
+autoridad. En este contexto, la falta de emplazamiento de un comunero no constituye un mero defecto
+formal, sino un vicio sustantivo que afecta la validez y eficacia del acto administrativo.
+En consecuencia, la Resolución Exenta N° 908/2025 resulta jurídicamente inoponible respecto de
+CFV SpA, sin perjuicio de que dicha omisión de notificación constituye, además, un antecedente
+determinante de la nulidad de derecho público del acto, al haberse dictado con infracción grave a las normas
+procedimentales que aseguran la participación de los interesados y la correcta formación de la voluntad
+administrativa.
+CAPÍTULO III LA FALTA DE CERTEZA JURÍDICA Y LA CONFESIÓN DE PARTE: EL
+EXPEDIENTE INCOMPLETO Y LA INEXISTENCIA DE LA "RENUNCIA DE ACCIONES"
+COMO PRUEBA DE LA OPOSICIÓN VIGENTE
+La Resolución Exenta N° 908/2025 intenta construir una apariencia de legalidad basándose en la
+supuesta vigencia de autorizaciones de propietarios. Sin embargo, un análisis del expediente administrativo
+VPC-0104-86, cruzado con las confesiones judiciales realizadas por la propia Compañía Minera Cerro
+Colorado (CMCC) en su Reclamo de Ilegalidad (Rol 183-2024 ante la I. Corte de Apelaciones de Santiago),
+revela que la DGA actuó sin tener a la vista los títulos esenciales y omitiendo un hecho fáctico determinante:
+la negativa del Sr. Farhan de a suscribir el documento de cierre que la propia normativa exigía para dar
+certeza al acto a lo que se suma la retractación de la mencionada autorización que el recurrente se negó a
+ratificar.
+3.1. La Ceguera del Expediente: Autorizaciones "Sueltas" sin la Transacción que les da Causa
+Es un hecho grave que vicia la motivación del acto impugnado: la Resolución 908 cita en sus Vistos
+y Considerandos únicamente "la autorización de las 24 personas naturales", pero en ninguna parte del
+expediente administrativo consta, se analiza ni se valida el texto íntegro de la "Transacción Ambiental"
+de la cual dichas autorizaciones eran accesorias .
+La DGA validó firmas aisladas sin tener a la vista el contrato principal que las condicionaba. Al no
+constar la Transacción en el expediente, la DGA no pudo verificar si las condiciones suspensivas (como la
+aprobación válida por un tribunal competente) se habían cumplido. Como se ha expuesto, dicha Transacción
+fue aprobada por un tribunal con integración viciada (jueces que no asistieron a la vista de la causa), lo que
+acarrea la nulidad del título habilitante. La DGA autorizó "a ciegas", basándose en papeles instrumentales
+desvinculados de su causa legal nula.
+3.2. La Confesión de Parte de CMCC: La Retractación hacía Imposible la Autorización
+Para demostrar la ilegalidad de la Resolución 908, basta remitirse a lo confesado por la propia
+6
+
+--- Página 7 ---
+minera ante la I. Corte de Apelaciones de Santiago en el reclamo por ilegalidad que dio lugar a la causa
+183-2024. En su escrito de reclamación, CMCC reconoció expresamente que la retractación del Sr. Farhan
+fue el hecho jurídico determinante que impedía el otorgamiento del permiso.
+Textualmente, la minera admitió:
+"La razón de fondo por la cual la DGA no consideró estos antecedentes y terminó rechazando de
+todos modos la autorización... fue porque, el 24 de febrero de 2023, tan solo uno de los más de 20
+particulares... se retractó e, increíblemente, solicitó dejar sin efecto la autorización ".
+CMCC construyó su defensa bajo una única premisa: la retractación era ineficaz solo porque
+existía una Transacción con efecto de cosa juzgada .
+La conclusión lógica es devastadora para la Resolución 908: Si la sentencia que aprueba la
+Transacción es nula de derecho público por falta de juez natural (como se demanda en sede civil),
+desaparece el efecto de cosa juzgada. Y si desaparece la cosa juzgada, revive la eficacia de la retractación
+que, según la propia confesión de la minera, es la "razón de fondo" que obliga a rechazar la solicitud.
+3.3. La Prueba de la Incertidumbre: La Negativa a Firmar la "Renuncia de Acciones" y el
+Incumplimiento del Decreto N° 203
+Existe un antecedente fáctico que la DGA conoce, que CMCC confiesa, y que por sí solo destruye
+la presunción de legalidad de la Resolución 908: la inexistencia del documento de "Renuncia de Acciones"
+solicitado al Sr. Carlos Farhan.
+A. La Necesidad Normativa del Documento . La exigencia de este documento adicional no fue
+un capricho de la empresa ni de la DGA. Respondía a una necesidad imperativa de cumplir con el estándar
+de certeza exigido por el Artículo 42 letra d) del Decreto Supremo MOP N° 203, que obliga a acreditar la
+autorización vigente e indubitada del dueño del predio.
+B. La Confesión del Fracaso y la Negativa a Firmar. En su Reclamo Judicial, CMCC admite
+explícitamente que gestionó este documento para dar seguridad a la Administración y que fracasó en
+obtenerlo:
+"Se pensó en la posibilidad de acompañar una renuncia de acciones... se consideró como forma de
+otorgar mayor certeza a la DGA, en términos de que no se vería involucrada en algún tipo de controversia
+artificial".
+"CMCC solicitó la renuncia de acciones en cuestión a todos los titulares... Todos la concedieron
+oportunamente, con excepción de 3 personas: ... [entre ellos] Carlos Farhan".
+Es un hecho establecido que mi representado se negó a firmar dicho documento, no lo ha firmado
+hasta la fecha y no lo firmará.
+C. Consecuencia Jurídica: Falta de Requisito Esencial. La Resolución 908 es ilegal porque la DGA
+autorizó el cambio de punto sabiendo que:
+Existía una retractación formal en el expediente.
+El documento necesario para "otorgar certeza" y subsanar esa retractación (la Renuncia de
+Acciones) nunca fue otorgado.
+La DGA no puede suplir la voluntad del propietario. La negativa del Sr. Farhan a firmar el
+documento de saneamiento es la prueba irrefutable de que la autorización del Art. 42 letra d) del Decreto
+7
+
+--- Página 8 ---
+203 no existe al momento de dictarse el acto. Al omitir este hecho y "saltarse" el requisito de certeza que
+la propia minera buscó satisfacer sin éxito, la DGA actuó con desviación de poder, forzando una
+autorización administrativa sobre un predio cuyo dueño mantiene una oposición activa y documentalmente
+acreditada.
+Seguidamente, la Resolución 908 se sustenta en pies de barro. Se basa en un expediente que
+"ciegamente" omite la Transacción (que es nula) y en autorizaciones que fueron expresamente retractadas.
+La propia confesión de CMCC confirma que intentaron obtener una nueva firma (Renuncia de Acciones)
+para cumplir el estándar de certeza de la DGA, y que dicha firma les fue denegada. Al autorizar el cambio
+de punto sin ese documento, la DGA violó el Artículo 42 del Reglamento de Aguas Subterráneas, otorgando
+un derecho sobre propiedad ajena sin la voluntad vigente de su dueño, asunto que se ve reforzado por lo
+indicado en el Capítulo Anterior y que da cuenta que no concurrieron a la autorización del cambio de punto
+todos los comuneros de la Estancia Cancosa, al haberse excluido a los cesionarios y/o sucesores de las
+hermanas Victoria, Silvia y Raquel, todas Vilches Navarro.
+CAPÍTULO IV: EVIDENCIA DE DESVIACIÓN DE PODER Y VICIOS DE NULIDAD
+ABSOLUTA: LA "ANOMALÍA TEMPORAL", LA INFRACCIÓN AL D.S. 203 Y LA BURLA A
+LA ZONA DE PROHIBICIÓN
+La ilegalidad de la Resolución Exenta N° 908/2025 no es un hecho aislado, sino la culminación de
+un procedimiento administrativo plagado de irregularidades sistémicas orientadas a favorecer a Compañía
+Minera Cerro Colorado (CMCC). A continuación, se exponen tres vicios graves detectados gracias a nuevos
+antecedentes (hallazgos), los cuales demuestran que la DGA actuó con falta de imparcialidad, vulnerando
+normas expresas de procedimiento y de fondo.
+4.1. El Hallazgo de la "Anomalía Temporal": Evidencia de Prejuzgamiento (El "Viaje en el
+Tiempo" Administrativo)
+El análisis de la trazabilidad del Sistema de Seguridad de Documentos de la DGA ha revelado
+un hecho materialmente imposible en un procedimiento regular, que constituye una presunción grave de
+desviación de poder:
+• El Ingreso Real: El Recurso de Reconsideración presentado por CMCC en el año 2022 fue
+recepcionado oficialmente por el Departamento de Administración de Recursos Hídricos (DARH)
+del Nivel Central el día martes 06 de diciembre de 2022 .
+• La Respuesta Anticipada: Inexplicablemente, el entonces Director Nacional de la DGA (Sr.
+Sanhueza) emitió pronunciamiento y respuesta sobre dicho recurso con fecha lunes 05 de
+diciembre de 2022 .
+Es un hecho objetivo e irrefutable: la autoridad resolvió la petición un día antes de que esta
+ingresara formalmente a su departamento técnico para análisis. Esta cronología inversa demuestra la
+inexistencia de un estudio "prolijo y concienzudo" de los antecedentes 3 . Por el contrario, evidencia que la
+decisión administrativa de acoger la pretensión de la minera estaba tomada ex ante , configurando una
+discriminación arbitraria y una vulneración flagrante al debido proceso administrativo.
+4.2. Infracción Manifiesta al Artículo 42 del Decreto Supremo N° 203 (Reglamento de Aguas
+Subterráneas)
+La Resolución N° 908 incurre en un vicio de legalidad al dar por cumplidos los requisitos del
+8
+
+--- Página 9 ---
+Decreto Supremo MOP N° 203 de 2013 , específicamente su artículo 42 , sin contar con los antecedentes
+jurídicos idóneos.
+El artículo 42 letra d) del citado reglamento exige certeza respecto a la autorización de los
+propietarios del predio donde se ubicará la captación. En este caso, la DGA no dio cumplimiento al estándar
+de certeza y que se manifiesta en la siguientes situaciones:
+1. Falta de Solemnidad y Ratificación: El borrador de carta de fecha 2 de noviembre del 2022 y
+que fue solicitado por la DGA y hecho llegar por CMCC jamás fue ratificado ni firmado ante
+notario por mi representado, don Carlos Farhan Villalobos. Al carecer de esta solemnidad, el
+documento no otorga la certeza jurídica indispensable que exige el estándar del D.S. 203 para
+afectar derechos de terceros.
+2. Revocación Expresa (Oposición Vigente): La DGA omitió considerar que, con fecha 18 de
+enero de 2023 , mi representado ingresó una Oposición Formal ante el Director Regional,
+manifestando en sus puntos Cuarto y Quinto su negativa expresa al cambio de punto por la
+arbitrariedad de la minera.
+3.
+Al dictar la Resolución 908 en 2025 basándose en un documento de 2022 no ratificado y
+expresamente revocado por una oposición posterior (que la DGA "olvidó" resolver), el servicio violó el
+principio de legalidad, supliendo administrativamente la voluntad del dueño del predio.
+4.3. La Anomalía Sustantiva y la Elusión al SEIA: La Contradicción con el "Informe Técnico
+N° 1"
+Finalmente, la Resolución N° 908/2025 es nula por violar la doctrina de los actos propios y eludir
+el Sistema de Evaluación de Impacto Ambiental (SEIA), al ignorar el cambio radical del estatus jurídico de
+la zona.
+A. La Falsa Premisa del "Informe Técnico N° 1" La DGA defendió la legalidad de este cambio
+de punto ante la Excelentísima Corte Suprema (Causa Rol 78.927-2021) amparándose exclusivamente en
+el Informe Técnico N° 1 de 2019 7 . En dicho fallo, la Corte validó la actuación basándose en la conclusión
+técnica de ese momento: "el pozo de destino se encuentra fuera de zonas protegidas... sin requerir
+evaluación ambiental" 8 .
+B. El Nuevo Escenario: Zona de Prohibición (Resolución DGA N° 9/2022) Ese escenario dejó
+de existir el 1 de abril de 2022, cuando la propia DGA dictó la Resolución N° 9 , declarando la Zona de
+Prohibición en el acuífero Lagunillas 9 . Al hacerlo, la DGA confirió al área un estatus de protección oficial
+destinado a la preservación del recurso ante su inminente agotamiento 10 .
+C. La Obligación del Ingreso al SEIA (Art. 10 Ley 19.300) Al cambiar el estatus a "Zona de
+Prohibición", la ejecución de nuevas obras de captación (Pozo P-R) activa automáticamente el Artículo 10
+letra p) de la Ley 19.300 , que obliga a ingresar al SEIA a las obras en "áreas colocadas bajo protección
+oficial" 11 .
+La Resolución 908 es ilegal porque autoriza el proyecto basándose en el Informe Técnico N° 1
+(obsoleto, que decía que "no era zona protegida"), ignorando que la Resolución N° 9 (vigente) transformó
+el área en una zona protegida. La DGA no puede borrar con el codo lo que escribió con la mano: si declaró
+la zona bajo prohibición para protegerla, no puede autorizar obras en ella sin someterlas al SEIA, pues ello
+contraviene la ley expresa y la propia lógica protectora del fallo de la Corte Suprema.
+SÍNTESIS DEL CAPÍTULO:
+9
+
+--- Página 10 ---
+La Resolución Exenta N° 908/2025 es el fruto de un árbol envenenado. Se sustenta en un
+procedimiento con fechas falsas (anomalía temporal del hallazgo), vulnera los requisitos de forma del D.S.
+203 (falta de autorización válida) y viola las normas de fondo de protección ambiental (Zona de Prohibición
+y Ley 19.300).
+CAPÍTULO V: ILEGALIDAD DE FONDO POR INFRACCIÓN AL ESTATUTO DE ZONA DE
+PROHIBICIÓN (ART. 67 CÓDIGO DE AGUAS)
+La Resolución 908/2025 es nula de pleno derecho por infringir una norma de orden público
+económico y ambiental que no admite interpretación laxa: el régimen jurídico de las Zonas de Prohibición.
+5.1. El Mandato de Congelamiento del Artículo 67.
+El Artículo 67 del Código de Aguas, en su redacción vigente tras la reforma de la Ley 21.435, es
+taxativo y no otorga facultades discrecionales a la DGA para "flexibilizar" la norma en favor de particulares:
+"Declarada zona de prohibición, la Dirección General de Aguas... deberá prohibir cualquier
+nueva explotación de derechos, o de aquella parte de ellos que no se hubiese explotado con
+anterioridad a dicha declaración ."
+Esta norma establece un congelamiento absoluto de la presión hídrica sobre el acuífero. Su finalidad
+teleológica es detener la degradación, evitar el colapso total y forzar la recuperación de los niveles mediante
+la restricción de bombeo. En el caso de Lagunillas, donde la demanda supera en 7,7 veces la oferta , esta
+prohibición es la única herramienta de supervivencia del ecosistema, habida la sobre explotación acumulada
+del acuífero y que da cuenta de más de 112.000.000 m3.
+5.2. La Falsa "Continuidad" y el Fraude a la Ley
+La tesis de la DGA para autorizar el cambio P-3 \ P-R es que se trata de un simple "traslado" o
+ejercicio del mismo derecho preexistente, amparado en el artículo 163 del Código de Aguas. Esta
+interpretación es jurídicamente errónea y constitutiva de fraude a la ley en el caso concreto, por las
+siguientes razones:
+Extinción Fáctica del Derecho en P-3: Al 1 de enero de 2024, por mandato imperativo de la RCA
+N° 13/2022, el ejercicio del derecho en el Pozo P-3 debía cesar completamente. Jurídicamente, ese volumen
+de agua ya no era "explotable" en ese punto por una restricción ambiental superior que limitaba el contenido
+del derecho de aprovechamiento. Era un "derecho de papel" que no podía ejercerse materialmente.
+P -R como Nueva Explotación : Al autorizar el traslado al Pozo P-R en diciembre de 2025, la DGA
+no está "trasladando" una extracción activa legítima; está reactivando o "resucitando" una extracción que
+legalmente estaba muerta y prohibida. Está permitiendo que se extraiga por el punto B lo que ya estaba
+vedado extraer por el punto A. Esto califica como una "nueva explotación" en los términos del artículo 67,
+pues habilita un caudal que debía haber quedado en el acuífero.
+Aumento de la Presión Neta sobre el Sistema : En un acuífero con un déficit estructural que
+acumula más de 112 millones de m³ desde que comenzó a operar CMCC, permitir la operación de P-R
+(635.765 m³/año) implica mantener artificialmente una presión de extracción que impide la recuperación
+natural. Si la DGA hubiera aplicado la ley, al cesar P-3 (por orden ambiental) y no poder habilitarse P-R
+10
+
+--- Página 11 ---
+(por falta de requisitos), el acuífero habría ganado ese volumen para su recarga, cumpliendo el fin de la
+Zona de Prohibición establecida mediante la Resolución 9 del año 2022
+La autorización del cambio de punto en una Zona de Prohibición, cuando el punto de origen
+tenía orden de cierre ambiental y el punto de destino no tenía permisos, constituye una maniobra de
+elusión de la prohibición del inciso 4° del artículo 67 del Código de Aguas .
+CAPÍTULO VI: VICIO DE LEGALIDAD POR INFRACCIÓN AL ARTÍCULO 63 INCISO 8°
+DEL CÓDIGO DE AGUAS: LA EXISTENCIA DE LITIGIOS PENDIENTES POR
+EXTRACCIÓN ILEGAL
+La Resolución Exenta N° 908/2025 es nula de derecho público por haber sido dictada en
+contravención directa a una prohibición legal expresa y de orden público que inhibe a la Dirección General
+de Aguas de otorgar cambios de punto de captación a infractores con causas pendientes . La autoridad
+ha actuado fuera de su competencia legal al autorizar una solicitud a quien, por mandato de la ley, estaba
+inhabilitado para recibirla.
+| 6.1. El Mandato Prohibitivo del Artículo 63 Inciso 8°
+El Código de Aguas establece un estándar de "manos limpias" para la gestión de recursos hídricos
+en áreas de alta fragilidad. El artículo 63, en su inciso 8°, dispone una norma de clausura que no admite
+interpretación extensiva ni discrecionalidad administrativa:
+" En ningún caso se podrá autorizar el cambio de punto de captación a quien tenga litigios
+pendientes, en calidad de demandado, relativos a extracción ilegal de aguas en la misma zona de
+prohibición ".
+Esta norma tiene por objeto impedir que la Administración premie con nuevos actos administrativos
+favorables a quien mantiene conductas de usurpación o extracción no autorizada que están siendo
+perseguidas por la justicia o por la propia autoridad fiscalizadora.
+6.2. La Realidad Procesal: Litigios y Denuncias Vigentes contra CMCC
+Al momento de dictarse la Resolución impugnada (17 de diciembre de 2025), Compañía Minera
+Cerro Colorado Ltda. (CMCC) se encontraba —y se encuentra— en la situación fáctica exacta descrita por
+la norma prohibitiva, manteniendo litigios y procedimientos sancionatorios pendientes relacionados
+directamente con la extracción ilegal de aguas desde el mismo acuífero (Zona de Prohibición Lagunillas)
+y, específicamente, desde el Pozo P-3 (punto de origen del cambio solicitado).
+Existen dos antecedentes documentales irrefutables que acreditan este impedimento legal:
+A. Causa Penal RUC: 2401560410 (Fiscalía de Chile )
+Existe una investigación penal abierta y vigente, bajo el RUC 2401560410, tramitada ante el
+Ministerio Público. Esta causa persigue la responsabilidad penal por los delitos de usurpación de aguas y
+daño ambiental, derivados de la extracción no autorizada de recursos hídricos realizada por la minera.
+La existencia de esta causa penal constituye un "litigio pendiente" en el sentido más estricto de la
+norma, donde CMCC tiene la calidad de imputada/investigada por la sustracción ilegal del recurso en la
+misma zona donde ahora pretende regularizar su operación mediante el cambio de punto.
+B. Expediente de Fiscalización DGA N° FD-0104-48
+La propia Dirección General de Aguas instruyó el expediente de fiscalización N° FD-0104-48. Este
+11
+
+--- Página 12 ---
+expediente da cuenta de los hechos que motivan la prohibición: la extracción de aguas desde el Pozo P-3
+sin la debida autorización ambiental y en contravención a las órdenes de cierre.
+Aunque la Dirección Regional haya intentado cerrar administrativamente este expediente (decisión
+que ha sido impugnada), los hechos constatados en él —la operación material del pozo P-3 fuera de
+norma— son el fundamento fáctico de la extracción ilegal que activa la prohibición del artículo 63.
+6.3. La Nulidad por Violación de Ley Expresa
+La DGA no puede alegar ignorancia de estos hechos. El expediente de fiscalización FD-0104-48
+es un registro propio del servicio, y la existencia de la causa penal RUC 2401560410 es un hecho de
+notoriedad jurídica en el conflicto de Lagunillas.
+Al autorizar el cambio de punto de captación a pesar de la existencia de estos litigios pendientes
+por extracción ilegal:
+La DGA violó el principio de legalidad (arts. 6 y 7 de la Constitución): Actuó contra texto expreso
+de ley que le prohibía autorizar ("En ningún caso se podrá autorizar...").
+Se configuró una desviación de poder: Se utilizó la potestad administrativa para regularizar la situación de
+un infractor contumaz, permitiéndole "saltar" la prohibición legal mediante un cambio de punto, mientras
+es investigado penalmente por robar el mismo recurso que ahora se le autoriza "trasladar".
+En consecuencia, la Resolución N° 908 adolece de un vicio de objeto ilícito, pues su contenido (la
+autorización) está prohibido por la ley dadas las circunstancias del solicitante (litigios pendientes), lo que
+debe conducir necesariamente a su invalidación en esta sede recursiva.
+CAPÍTULO VII: VULNERACIÓN DE LA DOCTRINA DE LOS ACTOS PROPIOS Y ELUSIÓN
+DEL SEIA ANTE EL NUEVO ESCENARIO NORMATIVO (RESOLUCIÓN DGA N° 9/2022 )
+La Resolución Exenta N° 908/2025 adolece de una ilegalidad flagrante al omitir el cambio
+sustancial de las circunstancias de derecho que rigen el acuífero, contradiciendo los propios
+fundamentos que la Dirección General de Aguas (DGA) esgrimió ante la Excelentísima Corte Suprema en
+la causa Rol N° 78.927-2021.
+7.1. La Tesis Histórica de la DGA: "Inexistencia de Áreas Protegidas"
+Como consta en el Considerando 3°, letra e) de la Sentencia de Reemplazo de la Corte Suprema
+Rol 78.927-2021, la DGA defendió la autorización original (Resolución 354/2020) basándose en el Informe
+Técnico N° 1 de 2019, el cual concluía textualmente:
+"(iii) Que el pozo de destino se encuentra fuera de zonas protegidas, como humedales o bofedales,
+y fuera de áreas de protección oficial, de aquellas mencionadas por el artículo 10, letra p) de la Ley N°
+19.300, sin requerir evaluación ambiental"1.
+En aquella oportunidad, la DGA validó el cambio de punto argumentando que, al no existir un área
+bajo protección oficial afectada, no era exigible el ingreso al Sistema de Evaluación de Impacto Ambiental
+(SEIA).
+7.2. El Nuevo Escenario de Derecho: La Resolución DGA N° 9/2022
+Sin embargo, al momento de dictarse la Resolución N° 908/2025 (acto impugnado), el escenario
+12
+
+--- Página 13 ---
+normativo había cambiado radicalmente. Con fecha 1 de abril de 2022, la propia DGA dictó la Resolución
+N° 9, que declara Zona de Prohibición para nuevas explotaciones en el sector hidrogeológico de
+aprovechamiento común de Lagunillas2.
+Esta declaración no es un mero acto administrativo de gestión hídrica; constituye el reconocimiento
+oficial del Estado de Chile de que el ecosistema y el acuífero se encuentran en riesgo de colapso. Al declarar
+la zona bajo prohibición, la DGA ha conferido al área un estatus de protección oficial de facto y de jure
+destinado a la preservación del recurso, reconociendo la fragilidad del bofedal y del sistema hídrico
+asociado.
+7.3. La Obligatoriedad del Ingreso al SEIA (Art. 10 Ley 19.300)
+Bajo este nuevo imperio normativo, la DGA no puede sostener —como lo hizo en el pasado— que
+el proyecto no requiere evaluación ambiental. La ejecución de obras de captación de aguas subterráneas
+(Pozo P-R) dentro de una Zona de Prohibición vigente activa las causales de ingreso al SEIA establecidas
+en el Artículo 10 de la Ley 19.300, específicamente:
+Letra p): " Ejecución de obras, programas o actividades en áreas que formen parte del Sistema
+Nacional de Áreas Protegidas, humedales urbanos y en otras áreas colocadas bajo protección
+oficial ...".
+La declaración de Zona de Prohibición constituye una medida de "protección oficial" del recurso
+hídrico ante su agotamiento, lo que obliga a evaluar ambientalmente cualquier intervención que pretenda
+extraer aguas en dicho sector.
+Letra s) (y/o afectación de humedales): La Resolución 908/2025 autoriza la extracción en un sector
+cuyo objeto de protección es el bofedal (humedal altoandino). La DGA reconoció en el Informe Técnico
+N° 1 (citado en el fallo de la Corte Suprema) que "ambos pozos (de origen y de destino) se emplazan
+en la subcuenca del río Collacagua... y pertenecen a un mismo acuífero ".
+Al estar este acuífero declarado en Zona de Prohibición por sobreexplotación, cualquier nueva obra
+de captación genera una alteración física significativa a los componentes bióticos del humedal, activando
+la causal de ingreso.
+Consecuente con lo anterior, la DGA infringe el principio de congruencia y la doctrina de los actos
+propios. No puede argumentar ante la Corte Suprema en 2021 que autoriza porque "no hay áreas
+protegidas", y luego en 2025 autorizar nuevamente ignorando que ella misma dictó la Resolución N°
+9/2022 que protege la zona bajo el estatus de Prohibición . La Resolución 908 es ilegal porque otorga un
+permiso sectorial (cambio de punto) sobre un proyecto que, en virtud del nuevo estatus jurídico de la zona
+(Zona de Prohibición), debe someterse obligatoriamente al SEIA antes de cualquier autorización,
+conforme al artículo 8 de la Ley 19.300 .
+CAPÍTULO VIII: LA LEY MARCO DE CAMBIO CLIMÁTICO Y LAS NUEVAS
+OBLIGACIONES DE LA DGA
+Este capítulo introduce el núcleo de la argumentación que la DGA ha omitido sistemáticamente en
+su análisis: la entrada en vigencia de la Ley N° 21.455, Ley Marco de Cambio Climático (LMCC), y cómo
+esta norma reconfigura radicalmente las potestades, deberes y límites de la Dirección General de Aguas.
+La Resolución 908 es un acto administrativo "ciego al clima" dictado en plena crisis climática, lo cual hoy
+es ilegal.
+13
+
+--- Página 14 ---
+8.1. El Deber de Coherencia y el Principio Científico
+La Ley 21.455 establece principios rectores que son vinculantes para todos los órganos del Estado,
+incluida la DGA (Art. 2):
+Principio Científico (Art. 2 letra a): Las medidas de mitigación y adaptación deben adoptarse sobre
+la base de la mejor información científica disponible.
+Enfoque Ecosistémico (Art. 2 letra c): Se debe considerar la conservación de la estructura y función de los
+sistemas ecológicos y los ciclos de materia y energía.
+La DGA ha vulnerado estos principios al autorizar una extracción en el Pozo P-R basándose en
+informes hidrogeológicos de 2017 y 2019 , ignorando la evidencia científica actual (2024-2025) que
+muestra:
+Un descenso acelerado de niveles freáticos (5 metros en 18 meses).
+La desconexión hídrica del sistema raíces-acuífero.
+Las proyecciones climáticas para el altiplano chileno, que indican una reducción de precipitaciones
+del 5-15% y un aumento de temperatura de hasta 1.5°C al año 2040.
+Autorizar un derecho de agua con proyección a futuro basándose en datos obsoletos y sin modelar
+los escenarios de cambio climático obligatorios (según Art. 11 LMCC y Criterios SEA) es un acto ilegal
+por falta de fundamentación técnica idónea y violación del estándar de diligencia climática.
+8.2. La Priorización del Consumo Humano y la Preservación Ecosistémica
+La reforma al Código de Aguas (Ley 21.435) y la LMCC elevan la preservación ecosistémica a una
+función prioritaria del agua, consagrada en el artículo 5 bis y 5 ter del Código de Aguas. La DGA tiene el
+deber legal de velar por la "armonía y el equilibrio entre la función de preservación ecosistémica y la función
+productiva". En el caso de Lagunillas, la autorización del Pozo P-R se justifica supuestamente para "riego
+del bofedal" (preservación). Sin embargo, como se demostrará en el capítulo técnico, este riego es una
+medida fallida que genera más daño que beneficio (emisiones de GEI y creación de pradera artificial). Al
+autorizarlo, la DGA no está preservando el ecosistema, sino autorizando una actividad industrial de
+"maquillaje verde" que consume agua de un acuífero agotado, violando su deber de tutela del artículo 5 ter.
+8.3. El Principio de No Regresión y la Seguridad Hídrica
+La LMCC y los compromisos internacionales de Chile (Acuerdo de Escazú, Acuerdo de París)
+consagran el principio de no regresión en materia ambiental. Si el acuífero ya fue declarado Zona de
+Prohibición (máxima protección administrativa), cualquier acto administrativo posterior que flexibilice esta
+protección o permita mantener extracciones que debían cesar (como las de P-3) constituye una regresión
+inaceptable en los estándares de protección del sumidero de carbono (el bofedal) y del reservorio hídrico
+estratégico. La DGA, al dictar la Resolución 908, actúa contra la seguridad hídrica de la cuenca, priorizando
+una medida de ingeniería fallida por sobre la conservación del stock de agua subterránea, contraviniendo el
+artículo 11 de la LMCC que obliga a considerar la vulnerabilidad al cambio climático en la región.
+CAPÍTULO IX: INVIABILIDAD TÉCNICA ECOSISTÉMICA Y DAÑO AMBIENTAL: LA
+"FALACIA DEL RIEGO"
+La Resolución 908 justifica el cambio de punto bajo la premisa de que el agua del Pozo P-R se
+usará para "preservación ecosistémica" a través de un Sistema de Recarga Artificial (SRA). Esta premisa
+es técnicamente falsa, científicamente obsoleta y ambientalmente peligrosa. A continuación, presento la
+14
+
+--- Página 15 ---
+evidencia científica que demuestra por qué esta medida es inviable y dañina.
+9.1. La Desconexión Hídrica Irreversible (El Abismo de los 18 Metros)
+El éxito y la existencia de un bofedal altoandino dependen de la interacción capilar entre la
+vegetación superficial y la napa freática. Históricamente, el nivel del agua en Lagunillas estaba a pocos
+centímetros de la superficie. Hoy, debido a la sobreexplotación continuada de CMCC, el nivel dinámico
+está a 17-18 metros de profundidad.
+Ruptura del Continuo Hidráulico: A 18-20 metros de profundidad, se ha roto completamente la
+franja capilar. Las raíces de la vegetación nativa (Distichia muscoides, Oxychloe andina) no pueden
+alcanzar el agua subterránea.
+Inutilidad del Riego Superficial: El SRA vierte agua en la superficie, creando una “costra húmeda”
+de pocos centímetros. Sin embargo, existe una zona vadosa seca de casi 20 metros entre esa costra y el
+acuífero real. Esto no es un ecosistema funcional; es una “maceta hidropónica” desconectada de su fuente
+natural.
+Impacto de la Medida: Autorizar el Pozo P-R para mantener este sistema artificial es un desperdicio
+de agua fósil. El agua extraída se evapora rápidamente en la superficie por la alta radiación altiplánica o se
+infiltra perdiéndose en la zona vadosa seca, sin recuperar el nivel freático basal. La DGA está autorizando
+vaciar el acuífero para “regar el desierto”, impidiendo que el nivel freático suba naturalmente, que es la
+única forma real de restauración.
+9.2. Emisiones de Gases de Efecto Invernadero (GEI): De Sumidero a Fuente Emisora
+Los bofedales y turberas son los sumideros de carbono más eficientes del planeta. Sin embargo, la
+ciencia moderna es concluyente: cuando estos humedales se desecan o se alteran hidrológicamente
+mediante ciclos de humedecimiento/secado artificial, se transforman en fuentes netas de emisión de GEI.
+Oxidación de la Turba: Al bajar el nivel freático (como ha ocurrido en Lagunillas por la extracción
+de P-3), la turba acumulada durante milenios queda expuesta al oxígeno. Esto inicia un proceso de oxidación
+aeróbica que libera Dióxido de Carbono (CO₂) masivamente a la atmósfera.
+El Riego Intermitente y el Metano: El SRA aplica riegos superficiales sobre un suelo degradado.
+Estudios científicos demuestran que el “rewetting” (rehumedecimiento) artificial de turberas degradadas,
+si no se hace restaurando el nivel freático basal de forma permanente, puede disparar las emisiones de
+Metano (CH₄), un gas de efecto invernadero con un potencial de calentamiento global 28 veces superior al
+CO₂.
+Violación de la NDC de Chile: Chile se comprometió en su Contribución Determinada a Nivel
+Nacional (NDC) a proteger sus turberas y humedales como sumideros de carbono. La DGA, al permitir un
+sistema de manejo (SRA) que mantiene el bofedal en un estado degradado, oxidante y emisor de metano,
+está actuando en contra de los compromisos climáticos internacionales del Estado y de la Ley 21.455.
+9.3. La Generación de una “Pradera Antropocéntrica”
+Lo que CMCC ha creado con el SRA, y lo que la Resolución 908 perpetúa, no es la recuperación
+del bofedal original, sino la creación de una “Pradera Antropocéntrica” o vegetación oportunista. Se
+reemplaza la biodiversidad nativa compleja y la estructura de turbera funcional por una cubierta vegetal
+simplificada, dependiente al 100% del bombeo industrial y de la intervención humana constante. Esto no
+es restauración ecológica; es jardinería industrial en un área protegida. Validar esto como “uso
+15
+
+--- Página 16 ---
+ecosistémico” es un error técnico grave que la DGA debe corregir en sede de reconsideración, pues
+contraviene el deber de conservar la estructura y función del ecosistema (Art. 2 LMCC).
+CAPÍTULO X: ELUSIÓN AL SEIA Y FALTA DE COORDINACIÓN ADMINISTRATIVA
+La Resolución 908/2025 adolece de un vicio de legalidad por falta de coordinación con los órganos
+ambientales, infringiendo el artículo 8 de la Ley 19.300 y el principio de unidad de acción del Estado.
+10.1. Inexistencia de RCA Favorable para el Nuevo Escenario
+El proyecto original de mitigación (traslado a P-R) fue aprobado en la RCA 13/2022 bajo el
+supuesto esencial de que se implementaría antes del 1 de enero de 2024. Al no cumplirse los plazos y
+cambiar las condiciones del acuífero (descenso de 5 metros), la situación jurídica y ambiental cambió
+radicalmente, habida consideración que el cambio de punto está en zona de prohibición y ambientalmente
+debe ser objeto de una nueva resolución de calificación ambiental.
+La empresa presentó una consulta de pertinencia para usar el Pozo P-3 como respaldo ("Proyecto
+Respaldo de Suministro del SRA"). El Servicio de Evaluación Ambiental (SEA), mediante resolución de
+junio de 2024, dictaminó que dicho cambio constituía un "cambio de consideración" que requería el ingreso
+obligatorio al SEIA mediante un Estudio de Impacto Ambiental (EIA), debido a la afectación de un objeto
+de protección.
+En consecuencia, al momento de dictarse la Resolución 908 (diciembre 2025):
+No existía RCA vigente que validara la operación del sistema de pozos P-3/P-R bajo las
+condiciones actuales de retraso, descenso de napa y falta de autorización.
+La operación del SRA tal como se pretende ejecutar (con P-R como fuente única o principal en un
+acuífero colapsado) ha sido calificada implícitamente por el SEA como una modificación de proyecto que
+debe evaluarse ambientalmente.
+10.2. La DGA como Facilitador de la Elusión
+Al otorgar el permiso sectorial (cambio de punto) sin exigir previamente la nueva RCA que
+evaluara los impactos actuales y acumulativos, la DGA actuó desconectada del sistema ambiental. El
+artículo 8 de la Ley 19.300 prohíbe a los órganos del Estado otorgar permisos sectoriales para proyectos
+que, debiendo ingresar al SEIA, no cuenten con resolución de calificación ambiental favorable. La DGA
+debió abstenerse de resolver o rechazar la solicitud hasta que CMCC obtuviera la aprobación ambiental
+correspondiente del nuevo EIA. Al no hacerlo, la DGA facilitó la elusión al SEIA y otorgó una apariencia
+de legalidad a un proyecto ambientalmente cuestionado, incurriendo en responsabilidad administrativa.
+CAPÍTULO XI: VIGENCIA Y APLICACIÓN DEL PRINCIPIO PRECAUTORIO EN MATERIA
+DE AGUAS
+Finalmente, invoco la aplicación directa del Principio Precautorio, hoy plenamente vigente e
+integrado en el derecho de aguas chileno a través de la jurisprudencia de la Corte Suprema, los Tribunales
+Ambientales y la Ley de Cambio Climático.
+Ante la incertidumbre científica sobre la capacidad real de recuperación del acuífero Lagunillas
+(dada la desconexión de 18 metros, la variabilidad climática y la falta de datos actualizados) y ante el riesgo
+de daño grave e irreversible (colapso definitivo del bofedal, pérdida de biodiversidad y emisiones masivas
+de GEI), la DGA tiene el deber imperativo de adoptar la medida más conservadora y protectora del medio
+ambiente.
+16
+
+--- Página 17 ---
+Esta medida no es autorizar el cambio de punto, sino denegar nuevas autorizaciones de extracción,
+incluso si se etiquetan como de "mitigación", y ordenar el cese efectivo de todo bombeo para permitir la
+recarga natural del acuífero. Autorizar el Pozo P-R bajo la lógica de "ver qué pasa" o "monitorear después"
+es una violación flagrante de este principio. La carga de la prueba sobre la inocuidad de la medida recae en
+el titular (CMCC), y éste no ha demostrado que bombear un acuífero seco vaya a restaurar el humedal; por
+el contrario, la evidencia empírica de 2024-2025 (descenso de 5 metros) prueba que la intervención es
+dañina.
+CAPÍTULO XII: CONCLUSIONES Y PETICIONES CONCRETAS
+Señor Director Regional, la Resolución Exenta N° 908/2025 es un acto administrativo nacido con
+vicios de nulidad absoluta y manifiestos errores de mérito:
+Se basa en autorizaciones de propiedad viciadas, incompletas y expresamente retractadas,
+vulnerando el derecho de propiedad de los comuneros de la Estancia Cancosa al no contar con el 100% de
+la autorización de la comunidad civil.
+Infringe el congelamiento legal de la Zona de Prohibición (Art. 67 Código de Aguas) al autorizar
+una nueva explotación disfrazada de traslado.
+Infringe la prohibición expresa de autorizar cambio de puntos en zona de protección existiendo
+litigios pendientes.
+Vulnera la Ley Marco de Cambio Climático al autorizar acciones que degradan un sumidero de
+carbono (turbera), aumentan la vulnerabilidad hídrica y se basan en ciencia obsoleta.
+Carece de viabilidad técnica, promoviendo una solución (riego artificial sobre napa desconectada
+a 18m) que es ineficaz, desperdicia agua y genera emisiones de GEI (metano y CO₂).
+Se dictó sin la coordinación ambiental requerida, otorgando un permiso sectorial a un proyecto que
+carece de RCA vigente para sus condiciones actuales (Art. 8 Ley 19.300).
+Mantener esta resolución a firme no solo es ilegal, sino que compromete la responsabilidad
+administrativa del servicio por avalar el daño ambiental a un ecosistema protegido y la afectación a derechos
+de terceros.
+POR TANTO, A UD. SEÑOR DIRECTOR REGIONAL SOLICITO: Tener por interpuesto, en
+tiempo y forma, RECURSO DE RECONSIDERACIÓN en contra de la Resolución Exenta DGA N° 908
+de fecha 17 de diciembre de 2025; admitirlo a tramitación; ponderar los graves antecedentes de hecho y
+derecho expuestos, especialmente la falta de autorización del 100% de los propietarios de la estanca
+cancosa, la extracción ilegal agua desde el pozo P3 constatada en 2024-2025 y la falta de Resolución de
+Calificación Ambiental; y, en definitiva, ACOGERLO, resolviendo:
+DEJAR SIN EFECTO la Resolución Exenta DGA N° 908/2025 en todas sus partes, por ser
+contraria a derecho.
+RECHAZAR la solicitud de cambio de punto de captación presentada por Compañía Minera Cerro
+Colorado Ltda. en el expediente EXPEDIENTE VPC-0104-86, PROCESO N°19751394.
+ORDENAR la paralización inmediata de cualquier extracción desde los pozos P-3 y P-R, en
+cumplimiento del mandato de la Zona de Prohibición, de la RCA N° 13/2022 y del principio precautorio.
+PRIMER OTROSÍ: Solicito la SUSPENSIÓN DE LOS EFECTOS de la Resolución N° 908/2025
+17
+
+--- Página 18 ---
+mientras se tramita el presente recurso, de conformidad al artículo 57 de la Ley 19.880, atendido que su
+ejecución inmediata causaría perjuicios irreparables al acuífero (mayor descenso de niveles y emisiones
+de GEI)
+SEGUNDO OTROSÍ: Solicito se tenga presente mi personería para representar al recurrente y a la sociedad
+CFV SpA, la que consta en escritura pública de fecha 27 de junio de 2025, acompañada en el expediente
+administrativo o que acompaño en este acto con citación.
+TERCER OTROSI: Ruego a US. Se sirva tener presente que en mi calidad de abogado patrocinare y actuare
+en estos autos, con todas y cada una de las facultades contenidas en ambos incisos del art. 7 del código de
+procedimiento civil, fijando como domicilio el señalado en lo principal.
+18
